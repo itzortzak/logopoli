@@ -80,3 +80,9 @@ for(const entry of horizontal5a.changes){assert(oldIds.has(entry.id));assert(rev
 const desc5a=revised.modules.find(m=>m.id==='desc');for(let i=65;i<95;i+=2){assert.notEqual(desc5a.items[i].answer,desc5a.items[i+1].answer);assert.equal(desc5a.items[i].caseId,desc5a.items[i+1].caseId);}
 assert.equal(revised.modules.flatMap(m=>m.items).filter(q=>q.type==='choice'&&q.options.length===2).length,10);
 console.log('Horizontal 5A: 15 duplicate-answer description pairs differentiated; 10 intentional binary comparisons remain.');
+
+const horizontal5b=JSON.parse(readFileSync(new URL('../docs/review-horizontal-5b.json',import.meta.url),'utf8'));
+assert.equal(horizontal5b.changes.length,35);
+assert.equal(new Set(horizontal5b.changes.map(x=>x.id)).size,35);
+for(const entry of horizontal5b.changes){assert(oldIds.has(entry.id));assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5Β:')));}
+console.log('Horizontal 5B: 35 cohesion items with contextual feedback.');
