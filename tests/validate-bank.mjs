@@ -115,3 +115,11 @@ assert.equal(new Set(horizontal5d2.changes.map(x=>x.id)).size,186);
 for(const entry of horizontal5d2.changes){assert(oldIds.has(entry.id));assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5Δ2:')));}
 assert.equal(new Set([...map5c.values()].map(q=>q.why.normalize('NFC').toLowerCase().trim())).size,1500);
 console.log('Horizontal 5D2: 186 feedback revisions; 1500 distinct normalized feedback texts.');
+
+const horizontal5e=JSON.parse(readFileSync(new URL('../docs/review-horizontal-5e.json',import.meta.url),'utf8'));
+assert.equal(horizontal5e.changes.length,32);
+assert.equal(new Set(horizontal5e.changes.map(x=>x.id)).size,32);
+for(const entry of horizontal5e.changes){assert(oldIds.has(entry.id));assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Ορολογική εναρμόνιση 5Ε:')));}
+assert.equal(new Set([...map5c.values()].map(q=>q.why.normalize('NFC').toLowerCase().trim())).size,1500);
+assert.equal([...map5c.values()].filter(flagged5c).length,0);
+console.log('Terminology 5E: 32 documented revisions.');
