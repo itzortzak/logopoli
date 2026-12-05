@@ -135,6 +135,13 @@ try{
   return {id,alt:v.alt,kind:v.kind,n};
  }));
  assert.equal(visualCases.length,9);
+ await click('#corpus');
+ await p.locator('#folderSearch095').fill('');
+ await p.locator('#folderKind095').selectOption('schematic');
+ assert.match(await p.locator('#folderCount095').textContent(),/^9 \/ 57/);
+ await p.locator('#folderKind095').selectOption('all');
+ await close();
+
  for(const {id,alt,kind,n} of visualCases){
   assert(n>=0,id);await p.evaluate(id=>openPacket(id),id);
   const fig=p.locator('.casevisual5ia3'),svg=fig.locator('svg');
