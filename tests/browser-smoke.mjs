@@ -30,6 +30,47 @@ try{
  await click('#corpus');assert.equal(await p.locator('[data-packet]:visible').count(),57);await p.locator('#folderKind095').selectOption('data');assert.equal(await p.locator('[data-packet]:visible').count(),20);await p.locator('#folderSearch095').fill('αποκλειστικη ανυπαρκτη αναζητηση');assert.equal(await p.locator('[data-packet]:visible').count(),0);await p.locator('#folderSearch095').fill('');await click('[data-packet="c094-01"]');assert.equal(await p.locator('.survey094 tbody tr').count(),3);assert(await p.locator('.reading095 article').count()>=2);await click('#readingSize095');assert.equal(await p.locator('#readingSize095').getAttribute('aria-pressed'),'true');await click('#packetStart');assert(await p.locator('#check').isVisible());await close();await p.reload();assert.equal(await p.locator('#readingSize095').getAttribute('aria-pressed'),'true');results.push('folder filter, text, graph, font preference');
  await click('#teacher');await click('#tNew');await p.locator('#tTitle').fill('Δοκιμαστικό σχέδιο');await p.locator('#tN').fill('3');await click('#tRandom');await click('#tStore');assert.match(await p.locator('#mtitle').textContent(),/Δοκιμαστικό σχέδιο/);await close();await p.reload();await click('#teacher');await click('#tPlans');assert.equal(await p.locator('[data-tplan]').count(),1);await close();results.push('teacher plan and persistence');
  await click('#workshop');assert.equal(await p.locator('[data-ws]').count(),7);await p.locator('[data-ws]').first().click();assert(await p.locator('#mbody').textContent());await close();await click('#routes');assert.equal(await p.locator('[data-route]').count(),8);await p.locator('[data-route]').first().click();await click('#routeGo');assert(await p.locator('#mbody').textContent());await close();results.push('writing workshop and thematic routes entry');
+ // 5TH: exercise every thematic route, including an honest incomplete self-assessment.
+ const routeDefs=await p.evaluate(()=>routes.map(r=>({id:r.id,stages:r.stages.map(s=>s.answer)})));
+ assert.equal(routeDefs.length,8);
+ for(const r of routeDefs){
+  await click('#routes');await click('[data-route="'+r.id+'"]');await click('#routeGo');
+  for(const answer of r.stages){
+   await p.locator('[data-ropt]').evaluateAll((buttons,answer)=>{const b=buttons.find(b=>b.textContent===answer);if(!b)throw Error('Missing route answer');b.click()},answer);
+   await click('#routeCheck');assert.match(await p.locator('#routeFeedback').textContent(),/Σωστά/);await click('#routeCheck');
+  }
+  await p.locator('#routeDraft').fill('Δοκιμαστικό κείμενο για λειτουργικό έλεγχο.');
+  assert(await p.locator('#routeFinish').isDisabled());
+  await p.locator('[data-rcheck]').first().check();
+  await p.locator('#routeReflection').fill('Χρειάζεται πληρέστερη τεκμηρίωση και αναθεώρηση.');
+  assert(await p.locator('#routeFinish').isEnabled());await click('#routeFinish');
+  assert.match(await p.locator('#mbody').textContent(),/1\/3 κριτήρια σημειωμένα/);
+  await click('#routeRevise');assert.equal(await p.locator('#routeReflection').inputValue(),'Χρειάζεται πληρέστερη τεκμηρίωση και αναθεώρηση.');await close();
+ }
+ await check('#routeScore','8/8');await p.reload();await check('#routeScore','8/8');
+ results.push('5TH: 8 routes, 24 stages, self-assessment and persistence');
+ // Exercise all seven workshop scenarios through their eight writing stages.
+ const writingIds=await p.evaluate(()=>workshopScenarios.map(s=>s.id));
+ assert.equal(writingIds.length,7);
+ for(const id of writingIds){
+  await click('#workshop');await click('[data-ws="'+id+'"]');
+  for(let stage=0;stage<4;stage++){
+   const fields=p.locator('[data-wsf]');for(let i=0;i<await fields.count();i++)await fields.nth(i).fill('Δοκιμαστικός σχεδιασμός για λειτουργικό έλεγχο.');
+   await click('#wsNext');
+  }
+  await click('#wsNext');assert.match(await p.locator('#wsStatus').textContent(),/Σύνταξε πρώτα/);
+  await p.locator('#wsDraft').fill('Αρχική μορφή δοκιμαστικού κειμένου.');await click('#wsNext');
+  await p.locator('[data-wse]').first().check();await click('#wsNext');
+  assert.equal(await p.locator('#wsFinal').inputValue(),'Αρχική μορφή δοκιμαστικού κειμένου.');
+  await p.locator('#wsFinal').fill('Αναθεωρημένη μορφή δοκιμαστικού κειμένου.');await click('#wsNext');
+  await click('#wsNext');assert.match(await p.locator('#wsStatus').textContent(),/αναστοχασμό/);
+  await p.locator('[data-wsf="reflection"]').fill('Ενδεικτικός αναστοχασμός για δοκιμή.');
+  await p.locator('[data-wsc]').first().check();await click('#wsNext');
+  assert.match(await p.locator('#mbody').textContent(),/Ολοκληρωμένες εργασίες/);await close();
+ }
+ await check('#workshopScore','7/7');await p.reload();await check('#workshopScore','7/7');
+ results.push('5TH: all 7 workshops, 8 stages, revision and persistence');
+
  const missionIds=bank.map(m=>m.id);
  for(const id of missionIds){await click('#locations [data-id="'+id+'"]');await click('#missionStart');let rounds=0;while(await p.locator('#missionCheck').count()){const q=await p.evaluate(()=>missionRun.def.rounds[missionRun.r]);if(q.kind==='match'||q.kind==='sort'){for(let i=0;i<q.rows.length;i++){await click('[data-row="'+i+'"]');const cat=await p.evaluate(v=>missionRun.categories.indexOf(v),q.rows[i][1]);await click('[data-cat="'+cat+'"]')}}else if(q.kind==='edit'){for(const i of q.answer)await click('[data-token="'+i+'"]')}else{for(const v of Array.isArray(q.answer)?q.answer:[q.answer]){const k=await p.evaluate(v=>missionRun.options.indexOf(v),v);await click('[data-mopt="'+k+'"]')}}await click('#missionCheck');assert.match(await p.locator('#mbody .feedback').textContent(),/Σωστή λύση/);await click('#missionContinue');assert(++rounds<10)}assert(await p.locator('#doneCity').isVisible());await click('#doneCity');}await check('#missionScore','14/14');results.push('all 14 local missions');
  await p.locator('#map').focus();await click('#home');await p.locator('#map').focus();const before=await p.evaluate(()=>[player.x,player.z]);await p.keyboard.press('ArrowUp');const after=await p.evaluate(()=>[player.x,player.z]);assert.notDeepEqual(before,after);await p.locator('#help').focus();await p.keyboard.press('ArrowDown');assert.deepEqual(await p.evaluate(()=>[player.x,player.z]),after);await p.keyboard.press('Enter');assert(await p.locator('#modal').evaluate(d=>d.open));await p.keyboard.press('Escape');assert.equal(await p.locator('#modal').evaluate(d=>d.open),false);assert.equal(await p.evaluate(()=>document.activeElement.id),'help');results.push('keyboard movement, Escape, focus restoration');
