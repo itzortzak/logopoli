@@ -206,3 +206,31 @@ for(const [id,q] of diversified5ia1){
 assert.equal(new Set([...map5c.values()].map(q=>q.prompt.normalize('NFC').toLowerCase().trim())).size,1500);
 assert.equal(new Set([...map5c.values()].map(q=>q.why.normalize('NFC').toLowerCase().trim())).size,1500);
 console.log('5IA1: 20 differentiated critical-literacy tasks; original folder links retained.');
+
+
+/* 5IA2: new case genres and matched communication tasks, with unchanged case links. */
+const genres5ia2={
+ 'c093-02':'καταχώριση προσωπικού ημερολογίου',
+ 'c093-05':'ηλεκτρονικό μήνυμα προς το μαθητικό συμβούλιο',
+ 'c093-09':'προσωπική επιστολή',
+ 'c093-13':'δελτίο πρόβας',
+ 'c093-16':'δελτίο επιτόπιας γλωσσικής καταγραφής',
+ 'c093-18':'δελτίο αναθεώρησης αφίσας',
+ 'c093-24':'αναφορά περιστατικού αγώνα',
+ 'c093-28':'πρακτικό μαθητικής συνάντησης',
+ 'c093-30':'ημερολόγιο προετοιμασίας έκθεσης'
+};
+let linked5ia2=0;
+for(const [id,genre] of Object.entries(genres5ia2)){
+ const p=bank093.cases[id];
+ assert(p.context.startsWith('Α — '+genre+':')||p.context.startsWith('Κείμενο Α — '+genre+':'),id);
+ assert(p.context.includes('\n\nΒ — ')||p.context.includes('\n\nΚείμενο Β — '),id);
+ for(const {m,i} of revised.packetLinks[id]){
+  const q=m.items[i];assert(q.context.includes(p.context),id);linked5ia2++;
+ }
+ const communication=revised.packetLinks[id].filter(({m,i})=>m.id==='com'&&revised.review095.reasons[m.id+'-'+i]?.some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5ΙΑ2:')));
+ assert.equal(communication.length,1,id);
+}
+assert.equal(linked5ia2,107);
+assert.equal([...map5c.keys()].filter(id=>revised.review095.reasons[id]?.some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5ΙΑ2:'))).length,11);
+console.log('5IA2: nine diversified genres, 107 retained links and 11 aligned activities.');
