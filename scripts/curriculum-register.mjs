@@ -1,0 +1,59 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+import assert from 'node:assert/strict';
+const root=new URL('../',import.meta.url),read=p=>readFileSync(new URL(p,root),'utf8');
+const html=read('index.html');
+const data=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1]+'\n'+read('content/v094.js')+'\n'+read('content/v095-review.js');
+const {modules,packetById}=runInNewContext(data+'\n;({modules,packetById})');
+const refs={
+ EE:{title:'Έκφραση – Έκθεση Α΄',url:'https://ebooks.edu.gr/ebooks/handle/8547/2370',verification:'Επίσημη εγγραφή: συγγραφείς και θεματική διάρθρωση'},
+ GA:{title:'Γλωσσικές Ασκήσεις',url:'https://ebooks.edu.gr/ebooks/handle/8547/2369',verification:'Επίσημη εγγραφή και περιεχόμενα ψηφιακού αντιτύπου'},
+ TK:{title:'Θεματικοί Κύκλοι',url:'https://ebooks.edu.gr/ebooks/handle/8547/2371',verification:'Επίσημη εγγραφή: συγγραφείς και ενδεικτική αντιστοίχιση κύκλων'},
+ EG:{title:'Το εγκόλπιο της ορθής γραφής',url:'https://www.itia.ntua.gr/en/docinfo/481/',verification:'Βιβλιογραφική εγγραφή ΕΜΠ, όχι έλεγχος συγκεκριμένης σελίδας'},
+ OD:{title:'Οδηγίες διδασκαλίας 2026–2027',url:'https://www.iep.edu.gr/yli-kai-odigies-didaskalias-genikou-lykeiou-gia-to-scholiko-etos-2026-2027/',verification:'Επίσημη καταχώριση και αναδημοσίευση περιεχομένου· επίσημο συνημμένο μη ανακτηθέν'}
+};
+// Broad station-level correspondences. Not a claim that each exercise is found in the cited book.
+const station={
+ lex:['Λεξιλόγιο και σημασιολογία','Α1/Α2','Να αναγνωρίζει ή να επιλέγει τη σημασία και χρήση λέξεων στα συμφραζόμενα.','GA','Α΄, σημασίες λέξεων· Δ΄, ετυμολογία'],
+ var:['Γλωσσική ποικιλία και ύφος','Α1/Α2','Να αναγνωρίζει ποικιλίες και να συσχετίζει γλωσσικές επιλογές με την περίσταση.','EE','Γλώσσα και γλωσσικές ποικιλίες'],
+ com:['Επικοινωνιακή περίσταση','Α1/Α2','Να αναγνωρίζει σκοπό, αποδέκτη, μέσο ή καταλληλότητα διατύπωσης.','EE','Γλώσσα και γλωσσικές ποικιλίες· Ο λόγος'],
+ dia:['Διάλογος','Α2','Να αναγνωρίζει ή να επιλέγει κατάλληλη ανταπόκριση στον συνομιλητή.','EE','Ο λόγος – διάλογος'],
+ desc:['Περιγραφικός λόγος','Α1/Α2','Να εντοπίζει περιγραφικά γνωρίσματα, χωρικές σχέσεις και οπτική γωνία.','EE','Περιγραφή'],
+ nar:['Αφηγηματικός λόγος','Α1/Α2','Να αναγνωρίζει τη σειρά γεγονότων και τη λειτουργία αφηγηματικών επιλογών.','EE','Αφήγηση'],
+ par:['Παράγραφος','Α1/Α2/Β1','Να διακρίνει θεματική ιδέα, ανάπτυξη και οργάνωση παραγράφου.','GA','Η΄, Παράγραφος'],
+ coh:['Συνοχή και νοηματικές σχέσεις','Α1/Α2','Να εντοπίζει ή να επιλέγει μηχανισμούς συνοχής ανάλογα με τη νοηματική σχέση.','EE','Αφήγηση – οργάνωση του λόγου'],
+ edit:['Γλωσσική επιμέλεια','Α1/Α2/Β3','Να εντοπίζει ή να επιλέγει ορθότερες γραμματικές, συντακτικές και ορθογραφικές διατυπώσεις.','GA','Γ΄, μορφολογία· ΣΤ΄, σύνταξη· Ζ΄, στίξη'],
+ read:['Κατανόηση κειμένων','Α1/Α2','Να εντοπίζει πληροφορίες και να συνάγει τεκμηριωμένες ερμηνείες.','OD','Ι. Νεοελληνική Γλώσσα – κατανόηση'],
+ sum:['Πύκνωση και περίληψη','Α2','Να επιλέγει πιστή και περιεκτική απόδοση των ουσιωδών πληροφοριών.','GA','Θ΄, Περίληψη'],
+ the:['Μετασχηματισμός λόγου','Α2','Να επιλέγει πιστό μετασχηματισμό ή ύφος κατάλληλο για νέα περίσταση.','EE','Ο λόγος – προφορικός και γραπτός λόγος'],
+ news:['Παραγωγή και δημοσιογραφικός γραμματισμός','Α2/Α3/Β1/Β3','Να αξιολογεί επιλογές σχεδιασμού, διατύπωσης ή επιμέλειας κειμένου.','OD','Ι. Νεοελληνική Γλώσσα – κατανόηση και παραγωγή'],
+ crit:['Κριτικός γραμματισμός','Α3','Να αξιολογεί την επάρκεια τεκμηρίων, τα όρια ισχυρισμών και πιθανές ερμηνείες.','OD','Ι. Νεοελληνική Γλώσσα – κριτική αξιολόγηση']
+};
+const patterns={EE:/Έκφραση\s*[–-]\s*Έκθεση/u,GA:/Γλωσσικές\s+Ασκήσεις/iu,TK:/Θεματικοί\s+Κύκλοι/iu,EG:/Εγκόλπιο|Μαρωνίτ/iu,OD:/Οδηγίες|ΙΕΠ/iu};
+const demands={1:'Ενδεικτικά: αναγνώριση ή εντοπισμός',2:'Ενδεικτικά: εφαρμογή ή τοπική ερμηνεία',3:'Ενδεικτικά: σύνθεση ή αξιολόγηση'};
+const rows=[];
+for(const m of modules){
+ const [domain,process,goal,anchor,chapter]=station[m.id]||[];
+ assert(domain,m.id);
+ for(const [i,q] of m.items.entries()){
+  const id=m.id+'-'+i,source=q.source||m.source,folder=q.caseId||q.packet||'';
+  const sourceIds=Object.entries(patterns).filter(([,re])=>re.test(source)).map(([k])=>k);
+  // Keep the original citation verbatim, but do not validate its page reference automatically.
+  let target=goal,classification='Προκαταρκτική αντιστοίχιση βάσει σταθμού';
+  if(q.type==='order'){target='Να ανασυνθέτει τη νοηματική ή χρονική ακολουθία των παρεχόμενων στοιχείων.';classification+=' και τύπου διάταξης';}
+  if(q.dataQuestion){target='Να ερμηνεύει ή να αποδίδει με ακρίβεια τα υποθετικά αριθμητικά δεδομένα του φακέλου.';classification+=' και σήμανσης αριθμητικού τεκμηρίου';}
+  const linkStatus=sourceIds.length?'Ταυτοποιημένη πηγή σε επίπεδο εγγραφής· εκκρεμεί αντιστοίχιση σελίδας και άσκησης':'Χρειάζεται ταυτοποίηση της καταχωρισμένης αναφοράς';
+  rows.push({id,station:m.name,domain,process,goal:target,level:q.level,demand:demands[q.level],type:q.type,folder,folderTitle:folder?packetById[folder]?.title||'':'',prompt:q.prompt,source,sourceIds,sourceUrls:sourceIds.map(k=>refs[k].url),anchor,chapter,anchorUrl:refs[anchor].url,classification,linkStatus,review:'Εκκρεμεί ανεξάρτητη επαλήθευση ανά άσκηση'});
+ }
+}
+assert.equal(rows.length,1500);assert.equal(new Set(rows.map(r=>r.id)).size,1500);
+for(const r of rows){assert(r.goal&&r.source&&r.demand&&r.anchorUrl,r.id);assert(!r.folder||r.folderTitle,r.id);}
+assert.equal(rows.filter(r=>r.classification.includes('αριθμητικού')).length,35);
+const columns={id:'Κωδικός',station:'Σταθμός',domain:'Διδακτικό αντικείμενο',process:'Ενδεικτικές διαδικασίες οδηγιών (σε επίπεδο σταθμού)',goal:'Προτεινόμενος μαθησιακός στόχος',level:'Επίπεδο (προκαταρκτικό)',demand:'Ενδεικτική γνωστική απαίτηση',type:'Τύπος',folder:'Κωδικός φακέλου',folderTitle:'Τίτλος φακέλου',prompt:'Εκφώνηση',source:'Υφιστάμενη αναφορά (μη επαληθευμένη ανά άσκηση)',sourceIds:'Ταυτοποιημένες πηγές',sourceUrls:'Σύνδεσμοι πηγών',anchor:'Βασική πηγή σταθμού',chapter:'Ενότητα αναφοράς σταθμού',anchorUrl:'Σύνδεσμος βασικής πηγής',classification:'Μέθοδος αντιστοίχισης',linkStatus:'Κατάσταση βιβλιογραφικού ελέγχου',review:'Κατάσταση ανεξάρτητου ελέγχου'};
+const csv=v=>'"'+String(Array.isArray(v)?v.join(' | '):v??'').replaceAll('"','""')+'"';
+const keys=Object.keys(columns), lines=[keys.map(k=>csv(columns[k])).join(','),...rows.map(r=>keys.map(k=>csv(r[k])).join(','))];
+const summary={total:rows.length,stationCounts:Object.fromEntries(modules.map(m=>[m.id,m.items.length])),levelCounts:Object.fromEntries([1,2,3].map(l=>[l,rows.filter(r=>r.level===l).length])),identifiedSources:rows.filter(r=>r.sourceIds.length).length,unidentifiedSources:rows.filter(r=>!r.sourceIds.length).length,individuallyVerified:0,linkedFolders:rows.filter(r=>r.folder).length,sourceRegistry:refs};
+mkdirSync(new URL('dist/',root),{recursive:true});
+writeFileSync(new URL('dist/Logopoli_v1.0-rc.1_curriculum.csv',root),'\uFEFF'+lines.join('\r\n')+'\r\n');
+writeFileSync(new URL('dist/Logopoli_v1.0-rc.1_curriculum.json',root),JSON.stringify({summary,rows},null,2)+'\n');
+console.log(JSON.stringify(summary,null,2));
