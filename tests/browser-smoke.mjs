@@ -129,6 +129,32 @@ try{
   await close();
  }
  results.push('5I: all 30 paired-text folders and 14 short writing tasks');
+ // 5IA3: nine new visual exhibits in folders, exercises and teacher materials.
+ const visualCases=await p.evaluate(()=>Object.entries(visual5ia3).map(([id,v])=>{
+  const n=packetLinks[id].findIndex(({m,i})=>review095.reasons[m.id+'-'+i]?.some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5ΙΑ3:')));
+  return {id,alt:v.alt,kind:v.kind,n};
+ }));
+ assert.equal(visualCases.length,9);
+ for(const {id,alt,kind,n} of visualCases){
+  assert(n>=0,id);await p.evaluate(id=>openPacket(id),id);
+  const fig=p.locator('.casevisual5ia3'),svg=fig.locator('svg');
+  assert.equal(await fig.count(),1,id);
+  assert.equal(await svg.getAttribute('aria-label'),alt,id);
+  assert((await fig.locator('figcaption').textContent()).includes('Τεκμήριο '+kind),id);
+  assert((await fig.locator('figcaption').textContent()).includes('Πρωτότυπη εκπαιδευτική προσομοίωση'),id);
+  assert(await svg.evaluate(el=>el.getBoundingClientRect().width>0&&el.getBoundingClientRect().width<=el.parentElement.clientWidth+1),id);
+  if(kind==='Δ')assert.equal(await p.locator('.survey094').count(),1,id);
+  await fig.screenshot({path:resolve(root,'dist/browser/'+engine+'-'+id+'-visual.png')});
+  await click('[data-pq="'+n+'"]');
+  assert.equal(await p.locator('.casevisual5ia3 svg').getAttribute('aria-label'),alt,id);
+  const q=await p.evaluate(()=>({answer:current.items[idx].answer,teacher:tMaterial(current.items[idx])}));
+  assert(q.teacher.includes('data-casevisual="'+id+'"'),id);
+  await p.locator('[data-opt]').evaluateAll((buttons,answer)=>{const b=buttons.find(b=>b.textContent===answer);if(!b)throw Error('Missing visual activity answer');b.click()},q.answer);
+  await click('#check');assert.match(await p.locator('#feedback').textContent(),/Σωστή απάντηση/);
+  await close();
+ }
+ results.push('5IA3: all nine new visual exhibits, linked tasks, teacher material and mobile screenshots');
+
 
 
  const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0-rc.1.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);results.push('standalone build');
