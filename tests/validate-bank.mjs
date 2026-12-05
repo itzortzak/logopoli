@@ -123,3 +123,11 @@ for(const entry of horizontal5e.changes){assert(oldIds.has(entry.id));assert(rev
 assert.equal(new Set([...map5c.values()].map(q=>q.why.normalize('NFC').toLowerCase().trim())).size,1500);
 assert.equal([...map5c.values()].filter(flagged5c).length,0);
 console.log('Terminology 5E: 32 documented revisions.');
+
+const difficulty5st1=JSON.parse(readFileSync(new URL('../docs/review-horizontal-5st1.json',import.meta.url),'utf8'));
+assert.equal(difficulty5st1.rows.length,875);
+assert.equal(new Set([...difficulty5st1.rows.map(x=>x.id),...difficulty5st1.notReviewed]).size,1500);
+assert.equal(difficulty5st1.changes.length,479);
+for(const entry of difficulty5st1.rows){assert(oldIds.has(entry.id));assert([1,2,3].includes(entry.level));assert.equal(map5c.get(entry.id).level,entry.level);if(entry.previous!==entry.level)assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Διαβάθμιση 5ΣΤ1:')));}
+assert.deepEqual([1,2,3].map(l=>[...map5c.values()].filter(q=>q.level===l).length),difficulty5st1.distribution.after);
+console.log('Difficulty 5ST1: 875 provisional reviews; 479 level revisions.');
