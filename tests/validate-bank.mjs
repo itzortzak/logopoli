@@ -102,3 +102,9 @@ assert.equal(new Set([...horizontal5c.changes,...horizontal5c2.changes].map(x=>x
 for(const entry of horizontal5c2.changes){assert(oldIds.has(entry.id));assert(!flagged5c(map5c.get(entry.id)));assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5Γ2:')));}
 assert.equal([...map5c.values()].filter(flagged5c).length,0);
 console.log('Horizontal 5C part 2: 0 length flags remaining.');
+
+const horizontal5d1=JSON.parse(readFileSync(new URL('../docs/review-horizontal-5d1.json',import.meta.url),'utf8'));
+assert.equal(horizontal5d1.changes.length,55);
+assert.equal(new Set(horizontal5d1.changes.map(x=>x.id)).size,55);
+for(const entry of horizontal5d1.changes){assert(oldIds.has(entry.id));assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5Δ1:')));}
+console.log('Horizontal 5D1: 53 contextual feedback revisions and 2 prompt clarifications.');
