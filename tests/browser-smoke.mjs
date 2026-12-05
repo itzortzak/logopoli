@@ -105,6 +105,31 @@ try{
   await close();
  }
  results.push('5H: all 7 visual folders and 20 survey tables rendered at 390px');
+ // 5I: all paired-text folders are available and a linked exercise carries its context.
+ const pairedPackets=await p.evaluate(()=>Object.values(bank093.cases).map(({id,title})=>({id,title})));
+ assert.equal(pairedPackets.length,30);
+ for(const {id,title} of pairedPackets){
+  await p.evaluate(id=>openPacket(id),id);
+  assert.equal(await p.locator('.reading095 article').count(),2,id);
+  assert.equal((await p.locator('#mtitle').textContent()).trim(),title,id);
+  assert(await p.locator('[data-pq]').count()>0,id);
+  await click('#packetStart');
+  assert.equal(await p.locator('.reading095 article').count(),2,id);
+  assert(await p.locator('#check').isVisible(),id);
+  await close();
+ }
+ const writingModules=await p.evaluate(()=>modules.map(m=>({id:m.id,prompt:m.open,criteria:m.criteria})));
+ assert.equal(writingModules.length,14);
+ for(const m of writingModules){
+  await click('#locations [data-id="'+m.id+'"]');await click('#write');
+  assert.equal((await p.locator('.question').textContent()).trim(),m.prompt,m.id);
+  assert((await p.locator('#mbody').textContent()).includes(m.criteria),m.id);
+  assert(await p.locator('#draft').isVisible(),m.id);
+  if(m.id==='read')assert.match(m.prompt,/Διάβασε το απόσπασμα:.*Η αμοιβαία προσοχή/);
+  await close();
+ }
+ results.push('5I: all 30 paired-text folders and 14 short writing tasks');
+
 
  const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0-rc.1.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);results.push('standalone build');
  const blocked=await browser.newContext();await blocked.addInitScript(()=>{Object.defineProperty(window,'localStorage',{get(){throw Error('Blocked for test')}})});const p2=await blocked.newPage();p2.on('pageerror',e=>errors.push(String(e)));await p2.goto(base+'/index.html');assert(await p2.locator('#storageNotice096').isVisible());await blocked.close();results.push('unavailable local storage');
