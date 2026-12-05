@@ -16,6 +16,7 @@ jobs:
       - run: node tests/validate-bank.mjs
       - run: node scripts/build-standalone.mjs
       - run: node scripts/audit-bank.mjs
+      - run: node scripts/curriculum-register.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: Logopoli-v1.0-rc.1-standalone-and-audit
