@@ -35,6 +35,36 @@ try{
  await p.locator('#map').focus();await click('#home');await p.locator('#map').focus();const before=await p.evaluate(()=>[player.x,player.z]);await p.keyboard.press('ArrowUp');const after=await p.evaluate(()=>[player.x,player.z]);assert.notDeepEqual(before,after);await p.locator('#help').focus();await p.keyboard.press('ArrowDown');assert.deepEqual(await p.evaluate(()=>[player.x,player.z]),after);await p.keyboard.press('Enter');assert(await p.locator('#modal').evaluate(d=>d.open));await p.keyboard.press('Escape');assert.equal(await p.locator('#modal').evaluate(d=>d.open),false);assert.equal(await p.evaluate(()=>document.activeElement.id),'help');results.push('keyboard movement, Escape, focus restoration');
  const dl=p.waitForEvent('download');await click('#report');await click('#export');assert.match((await dl).suggestedFilename(),/logopoli/);await close();results.push('report download');
  await p.setViewportSize({width:390,height:844});await p.reload();assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await click('#corpus');assert(await p.evaluate(()=>document.querySelector('#modal').scrollWidth<=document.querySelector('#modal').clientWidth+2));await p.screenshot({path:resolve(root,'dist/browser/'+engine+'-mobile.png')});await close();results.push('390px layout');
+ // 5H: render every visual folder and survey at mobile size.
+ const visualPackets=await p.evaluate(()=>textPackets.map(({id,alt})=>({id,alt})));
+ assert.equal(visualPackets.length,7);
+ for(const {id,alt} of visualPackets){
+  await p.evaluate(id=>openPacket(id),id);
+  const svg=p.locator('.packetfigure svg');
+  assert.equal(await svg.count(),1,id);
+  assert.equal(await svg.getAttribute('aria-label'),alt,id);
+  assert((await p.locator('.packetfigure figcaption').textContent()).includes(alt),id);
+  assert(await svg.evaluate(el=>el.getBoundingClientRect().width>0&&el.getBoundingClientRect().width<=el.parentElement.clientWidth+1),id);
+  await close();
+ }
+ const surveyPackets=await p.evaluate(()=>Object.values(bank094.cases).map(({id,survey})=>({id,survey})));
+ assert.equal(surveyPackets.length,20);
+ for(const {id,survey:s} of surveyPackets){
+  await p.evaluate(id=>openPacket(id),id);
+  const table=p.locator('.survey094 table');
+  assert.equal(await table.count(),1,id);
+  assert((await p.locator('.survey094 figcaption').textContent()).includes(s.question),id);
+  const actual=await table.locator('tbody tr').evaluateAll(rows=>rows.map(r=>({label:r.querySelector('th').textContent,value:Number(r.querySelector('strong').textContent),width:parseFloat(r.querySelector('.survey-bar').style.width)})));
+  assert.equal(actual.length,s.labels.length,id);
+  for(const [i,row] of actual.entries()){
+   assert.equal(row.label,s.labels[i],id);assert.equal(row.value,s.values[i],id);
+   assert(Math.abs(row.width-100*s.values[i]/s.n)<0.001,id);
+  }
+  assert(await table.evaluate(el=>el.scrollWidth<=el.clientWidth+2),id);
+  await close();
+ }
+ results.push('5H: all 7 visual folders and 20 survey tables rendered at 390px');
+
  const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0-rc.1.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);results.push('standalone build');
  const blocked=await browser.newContext();await blocked.addInitScript(()=>{Object.defineProperty(window,'localStorage',{get(){throw Error('Blocked for test')}})});const p2=await blocked.newPage();p2.on('pageerror',e=>errors.push(String(e)));await p2.goto(base+'/index.html');assert(await p2.locator('#storageNotice096').isVisible());await blocked.close();results.push('unavailable local storage');
  assert.deepEqual(errors,[]);results.push('no uncaught JavaScript or HTTP errors');await ctx.close();
