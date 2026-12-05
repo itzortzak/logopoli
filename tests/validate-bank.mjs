@@ -188,3 +188,21 @@ for(const [id,q] of surveyQuestions5h){
  }else assert.fail(id);
 }
 console.log('5H: 35 numerical answers and captions matched to the underlying data.');
+
+
+/* 5IA1: preserve the 20 case links and separate these tasks from the numerical-answer set. */
+const diversified5ia1=[...map5c.entries()].filter(([id])=>revised.review095.reasons[id]?.some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5ΙΑ1:')));
+assert.equal(diversified5ia1.length,20);
+assert.equal(new Set(diversified5ia1.map(([,q])=>q.caseId)).size,20);
+for(const [id,q] of diversified5ia1){
+ assert(id.startsWith('crit-')&&q.level===3&&!q.dataQuestion,id);
+ assert(bank094.cases[q.caseId],id);
+ assert(q.prompt.startsWith(bank094.cases[q.caseId].title+' — '),id);
+ assert(!q.prompt.includes('Ποιο πρόσθετο τεκμήριο χρειάζεται για τον ισχυρισμό'),id);
+ assert.equal(q.options.length,3,id);
+ assert.equal(q.options.filter(v=>v===q.answer).length,1,id);
+ assert(!flagged5c(q),id);
+}
+assert.equal(new Set([...map5c.values()].map(q=>q.prompt.normalize('NFC').toLowerCase().trim())).size,1500);
+assert.equal(new Set([...map5c.values()].map(q=>q.why.normalize('NFC').toLowerCase().trim())).size,1500);
+console.log('5IA1: 20 differentiated critical-literacy tasks; original folder links retained.');
