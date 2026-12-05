@@ -93,5 +93,12 @@ assert.equal(new Set(horizontal5c.changes.map(x=>x.id)).size,58);
 const flagged5c=q=>q.type==='choice'&&q.answer.length>35&&q.answer.length>2*q.options.filter(x=>x!==q.answer).reduce((s,x)=>s+x.length,0)/(q.options.length-1);
 const map5c=new Map(revised.modules.flatMap(m=>m.items.map((q,i)=>[m.id+'-'+i,q])));
 for(const entry of horizontal5c.changes){assert(oldIds.has(entry.id));assert(!flagged5c(map5c.get(entry.id)));assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5Γ:')));}
-assert.equal([...map5c.values()].filter(flagged5c).length,86);
-console.log('Horizontal 5C part 1: length flags reduced from 144 to 86.');
+assert([...map5c.values()].filter(flagged5c).length<=86);
+console.log('Horizontal 5C part 1: reviewed length flags remain resolved.');
+
+const horizontal5c2=JSON.parse(readFileSync(new URL('../docs/review-horizontal-5c2.json',import.meta.url),'utf8'));
+assert.equal(horizontal5c2.changes.length,86);
+assert.equal(new Set([...horizontal5c.changes,...horizontal5c2.changes].map(x=>x.id)).size,144);
+for(const entry of horizontal5c2.changes){assert(oldIds.has(entry.id));assert(!flagged5c(map5c.get(entry.id)));assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5Γ2:')));}
+assert.equal([...map5c.values()].filter(flagged5c).length,0);
+console.log('Horizontal 5C part 2: 0 length flags remaining.');
