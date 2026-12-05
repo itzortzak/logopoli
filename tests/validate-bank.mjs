@@ -160,3 +160,31 @@ assert.equal(new Set([...map5c.values()].map(q=>q.prompt.normalize('NFC').toLowe
 assert.equal(new Set([...map5c.values()].map(q=>q.why.normalize('NFC').toLowerCase().trim())).size,1500);
 assert.equal([...map5c.values()].filter(flagged5c).length,0);
 console.log('Difficulty 5ST2: 625 remaining items reviewed; 197 level revisions and 20 contextual distractors.');
+
+
+/* 5H: numerical answers and captions must follow the actual survey, including ties. */
+const surveyQuestions5h=[...map5c.entries()].filter(([,q])=>q.dataQuestion);
+assert.equal(surveyQuestions5h.length,35);
+for(const [id,q] of surveyQuestions5h){
+ const s=bank094.cases[q.caseId].survey;
+ const labels=[...q.prompt.matchAll(/«([^»]+)»/g)].map(m=>m[1]);
+ if(id.startsWith('read-')){
+  assert.equal(labels.length,2,id);
+  const a=s.values[s.labels.indexOf(labels[0])],b=s.values[s.labels.indexOf(labels[1])];
+  assert(Number.isInteger(a)&&Number.isInteger(b)&&a!==b,id);
+  const winner=a>b?labels[0]:labels[1], diff=Math.abs(a-b);
+  assert(q.answer.includes('«'+winner+'»'),id);
+  assert(diff===1?/μία περισσότερη απάντηση/.test(q.answer):q.answer.includes(diff+' περισσότερες απαντήσεις'),id);
+ }else if(id.startsWith('crit-')){
+  const value=s.values[s.labels.indexOf(labels[0])];
+  assert(Number.isInteger(value),id);
+  assert(q.answer.includes(value+' από τα '+s.n+' άτομα'),id);
+ }else if(id.startsWith('com-')){
+  const max=Math.max(...s.values), winners=s.labels.filter((_,i)=>s.values[i]===max);
+  assert(q.answer.includes('υποθετική')&&q.answer.includes(s.n+' ατόμων'),id);
+  assert.deepEqual([...q.answer.matchAll(/«([^»]+)»/g)].map(m=>m[1]),winners,id);
+  assert(q.answer.includes(winners.length>1?'('+max+' απαντήσεις η καθεμία)':'('+max+')'),id);
+  if(winners.length>1)assert(q.answer.includes('ισοβάθμησαν'),id);
+ }else assert.fail(id);
+}
+console.log('5H: 35 numerical answers and captions matched to the underlying data.');
