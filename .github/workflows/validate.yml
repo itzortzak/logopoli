@@ -14,3 +14,9 @@ jobs:
         with:
           node-version: '22'
       - run: node tests/validate-bank.mjs
+
+      - run: node scripts/build-standalone.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Logopoli-v0.9.4-standalone
+          path: dist/Logopoli_v0.9.4.html

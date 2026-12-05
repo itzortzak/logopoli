@@ -1,0 +1,2 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+const root=new URL('../',import.meta.url);const html=readFileSync(new URL('index.html',root),'utf8');const bank=readFileSync(new URL('content/v094.js',root),'utf8');const marker='<script src="content/v094.js"></script>';if(!html.includes(marker))throw Error('Missing local script');mkdirSync(new URL('dist/',root),{recursive:true});writeFileSync(new URL('dist/Logopoli_v0.9.4.html',root),html.replace(marker,()=>'<script>\n'+bank+'\n</script>'));console.log('Built standalone HTML');
