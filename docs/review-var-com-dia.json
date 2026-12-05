@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "var-0",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "var-1",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-2",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "var-3",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "var-4",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "var-5",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "var-6",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-7",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-8",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-9",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-10",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-11",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-12",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-13",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-14",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-15",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-16",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-17",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-18",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-19",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-20",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-21",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-22",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-23",
+    "status": "revised",
+    "reason": "Προσαρμογή της εξήγησης στην ηλικία του δέκτη.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-24",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-25",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-26",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-27",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-28",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-29",
+    "status": "revised",
+    "reason": "Ορισμός κοινού αντικειμένου αναφοράς χωρίς γενίκευση ότι κάθε κολόνα είναι κίονας.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-30",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-31",
+    "status": "revised",
+    "reason": "Διευκρίνιση ότι η αλλαγή στηρίζεται σε γνωστό γεγονός και όχι σε αυθαίρετη ερμηνεία.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-32",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "var-33",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-34",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "var-35",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-36",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-37",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-38",
+    "status": "revised",
+    "reason": "Η φράση δεν αποτελεί κατ’ ανάγκη ειδική ορολογία.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-39",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-40",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-41",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-42",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-43",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-44",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-45",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-46",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-47",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-48",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-49",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-50",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-51",
+    "status": "revised",
+    "reason": "Διάκριση πρόσληψης και αποδοχής.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-52",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-53",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-54",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-55",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-56",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-57",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-58",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-59",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-60",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-61",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-62",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-63",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-64",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-65",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-66",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-67",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-68",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-69",
+    "status": "revised",
+    "reason": "Ακρίβεια μουσειολογικής ορολογίας.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-70",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-71",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-72",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-73",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-74",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-75",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-76",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-77",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-78",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-79",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-80",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-81",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-82",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-83",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-84",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-85",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-86",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-87",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-88",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-89",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-90",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-91",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-92",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-93",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-94",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-95",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-96",
+    "status": "revised",
+    "reason": "Διάκριση κριτηρίων από υποχρεωτικούς όρους.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-97",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-98",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "var-99",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-0",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "com-1",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "com-2",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "com-3",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "com-4",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "com-5",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "com-6",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-7",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-8",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-9",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-10",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-11",
+    "status": "revised",
+    "reason": "Αφαίρεση ατεκμηρίωτης αναφοράς σε αίτηση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-12",
+    "status": "revised",
+    "reason": "Η νέα εικόνα περιγράφει ρητά την επιθυμητή ενέργεια αντί να αφήνει αμφίσημη την εικόνα γεμάτου κάδου.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-13",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-14",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-15",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-16",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-17",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-18",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-19",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-20",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-21",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-22",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-23",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-24",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-25",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-26",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-27",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-28",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-29",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-30",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-31",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-32",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-33",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "com-34",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "com-35",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-36",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-37",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-38",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-39",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-40",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-41",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-42",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-43",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-44",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-45",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-46",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-47",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-48",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-49",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-50",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-51",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-52",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-53",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-54",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-55",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-56",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-57",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-58",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-59",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-60",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-61",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-62",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-63",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-64",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-65",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-66",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-67",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-68",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-69",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-70",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-71",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-72",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-73",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-74",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-75",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-76",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-77",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-78",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-79",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-80",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-81",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-82",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-83",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-84",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-85",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-86",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-87",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-88",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-89",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-90",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-91",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-92",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-93",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-94",
+    "status": "revised",
+    "reason": "Εξειδικευμένη αριθμητική αιτιολόγηση βάσει των δεδομένων του Γ.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "com-95",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-96",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-97",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-98",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "com-99",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "dia-0",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "dia-1",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "dia-2",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "dia-3",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "dia-4",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "dia-5",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "dia-6",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "dia-7",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "dia-8",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "dia-9",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "dia-10",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "dia-11",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "dia-12",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "dia-13",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-14",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-15",
+    "status": "revised",
+    "reason": "Ακριβής λειτουργία του αντιθετικού συνδέσμου.",
+    "context_status": "requires_full_context_check",
+    "level": 2
+  },
+  {
+    "id": "dia-16",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-17",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "dia-18",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "dia-19",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "dia-20",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "dia-21",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "dia-22",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "dia-23",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "dia-24",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "dia-25",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-26",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-27",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-28",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-29",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-30",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-31",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-32",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-33",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-34",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-35",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-36",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-37",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-38",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-39",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-40",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-41",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-42",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-43",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-44",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-45",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-46",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-47",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-48",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-49",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-50",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-51",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-52",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-53",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-54",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-55",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-56",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-57",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-58",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-59",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-60",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-61",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-62",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-63",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-64",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-65",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-66",
+    "status": "revised",
+    "reason": "Ακριβής αντιστοίχιση των δύο απόψεων στο κείμενο Α.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-67",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-68",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-69",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-70",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-71",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-72",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-73",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-74",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-75",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-76",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-77",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-78",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  },
+  {
+    "id": "dia-79",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση και δομικός έλεγχος· απαιτείται πλήρης αντιπαραβολή με τα συμφραζόμενα και ανεξάρτητη επαλήθευση.",
+    "context_status": "requires_full_context_check",
+    "level": 3
+  }
+]

@@ -52,3 +52,9 @@ assert.equal(new Set(lexReview.map(x=>x.id)).size,200);
 for(const entry of lexReview){assert(/^lex-\d+$/.test(entry.id));assert(oldIds.has(entry.id));assert(['revised','retained'].includes(entry.status));assert(entry.reason.trim());if(entry.status==='revised')assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Λεξιλόγιο:')));}
 for(const m of revised.modules)for(const q of m.items)assert.equal(new Set(q.options.map(x=>x.normalize('NFC').toLowerCase().trim())).size,q.options.length);
 console.log('Lexical review ledger: 200 entries; normalized options unique.');
+
+const secondReview=JSON.parse(readFileSync(new URL('../docs/review-var-com-dia.json',import.meta.url),'utf8'));
+assert.equal(secondReview.length,280);
+assert.equal(new Set(secondReview.map(x=>x.id)).size,280);
+for(const entry of secondReview){assert(oldIds.has(entry.id));assert(['revised','retained_preliminary'].includes(entry.status));assert(entry.reason.trim());if(entry.status==='revised')assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Επικοινωνία και ποικιλίες:')));}
+console.log('Second review ledger: 280 entries.');
