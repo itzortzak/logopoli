@@ -180,7 +180,7 @@ for(const [id,q] of surveyQuestions5h){
   assert(Number.isInteger(value),id);
   assert(q.answer.includes(value+' από τα '+s.n+' άτομα'),id);
  }else if(id.startsWith('com-')){
-  const max=Math.max(...s.values), winners=s.labels.filter((_,i)=>s.values[i]===max);
+  const max=Math.max(...s.values), winners=Array.from(s.labels).filter((_,i)=>s.values[i]===max);
   assert(q.answer.includes('υποθετική')&&q.answer.includes(s.n+' ατόμων'),id);
   assert.deepEqual([...q.answer.matchAll(/«([^»]+)»/g)].map(m=>m[1]),winners,id);
   assert(q.answer.includes(winners.length>1?'('+max+' απαντήσεις η καθεμία)':'('+max+')'),id);
