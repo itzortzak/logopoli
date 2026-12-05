@@ -23,3 +23,25 @@ let linked094=0;for(const [id,p] of Object.entries(bank094.cases)){assert.equal(
 assert.equal(linked094,370);
 const old=runInNewContext(scripts[0]+'\n;modules');for(let i=0;i<old.length;i++)assert.equal(JSON.stringify(modules[i].items.slice(0,old[i].items.length)),JSON.stringify(old[i].items));
 console.log('v0.9.4: 370 linked activities; 1000 previous activities unchanged');
+
+const review=readFileSync(new URL('../content/v095-review.js',import.meta.url),'utf8');
+assert(html.includes('<script src="content/v095-review.js"></script>'));
+new Function(review);
+const revised=runInNewContext(scripts[0]+'\n'+extra+'\n'+review+'\n;({modules,packetLinks,packetById,review095})');
+const oldIds=new Set(),newPrompts=new Set();
+let changes=0,levelChanges=0;
+for(let j=0;j<modules.length;j++){
+ const m=modules[j],n=revised.modules[j];
+ assert.equal(m.id,n.id);assert.equal(m.items.length,n.items.length);
+ for(let i=0;i<m.items.length;i++){
+  const id=m.id+'-'+i,q=n.items[i],previous=m.items[i],patch=revised.review095.patches[id];oldIds.add(id);
+  assert(q.prompt.trim()&&q.why.trim()&&(q.source||n.source).trim(),id);assert(!newPrompts.has(q.prompt.trim()),id);newPrompts.add(q.prompt.trim());
+  assert([1,2,3].includes(q.level),id);assert.equal(new Set(q.options).size,q.options.length,id);
+  if(q.type==='choice')assert.equal(q.options.filter(a=>a===q.answer).length,1,id);else if(q.type==='order')assert.equal(JSON.stringify([...q.options].sort()),JSON.stringify([...q.answer].sort()),id);else assert.fail(id);
+  assert.equal(JSON.stringify(q),JSON.stringify({...previous,...(patch||{})}),id);
+  if(patch){changes++;assert(revised.review095.reasons[id]?.length,id);assert(!('caseId' in patch)&&!('packet' in patch)&&!('context' in patch),id);}
+  if(q.level!==previous.level)levelChanges++;
+ }
+}
+assert.equal(newPrompts.size,1500);assert.equal(Object.keys(revised.packetById).length,57);assert.equal(changes,Object.keys(revised.review095.patches).length);assert(Object.keys(revised.review095.patches).every(id=>oldIds.has(id)));
+console.log(JSON.stringify({version:'v0.9.5',activities:newPrompts.size,reviewed:changes,levelChanges,folders:Object.keys(revised.packetById).length},null,2));

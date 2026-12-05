@@ -16,7 +16,8 @@ jobs:
       - run: node tests/validate-bank.mjs
 
       - run: node scripts/build-standalone.mjs
+      - run: node scripts/audit-bank.mjs
       - uses: actions/upload-artifact@v4
         with:
-          name: Logopoli-v0.9.4-standalone
-          path: dist/Logopoli_v0.9.4.html
+          name: Logopoli-v0.9.5-standalone-and-audit
+          path: dist/
