@@ -129,5 +129,22 @@ assert.equal(difficulty5st1.rows.length,875);
 assert.equal(new Set([...difficulty5st1.rows.map(x=>x.id),...difficulty5st1.notReviewed]).size,1500);
 assert.equal(difficulty5st1.changes.length,479);
 for(const entry of difficulty5st1.rows){assert(oldIds.has(entry.id));assert([1,2,3].includes(entry.level));assert.equal(map5c.get(entry.id).level,entry.level);if(entry.previous!==entry.level)assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Διαβάθμιση 5ΣΤ1:')));}
-assert.deepEqual([1,2,3].map(l=>[...map5c.values()].filter(q=>q.level===l).length),difficulty5st1.distribution.after);
+// The intermediate distribution is reconstructed in the 5ST2 validation below.
 console.log('Difficulty 5ST1: 875 provisional reviews; 479 level revisions.');
+
+const difficulty5st2=JSON.parse(readFileSync(new URL('../docs/review-horizontal-5st2.json',import.meta.url),'utf8'));
+assert.equal(difficulty5st2.rows.length,625);
+assert.deepEqual(difficulty5st2.rows.map(x=>x.id).sort(),difficulty5st1.notReviewed.slice().sort());
+assert.equal(new Set([...difficulty5st1.rows,...difficulty5st2.rows].map(x=>x.id)).size,1500);
+assert.equal(difficulty5st2.changes.length,197);
+for(const e of difficulty5st2.rows){assert.equal(map5c.get(e.id).level,e.level);if(e.previous!==e.level)assert(revised.review095.reasons[e.id].some(x=>x.startsWith('v1.0-rc.1 / Διαβάθμιση 5ΣΤ2:')));}
+const previousLevels5st2=new Map(difficulty5st2.rows.map(e=>[e.id,e.previous]));
+assert.deepEqual([1,2,3].map(l=>[...map5c.entries()].filter(([id,q])=>(previousLevels5st2.get(id)??q.level)===l).length),difficulty5st1.distribution.after);
+assert.deepEqual([1,2,3].map(l=>[...map5c.values()].filter(q=>q.level===l).length),difficulty5st2.distribution.after);
+assert.equal(difficulty5st2.distractors.length,20);
+assert.equal(new Set(difficulty5st2.distractors.map(e=>e.replacement)).size,20);
+for(const e of difficulty5st2.distractors){const q=map5c.get(e.id);assert(q.options.includes(e.replacement));assert(!q.options.includes(e.previous));assert.notEqual(q.answer,e.replacement);assert(revised.review095.reasons[e.id].some(x=>x.startsWith('v1.0-rc.1 / Παραπλανητές 5ΣΤ2:')));}
+assert.equal(new Set([...map5c.values()].map(q=>q.prompt.normalize('NFC').toLowerCase().trim())).size,1500);
+assert.equal(new Set([...map5c.values()].map(q=>q.why.normalize('NFC').toLowerCase().trim())).size,1500);
+assert.equal([...map5c.values()].filter(flagged5c).length,0);
+console.log('Difficulty 5ST2: 625 remaining items reviewed; 197 level revisions and 20 contextual distractors.');

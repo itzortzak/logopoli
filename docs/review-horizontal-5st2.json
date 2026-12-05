@@ -1,0 +1,5595 @@
+{
+  "base": "dae15c66065d815f2391e83f05a699d1bb06336d",
+  "method": "Provisional cognitive-demand classification based on remaining prompts and recorded answers. Not empirical item difficulty; not full review of distractors or contexts.",
+  "rules": {
+    "R": [
+      1,
+      "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    ],
+    "T": [
+      2,
+      "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    ],
+    "O": [
+      2,
+      "Ανασύνθεση δοσμένης ακολουθίας με σαφείς χρονικούς ή διαρθρωτικούς δείκτες."
+    ],
+    "D": [
+      2,
+      "Ανάγνωση και σύγκριση αριθμητικών δεδομένων ή διάκριση υποθετικού δείγματος από γενίκευση."
+    ],
+    "S": [
+      3,
+      "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    ],
+    "E": [
+      3,
+      "Αξιολόγηση επάρκειας τεκμηρίων, εναλλακτικών ερμηνειών ή σχέσης ισχυρισμού και δεδομένων."
+    ],
+    "A": [
+      2,
+      "Αναγνώριση ή εφαρμογή κριτηρίου σε σύντομο κείμενο· δεν απαιτείται αυτοτελής παραγωγή λόγου."
+    ]
+  },
+  "distribution": {
+    "before": [
+      325,
+      946,
+      229
+    ],
+    "after": [
+      458,
+      876,
+      166
+    ]
+  },
+  "stations": [
+    {
+      "id": "lex",
+      "name": "Πλατεία των Λέξεων",
+      "before": [
+        49,
+        117,
+        34
+      ],
+      "after": [
+        103,
+        97,
+        0
+      ],
+      "reviewed": 200,
+      "changed": 75
+    },
+    {
+      "id": "var",
+      "name": "Μουσείο της Γλώσσας",
+      "before": [
+        33,
+        67,
+        0
+      ],
+      "after": [
+        35,
+        65,
+        0
+      ],
+      "reviewed": 15,
+      "changed": 4
+    },
+    {
+      "id": "com",
+      "name": "Δημαρχείο",
+      "before": [
+        10,
+        50,
+        40
+      ],
+      "after": [
+        16,
+        46,
+        38
+      ],
+      "reviewed": 21,
+      "changed": 8
+    },
+    {
+      "id": "dia",
+      "name": "Καφέ του Διαλόγου",
+      "before": [
+        6,
+        69,
+        5
+      ],
+      "after": [
+        8,
+        68,
+        4
+      ],
+      "reviewed": 16,
+      "changed": 9
+    },
+    {
+      "id": "desc",
+      "name": "Πινακοθήκη",
+      "before": [
+        33,
+        61,
+        6
+      ],
+      "after": [
+        40,
+        57,
+        3
+      ],
+      "reviewed": 20,
+      "changed": 10
+    },
+    {
+      "id": "nar",
+      "name": "Κινηματογράφος",
+      "before": [
+        39,
+        54,
+        7
+      ],
+      "after": [
+        44,
+        56,
+        0
+      ],
+      "reviewed": 30,
+      "changed": 12
+    },
+    {
+      "id": "par",
+      "name": "Αρχιτεκτονικό Εργαστήριο",
+      "before": [
+        6,
+        109,
+        35
+      ],
+      "after": [
+        20,
+        102,
+        28
+      ],
+      "reviewed": 33,
+      "changed": 21
+    },
+    {
+      "id": "coh",
+      "name": "Γέφυρα της Συνοχής",
+      "before": [
+        11,
+        87,
+        2
+      ],
+      "after": [
+        19,
+        81,
+        0
+      ],
+      "reviewed": 25,
+      "changed": 10
+    },
+    {
+      "id": "edit",
+      "name": "Εκδοτικός Οίκος",
+      "before": [
+        77,
+        122,
+        1
+      ],
+      "after": [
+        103,
+        97,
+        0
+      ],
+      "reviewed": 186,
+      "changed": 27
+    },
+    {
+      "id": "read",
+      "name": "Βιβλιοθήκη",
+      "before": [
+        45,
+        51,
+        4
+      ],
+      "after": [
+        50,
+        48,
+        2
+      ],
+      "reviewed": 20,
+      "changed": 6
+    },
+    {
+      "id": "sum",
+      "name": "Σταθμός της Περίληψης",
+      "before": [
+        5,
+        34,
+        41
+      ],
+      "after": [
+        3,
+        39,
+        38
+      ],
+      "reviewed": 16,
+      "changed": 5
+    },
+    {
+      "id": "the",
+      "name": "Θέατρο",
+      "before": [
+        4,
+        55,
+        1
+      ],
+      "after": [
+        7,
+        53,
+        0
+      ],
+      "reviewed": 14,
+      "changed": 4
+    },
+    {
+      "id": "news",
+      "name": "Εφημερίδα της Πόλης",
+      "before": [
+        3,
+        44,
+        13
+      ],
+      "after": [
+        5,
+        42,
+        13
+      ],
+      "reviewed": 15,
+      "changed": 4
+    },
+    {
+      "id": "crit",
+      "name": "Αγορά των Ιδεών",
+      "before": [
+        4,
+        26,
+        40
+      ],
+      "after": [
+        5,
+        25,
+        40
+      ],
+      "reviewed": 14,
+      "changed": 2
+    }
+  ],
+  "rows": [
+    {
+      "id": "lex-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-1",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-2",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-5",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-6",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-7",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-8",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-9",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-10",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-11",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-12",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-13",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-14",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-15",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-16",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-17",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-18",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-19",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-20",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-21",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-22",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-23",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-24",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-25",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-26",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-27",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-28",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-29",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-30",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-31",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-32",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-33",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-34",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-35",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-36",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-37",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-38",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-39",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-40",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-41",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-42",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-43",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-44",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-45",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-46",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-47",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-48",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-49",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-50",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-51",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-52",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-53",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-54",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-55",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-56",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-57",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-58",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-59",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-60",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-61",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-62",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-63",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-64",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-65",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-66",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-67",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-68",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-69",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-70",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-71",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-72",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-73",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-74",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-75",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-76",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-77",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-78",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-79",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-80",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-81",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-82",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-83",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-84",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-85",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-86",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-87",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-88",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-89",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-90",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-91",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-92",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-93",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-94",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-95",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-96",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-97",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-98",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-99",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-100",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-101",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-102",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-103",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-104",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-105",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-106",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-107",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-108",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-109",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-110",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-111",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-112",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-113",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-114",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-115",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-116",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-117",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-118",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-119",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-120",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-121",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-122",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-123",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-124",
+      "previous": 1,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-125",
+      "previous": 1,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-126",
+      "previous": 1,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-127",
+      "previous": 1,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-128",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-129",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-130",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-131",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-132",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-133",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-134",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-135",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-136",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-137",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-138",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-139",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-140",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-141",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-142",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-143",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-144",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-145",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-146",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-147",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-148",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-149",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-150",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-151",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-152",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-153",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-154",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-155",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-156",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-157",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-158",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-159",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-160",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-161",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-162",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-163",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-164",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-165",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-166",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-167",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-168",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-169",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-170",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-171",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-172",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-173",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-174",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-175",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-176",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-177",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-178",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-179",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-180",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-181",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-182",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-183",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-184",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-185",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-186",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-187",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-188",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-189",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-190",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-191",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-192",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-193",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "lex-194",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-195",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-196",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-197",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-198",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "lex-199",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "var-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "var-2",
+      "previous": 1,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "var-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "var-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "var-5",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "var-8",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "var-9",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "var-13",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "var-14",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "var-16",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "var-18",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "var-20",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "var-24",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "var-28",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "var-32",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "com-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-1",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-2",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-5",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-6",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "com-8",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-9",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "com-13",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "com-14",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "com-15",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "com-16",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-17",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "com-21",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-23",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-25",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "com-26",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "com-30",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "com-32",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "com-34",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "dia-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "dia-1",
+      "previous": 1,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "dia-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "dia-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "dia-5",
+      "previous": 1,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "dia-6",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "dia-7",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "dia-8",
+      "previous": 2,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "dia-9",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "dia-13",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "dia-14",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "dia-15",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "dia-16",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "dia-19",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "dia-21",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "dia-24",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "desc-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-1",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-5",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-6",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "desc-7",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-8",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "desc-11",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "desc-13",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-14",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-17",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-18",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-20",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-22",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-27",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-31",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-32",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "desc-33",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "desc-34",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-1",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "O",
+      "reason": "Ανασύνθεση δοσμένης ακολουθίας με σαφείς χρονικούς ή διαρθρωτικούς δείκτες."
+    },
+    {
+      "id": "nar-2",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-5",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-6",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-7",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-8",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-9",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-11",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-13",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "O",
+      "reason": "Ανασύνθεση δοσμένης ακολουθίας με σαφείς χρονικούς ή διαρθρωτικούς δείκτες."
+    },
+    {
+      "id": "nar-14",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-15",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-16",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-18",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-19",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-20",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-22",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-24",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-25",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-26",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-27",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-28",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-29",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-30",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-31",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-32",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "nar-33",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "nar-34",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "par-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-1",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "O",
+      "reason": "Ανασύνθεση δοσμένης ακολουθίας με σαφείς χρονικούς ή διαρθρωτικούς δείκτες."
+    },
+    {
+      "id": "par-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-5",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-6",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-7",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-8",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-11",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "O",
+      "reason": "Ανασύνθεση δοσμένης ακολουθίας με σαφείς χρονικούς ή διαρθρωτικούς δείκτες."
+    },
+    {
+      "id": "par-12",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-13",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-14",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "par-17",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "par-18",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-19",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-21",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-22",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-23",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "par-24",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-25",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-26",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-28",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "par-30",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "par-32",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "par-33",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "par-35",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "par-36",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "par-37",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "par-38",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "par-40",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "par-42",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "par-43",
+      "previous": 2,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "par-47",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-1",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-2",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-5",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-8",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-11",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-12",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-13",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-14",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-15",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-17",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-18",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-19",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-20",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-21",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-23",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-26",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-27",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-28",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "coh-29",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-30",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-33",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "coh-34",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-1",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-5",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-6",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-7",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-8",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-11",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-12",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-13",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-14",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-16",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-17",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-18",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-19",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-20",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-21",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-22",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-23",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-24",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-25",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-26",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-27",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-28",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-29",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-30",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-31",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-32",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-33",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-34",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-35",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-36",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-37",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-38",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-39",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-40",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-41",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-42",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-43",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-44",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-45",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-46",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-47",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-48",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-51",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-52",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-53",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-54",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-55",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-56",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-58",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-60",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-61",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-62",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-63",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-65",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-66",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-67",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-69",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-70",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-71",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-72",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-73",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-74",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-75",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-76",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-77",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-78",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-79",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-80",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-81",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-82",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-83",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-84",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-85",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-86",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-87",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-88",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-89",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-90",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-91",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-92",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-93",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-94",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-95",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-96",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-97",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-98",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-99",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-100",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-101",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-102",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-103",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-104",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-105",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-106",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-107",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-108",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-109",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-110",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-111",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-112",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-113",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-114",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-115",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-116",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-117",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-118",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-119",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-120",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-121",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-122",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-123",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-124",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-125",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-126",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-127",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-128",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-129",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-130",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-131",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-132",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-133",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-134",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-136",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-138",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-139",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-142",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-143",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-144",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-145",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-146",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-147",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-148",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-149",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-150",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-151",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-152",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-153",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-154",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-155",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-156",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-157",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-158",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-159",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-160",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-161",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-162",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-163",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-164",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-165",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-166",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-167",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-168",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-169",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-170",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-171",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-172",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-173",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-174",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-175",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-176",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-177",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-178",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-179",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-180",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-181",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-182",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-183",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-184",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-185",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-186",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-187",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-188",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-189",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-190",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-191",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-192",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-193",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-194",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-195",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "edit-196",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-197",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-198",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "edit-199",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "read-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-1",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-2",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "read-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-5",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "read-6",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-7",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-8",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "read-11",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-12",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "read-13",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-14",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-15",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-16",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-17",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-18",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-19",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-21",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "read-24",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "sum-0",
+      "previous": 1,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "sum-1",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "sum-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "sum-4",
+      "previous": 1,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "sum-5",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "sum-6",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "sum-7",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "sum-8",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "sum-11",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "sum-12",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "sum-13",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "sum-14",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "sum-15",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "sum-16",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "sum-19",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "sum-21",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "the-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "the-1",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "the-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "the-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "the-5",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "the-6",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "the-7",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "the-8",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "the-11",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "the-12",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "the-13",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "the-14",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "the-18",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "the-19",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "news-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "news-1",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "O",
+      "reason": "Ανασύνθεση δοσμένης ακολουθίας με σαφείς χρονικούς ή διαρθρωτικούς δείκτες."
+    },
+    {
+      "id": "news-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "news-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "news-5",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "news-6",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "news-7",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "news-8",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "news-10",
+      "previous": 3,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "news-11",
+      "previous": 2,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "news-12",
+      "previous": 2,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "news-14",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "news-15",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "news-16",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "news-19",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "E",
+      "reason": "Αξιολόγηση επάρκειας τεκμηρίων, εναλλακτικών ερμηνειών ή σχέσης ισχυρισμού και δεδομένων."
+    },
+    {
+      "id": "crit-0",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "crit-1",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "crit-3",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "crit-4",
+      "previous": 1,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "crit-5",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "crit-6",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "crit-7",
+      "previous": 2,
+      "level": 2,
+      "method": "targeted_item",
+      "criterion": "T",
+      "reason": "Τοπική ερμηνεία, αναδιατύπωση ή εφαρμογή γλωσσικού/επικοινωνιακού κριτηρίου."
+    },
+    {
+      "id": "crit-8",
+      "previous": 2,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "E",
+      "reason": "Αξιολόγηση επάρκειας τεκμηρίων, εναλλακτικών ερμηνειών ή σχέσης ισχυρισμού και δεδομένων."
+    },
+    {
+      "id": "crit-11",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "crit-13",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "crit-14",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "crit-18",
+      "previous": 3,
+      "level": 1,
+      "method": "targeted_item",
+      "criterion": "R",
+      "reason": "Εντοπισμός ρητής πληροφορίας ή αναγνώριση σαφούς γλωσσικού γνωρίσματος."
+    },
+    {
+      "id": "crit-19",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "S",
+      "reason": "Σύνθεση πληροφοριών από διαφορετικά κείμενα ή συνεκτίμηση περισσότερων ουσιωδών περιορισμών."
+    },
+    {
+      "id": "crit-24",
+      "previous": 3,
+      "level": 3,
+      "method": "targeted_item",
+      "criterion": "E",
+      "reason": "Αξιολόγηση επάρκειας τεκμηρίων, εναλλακτικών ερμηνειών ή σχέσης ισχυρισμού και δεδομένων."
+    }
+  ],
+  "changes": [
+    "lex-10",
+    "lex-11",
+    "lex-16",
+    "lex-21",
+    "lex-26",
+    "lex-27",
+    "lex-28",
+    "lex-29",
+    "lex-30",
+    "lex-31",
+    "lex-35",
+    "lex-38",
+    "lex-42",
+    "lex-44",
+    "lex-48",
+    "lex-49",
+    "lex-51",
+    "lex-52",
+    "lex-55",
+    "lex-59",
+    "lex-61",
+    "lex-62",
+    "lex-64",
+    "lex-68",
+    "lex-71",
+    "lex-86",
+    "lex-88",
+    "lex-92",
+    "lex-93",
+    "lex-95",
+    "lex-96",
+    "lex-98",
+    "lex-100",
+    "lex-102",
+    "lex-105",
+    "lex-109",
+    "lex-113",
+    "lex-117",
+    "lex-124",
+    "lex-125",
+    "lex-126",
+    "lex-127",
+    "lex-140",
+    "lex-145",
+    "lex-146",
+    "lex-156",
+    "lex-158",
+    "lex-159",
+    "lex-162",
+    "lex-165",
+    "lex-167",
+    "lex-168",
+    "lex-174",
+    "lex-177",
+    "lex-178",
+    "lex-180",
+    "lex-181",
+    "lex-182",
+    "lex-183",
+    "lex-184",
+    "lex-185",
+    "lex-186",
+    "lex-187",
+    "lex-188",
+    "lex-189",
+    "lex-190",
+    "lex-191",
+    "lex-192",
+    "lex-193",
+    "lex-194",
+    "lex-195",
+    "lex-196",
+    "lex-197",
+    "lex-198",
+    "lex-199",
+    "var-2",
+    "var-8",
+    "var-13",
+    "var-20",
+    "com-8",
+    "com-13",
+    "com-15",
+    "com-16",
+    "com-21",
+    "com-23",
+    "com-26",
+    "com-34",
+    "dia-1",
+    "dia-5",
+    "dia-6",
+    "dia-8",
+    "dia-9",
+    "dia-14",
+    "dia-15",
+    "dia-16",
+    "dia-21",
+    "desc-7",
+    "desc-11",
+    "desc-13",
+    "desc-14",
+    "desc-22",
+    "desc-27",
+    "desc-31",
+    "desc-32",
+    "desc-33",
+    "desc-34",
+    "nar-8",
+    "nar-11",
+    "nar-14",
+    "nar-15",
+    "nar-25",
+    "nar-26",
+    "nar-27",
+    "nar-29",
+    "nar-30",
+    "nar-31",
+    "nar-33",
+    "nar-34",
+    "par-5",
+    "par-6",
+    "par-7",
+    "par-8",
+    "par-12",
+    "par-13",
+    "par-18",
+    "par-19",
+    "par-21",
+    "par-22",
+    "par-24",
+    "par-25",
+    "par-26",
+    "par-30",
+    "par-32",
+    "par-33",
+    "par-37",
+    "par-38",
+    "par-42",
+    "par-43",
+    "par-47",
+    "coh-5",
+    "coh-11",
+    "coh-13",
+    "coh-17",
+    "coh-18",
+    "coh-19",
+    "coh-20",
+    "coh-21",
+    "coh-33",
+    "coh-34",
+    "edit-1",
+    "edit-13",
+    "edit-14",
+    "edit-17",
+    "edit-18",
+    "edit-27",
+    "edit-39",
+    "edit-41",
+    "edit-51",
+    "edit-53",
+    "edit-54",
+    "edit-58",
+    "edit-62",
+    "edit-63",
+    "edit-88",
+    "edit-89",
+    "edit-98",
+    "edit-99",
+    "edit-102",
+    "edit-104",
+    "edit-107",
+    "edit-113",
+    "edit-115",
+    "edit-116",
+    "edit-119",
+    "edit-192",
+    "edit-193",
+    "read-2",
+    "read-6",
+    "read-7",
+    "read-11",
+    "read-19",
+    "read-21",
+    "sum-0",
+    "sum-4",
+    "sum-12",
+    "sum-14",
+    "sum-15",
+    "the-6",
+    "the-7",
+    "the-14",
+    "the-19",
+    "news-6",
+    "news-10",
+    "news-11",
+    "news-12",
+    "crit-8",
+    "crit-18"
+  ],
+  "distractors": [
+    {
+      "id": "news-40",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Επιλογή χρήσεων της αυλής χωρίς μέτρηση των διαθέσιμων επιφανειών",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-41",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Ενιαίο ύφος σε όλα τα στάδια της σχολικής συνέντευξης",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-42",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Αντικατάσταση των τοπικών λέξεων στη μαρτυρία με κοινό λεξιλόγιο",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-43",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Νεοελληνική απόδοση των επιστολών αντί διατήρησης του πρωτοτύπου",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-44",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Μία κοινή εβδομαδιαία δραστηριότητα για όλα τα μέλη του ομίλου",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-45",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Πρόγραμμα μουσικής εκδήλωσης με αποκλειστικά ένα μουσικό είδος",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-46",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Δημοσίευση μόνο των χρόνων των νικητών του σχολικού αγώνα",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-47",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Σχεδιασμός σχολικού περιπάτου με αποκλειστικό κριτήριο τη θέα",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-48",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Σύγκριση προϊόντων αποκλειστικά βάσει των διαφημιστικών συνθημάτων",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-49",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Επιλογή δημοφιλούς ανάρτησης χωρίς αναζήτηση της αρχικής πηγής",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-50",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Τα μεταλλικά κουμπιά ως ασφαλής απόδειξη της επίσημης χρήσης του γιλέκου",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-51",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Κοινή συγκέντρωση υφασμάτων ανεξάρτητα από την κατάστασή τους",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-52",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Διατήρηση του αρχικού σκίτσου που σατιρίζει συγκεκριμένο συμμαθητή",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-53",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Αφαίρεση κάθε υπερβολής από το σχολικό χρονογράφημα",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-54",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Η προσωπική εντύπωση της επιβλητικότητας ως αντικειμενικό γνώρισμα της όψης",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-55",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Ανασύσταση του παλιού δρόμου αποκλειστικά από τη μνήμη του κατοίκου",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-56",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Επιλογή σχολικής ταινίας αποκλειστικά με βάση τις ψήφους",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-57",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Σύγκριση των χρόνων των δύο αγώνων ανεξάρτητα από τις διαδρομές",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-58",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Αποκλειστική προτεραιότητα της έντυπης έκδοσης της σχολικής εφημερίδας",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    },
+    {
+      "id": "news-59",
+      "previous": "Οι προτιμήσεις του δείγματος αποδεικνύουν τι θέλουν όλοι οι μαθητές",
+      "replacement": "Υιοθέτηση του διαφημιστικού συνθήματος ως τεκμηριωμένης πληροφορίας",
+      "reason": "Αντικατάσταση κοινού παραπλανητή από θεματικά ειδικό τίτλο που αποδίδει εσφαλμένα μια αρχική πρόταση, ένα κριτήριο ή ένα συμπέρασμα των Α/Β."
+    }
+  ]
+}
