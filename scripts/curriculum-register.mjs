@@ -43,6 +43,10 @@ const paragraph=JSON.parse(read('docs/curriculum-par-5ib3c.json'));
 const paragraphById=new Map();
 for(const g of paragraph.groups)for(const id of g.ids){assert(/^par-\d+$/.test(id)&&!paragraphById.has(id)&&!editingById.has(id)&&!lexicalById.has(id),id);assert(g.url&&g.page>0&&g.goal&&g.basis,id);paragraphById.set(id,g);}
 assert.equal(paragraphById.size,150);
+const cohesion=JSON.parse(read('docs/curriculum-coh-5ib3d.json'));
+const cohesionById=new Map();
+for(const g of cohesion.groups)for(const id of g.ids){assert(/^coh-\d+$/.test(id)&&!cohesionById.has(id)&&!paragraphById.has(id)&&!editingById.has(id)&&!lexicalById.has(id),id);assert(g.url&&g.section&&g.page===null&&g.goal&&g.basis,id);cohesionById.set(id,g);}
+assert.equal(cohesionById.size,100);
 const rows=[];
 for(const m of modules){
  const [domain,process,goal,anchor,chapter]=station[m.id]||[];
@@ -54,8 +58,8 @@ for(const m of modules){
   let target=goal,classification='Προκαταρκτική αντιστοίχιση βάσει σταθμού';
   if(q.type==='order'){target='Να ανασυνθέτει τη νοηματική ή χρονική ακολουθία των παρεχόμενων στοιχείων.';classification+=' και τύπου διάταξης';}
   if(q.dataQuestion){target='Να ερμηνεύει ή να αποδίδει με ακρίβεια τα υποθετικά αριθμητικά δεδομένα του φακέλου.';classification+=' και σήμανσης αριθμητικού τεκμηρίου';}
-  const specific=lexicalById.get(id)||editingById.get(id)||paragraphById.get(id);
-  if(specific){target=specific.goal;classification='Χειροκίνητη αντιστοίχιση του ζητουμένου με ενότητα αναφοράς ('+(paragraphById.has(id)?'5ΙΒ3γ':editingById.has(id)?'5ΙΒ3β':'5ΙΒ3α')+')';}
+  const specific=lexicalById.get(id)||editingById.get(id)||paragraphById.get(id)||cohesionById.get(id);
+  if(specific){target=specific.goal;classification='Χειροκίνητη αντιστοίχιση του ζητουμένου με ενότητα αναφοράς ('+(cohesionById.has(id)?'5ΙΒ3δ':paragraphById.has(id)?'5ΙΒ3γ':editingById.has(id)?'5ΙΒ3β':'5ΙΒ3α')+')';}
   const linkStatus=sourceIds.length?'Ταυτοποιημένη πηγή σε επίπεδο εγγραφής· εκκρεμεί αντιστοίχιση σελίδας και άσκησης':'Χρειάζεται ταυτοποίηση της καταχωρισμένης αναφοράς';
   rows.push({id,station:m.name,domain,process,goal:target,level:q.level,demand:demands[q.level],type:q.type,folder,folderTitle:folder?packetById[folder]?.title||'':'',prompt:q.prompt,source,sourceIds,sourceUrls:sourceIds.map(k=>refs[k].url),anchor,chapter,anchorUrl:refs[anchor].url,classification,linkStatus,specificTopic:specific?.topic||'',specificSection:specific?.section||'',sectionStart:specific?.page||'',specificSourceUrl:specific?(specific.url||lexical.url):'',sectionEvidence:specific?.basis||'',review:'Εκκρεμεί ανεξάρτητη επαλήθευση ανά άσκηση'});
  }
@@ -63,12 +67,12 @@ for(const m of modules){
 assert.equal(rows.length,1500);assert.equal(new Set(rows.map(r=>r.id)).size,1500);
 for(const r of rows){assert(r.goal&&r.source&&r.demand&&r.anchorUrl,r.id);assert(!r.folder||r.folderTitle,r.id);}
 assert.equal(rows.filter(r=>r.classification.includes('αριθμητικού')).length,35);
-assert.equal(rows.filter(r=>r.specificSection).length,550);
-assert(rows.filter(r=>r.specificSection).every(r=>(r.id.startsWith('lex-')||r.id.startsWith('edit-')||r.id.startsWith('par-'))&&r.sectionStart>0&&r.specificSourceUrl));
+assert.equal(rows.filter(r=>r.specificSection).length,650);
+assert(rows.filter(r=>r.specificSection).every(r=>(r.id.startsWith('lex-')||r.id.startsWith('edit-')||r.id.startsWith('par-')||r.id.startsWith('coh-'))&&(r.sectionStart>0||(r.id.startsWith('coh-')&&r.sectionStart===''))&&r.specificSourceUrl));
 const columns={id:'Κωδικός',station:'Σταθμός',domain:'Διδακτικό αντικείμενο',process:'Ενδεικτικές διαδικασίες οδηγιών (σε επίπεδο σταθμού)',goal:'Προτεινόμενος μαθησιακός στόχος',level:'Επίπεδο (προκαταρκτικό)',demand:'Ενδεικτική γνωστική απαίτηση',type:'Τύπος',folder:'Κωδικός φακέλου',folderTitle:'Τίτλος φακέλου',prompt:'Εκφώνηση',source:'Υφιστάμενη αναφορά (μη επαληθευμένη ανά άσκηση)',sourceIds:'Ταυτοποιημένες πηγές',sourceUrls:'Σύνδεσμοι πηγών',anchor:'Βασική πηγή σταθμού',chapter:'Ενότητα αναφοράς σταθμού',anchorUrl:'Σύνδεσμος βασικής πηγής',classification:'Μέθοδος αντιστοίχισης',linkStatus:'Κατάσταση βιβλιογραφικού ελέγχου',specificTopic:'Ειδικό διδακτικό αντικείμενο',specificSection:'Ειδική ενότητα αναφοράς',sectionStart:'Σελίδα έναρξης ενότητας (όχι θέση άσκησης)',specificSourceUrl:'Ψηφιακό αντίτυπο ειδικής πηγής',sectionEvidence:'Βάση και όρια ειδικής αντιστοίχισης',review:'Κατάσταση ανεξάρτητου ελέγχου'};
 const csv=v=>'"'+String(Array.isArray(v)?v.join(' | '):v??'').replaceAll('"','""')+'"';
 const keys=Object.keys(columns), lines=[keys.map(k=>csv(columns[k])).join(','),...rows.map(r=>keys.map(k=>csv(r[k])).join(','))];
-const summary={total:rows.length,stationCounts:Object.fromEntries(modules.map(m=>[m.id,m.items.length])),levelCounts:Object.fromEntries([1,2,3].map(l=>[l,rows.filter(r=>r.level===l).length])),identifiedSources:rows.filter(r=>r.sourceIds.length).length,unidentifiedSources:rows.filter(r=>!r.sourceIds.length).length,manuallyMappedSections:rows.filter(r=>r.specificSection).length,manuallyMappedByStation:{lex:rows.filter(r=>r.id.startsWith('lex-')&&r.specificSection).length,edit:rows.filter(r=>r.id.startsWith('edit-')&&r.specificSection).length,par:rows.filter(r=>r.id.startsWith('par-')&&r.specificSection).length},individuallyVerified:0,linkedFolders:rows.filter(r=>r.folder).length,sourceRegistry:refs};
+const summary={total:rows.length,stationCounts:Object.fromEntries(modules.map(m=>[m.id,m.items.length])),levelCounts:Object.fromEntries([1,2,3].map(l=>[l,rows.filter(r=>r.level===l).length])),identifiedSources:rows.filter(r=>r.sourceIds.length).length,unidentifiedSources:rows.filter(r=>!r.sourceIds.length).length,manuallyMappedSections:rows.filter(r=>r.specificSection).length,manuallyMappedByStation:{lex:rows.filter(r=>r.id.startsWith('lex-')&&r.specificSection).length,edit:rows.filter(r=>r.id.startsWith('edit-')&&r.specificSection).length,par:rows.filter(r=>r.id.startsWith('par-')&&r.specificSection).length,coh:rows.filter(r=>r.id.startsWith('coh-')&&r.specificSection).length},individuallyVerified:0,linkedFolders:rows.filter(r=>r.folder).length,sourceRegistry:refs};
 mkdirSync(new URL('dist/',root),{recursive:true});
 writeFileSync(new URL('dist/Logopoli_v1.0-rc.1_curriculum.csv',root),'\uFEFF'+lines.join('\r\n')+'\r\n');
 writeFileSync(new URL('dist/Logopoli_v1.0-rc.1_curriculum.json',root),JSON.stringify({summary,rows},null,2)+'\n');
