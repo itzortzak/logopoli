@@ -21,6 +21,18 @@ console.log(JSON.stringify({total:prompts.size,counts,linked},null,2));
 assert.equal(bank094.items.length,500);assert.equal(Object.keys(bank094.cases).length,20);
 let linked094=0;for(const [id,p] of Object.entries(bank094.cases)){assert.equal(p.survey.values.reduce((a,b)=>a+b,0),p.survey.n);assert.equal(p.survey.labels.length,p.survey.values.length);for(const {m,i} of packetLinks[id]){assert.equal(m.items[i].caseId,id);assert(m.items[i].context.includes(p.context));linked094++;}}
 assert.equal(linked094,370);
+/* 5Ζ: verify the hypothetical survey data against the actual written evidence. */
+for(const [id,p] of Object.entries(bank094.cases)){
+ const s=p.survey;
+ assert(Number.isInteger(s.n)&&s.n>0,id);
+ assert(s.values.every(v=>Number.isInteger(v)&&v>=0),id);
+ assert.equal(new Set(s.labels).size,s.labels.length,id);
+ const evidence=p.context.split('Γ — Υποθετική μικροέρευνα')[1];
+ assert(evidence&&evidence.includes(s.question),id);
+ assert(evidence.includes(`(${s.n} άτομα, μία επιλογή ανά άτομο)`),id);
+ for(const [i,label] of s.labels.entries())assert(evidence.includes(`${label}: ${s.values[i]}`),id);
+}
+
 const old=runInNewContext(scripts[0]+'\n;modules');for(let i=0;i<old.length;i++)assert.equal(JSON.stringify(modules[i].items.slice(0,old[i].items.length)),JSON.stringify(old[i].items));
 console.log('v0.9.4: 370 linked activities; 1000 previous activities unchanged');
 
