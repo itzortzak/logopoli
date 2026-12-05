@@ -65,3 +65,10 @@ assert.equal(new Set(thirdReview.map(x=>x.id)).size,450);
 for(const entry of thirdReview){assert(oldIds.has(entry.id));assert(['revised','retained_preliminary'].includes(entry.status));assert(entry.reason.trim());if(entry.status==='revised')assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Περιγραφή, αφήγηση και οργάνωση λόγου:')));}
 assert.equal(new Set([...lexReview,...secondReview,...thirdReview].map(x=>x.id)).size,930);
 console.log('Third review ledger: 450 entries; cumulative first-pass coverage 930.');
+
+const fourthReview=JSON.parse(readFileSync(new URL('../docs/review-edit-read-sum-the-news-crit.json',import.meta.url),'utf8'));
+assert.equal(fourthReview.length,570);
+assert.equal(new Set(fourthReview.map(x=>x.id)).size,570);
+for(const entry of fourthReview){assert(oldIds.has(entry.id));assert(['revised','retained_preliminary'].includes(entry.status));assert(entry.reason.trim());if(entry.status==='revised')assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Τέταρτος κύκλος:')));}
+assert.equal(new Set([...lexReview,...secondReview,...thirdReview,...fourthReview].map(x=>x.id)).size,1500);
+console.log('Fourth review ledger: 570 entries; cumulative first-pass coverage 1500.');
