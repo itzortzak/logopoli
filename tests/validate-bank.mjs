@@ -22,5 +22,12 @@ for (const m of modules) {
     else assert.fail('Unknown type: '+id);
   }
 }
-assert.equal(prompts.size,247);
+assert.equal(prompts.size,500);
+assert.deepEqual(counts,{"lex":65,"var":35,"com":35,"dia":25,"desc":35,"nar":35,"par":50,"coh":35,"edit":65,"read":30,"sum":25,"the":20,"news":20,"crit":25});
+const added = JSON.parse(readFileSync(new URL('../content/v092.json', import.meta.url), 'utf8'));
+assert.equal(added.length,253);
+for (const m of modules) {
+  const expectedItems=added.filter(q=>q.id===m.id).map(({id,...q})=>q);
+  assert.equal(JSON.stringify(m.items.slice(-expectedItems.length)),JSON.stringify(expectedItems));
+}
 console.log(JSON.stringify({total:prompts.size,counts},null,2));
