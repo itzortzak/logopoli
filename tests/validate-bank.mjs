@@ -45,3 +45,10 @@ for(let j=0;j<modules.length;j++){
 }
 assert.equal(newPrompts.size,1500);assert.equal(Object.keys(revised.packetById).length,57);assert.equal(changes,Object.keys(revised.review095.patches).length);assert(Object.keys(revised.review095.patches).every(id=>oldIds.has(id)));
 console.log(JSON.stringify({version:'v1.0-rc.1',activities:newPrompts.size,reviewed:changes,levelChanges,folders:Object.keys(revised.packetById).length},null,2));
+
+const lexReview=JSON.parse(readFileSync(new URL('../docs/review-lex.json',import.meta.url),'utf8'));
+assert.equal(lexReview.length,200);
+assert.equal(new Set(lexReview.map(x=>x.id)).size,200);
+for(const entry of lexReview){assert(/^lex-\d+$/.test(entry.id));assert(oldIds.has(entry.id));assert(['revised','retained'].includes(entry.status));assert(entry.reason.trim());if(entry.status==='revised')assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Λεξιλόγιο:')));}
+for(const m of revised.modules)for(const q of m.items)assert.equal(new Set(q.options.map(x=>x.normalize('NFC').toLowerCase().trim())).size,q.options.length);
+console.log('Lexical review ledger: 200 entries; normalized options unique.');
