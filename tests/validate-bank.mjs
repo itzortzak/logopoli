@@ -58,3 +58,10 @@ assert.equal(secondReview.length,280);
 assert.equal(new Set(secondReview.map(x=>x.id)).size,280);
 for(const entry of secondReview){assert(oldIds.has(entry.id));assert(['revised','retained_preliminary'].includes(entry.status));assert(entry.reason.trim());if(entry.status==='revised')assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Επικοινωνία και ποικιλίες:')));}
 console.log('Second review ledger: 280 entries.');
+
+const thirdReview=JSON.parse(readFileSync(new URL('../docs/review-desc-nar-par-coh.json',import.meta.url),'utf8'));
+assert.equal(thirdReview.length,450);
+assert.equal(new Set(thirdReview.map(x=>x.id)).size,450);
+for(const entry of thirdReview){assert(oldIds.has(entry.id));assert(['revised','retained_preliminary'].includes(entry.status));assert(entry.reason.trim());if(entry.status==='revised')assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Περιγραφή, αφήγηση και οργάνωση λόγου:')));}
+assert.equal(new Set([...lexReview,...secondReview,...thirdReview].map(x=>x.id)).size,930);
+console.log('Third review ledger: 450 entries; cumulative first-pass coverage 930.');

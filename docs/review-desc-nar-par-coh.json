@@ -1,0 +1,3152 @@
+[
+  {
+    "id": "desc-0",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "desc-1",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "desc-2",
+    "status": "revised",
+    "reason": "Διάκριση συνολικής εικόνας και υποκειμενικής εντύπωσης.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-3",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "desc-4",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "desc-5",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "desc-6",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-7",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-8",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-9",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-10",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-11",
+    "status": "revised",
+    "reason": "Διάκριση παρατήρησης, ερμηνευτικής εκτίμησης και πρόθεσης του δημιουργού.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-12",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-13",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 2
+  },
+  {
+    "id": "desc-14",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-15",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-16",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-17",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "desc-18",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "desc-19",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-20",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "desc-21",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-22",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-23",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-24",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-25",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-26",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-27",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-28",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-29",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-30",
+    "status": "revised",
+    "reason": "Αφαίρεση της μη τεκμηριωμένης χωρικής πληροφορίας «της αυλής».",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-31",
+    "status": "revised",
+    "reason": "Διάκριση ύψους και στερεομετρικού όγκου.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-32",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-33",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "desc-34",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "desc-35",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-36",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-37",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-38",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-39",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-40",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-41",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-42",
+    "status": "revised",
+    "reason": "Ακριβέστερο ζητούμενο για τη ζωγραφική απόδοση φωτεινότητας.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-43",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-44",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-45",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-46",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-47",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-48",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-49",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-50",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-51",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-52",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-53",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-54",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-55",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-56",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-57",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-58",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-59",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-60",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-61",
+    "status": "revised",
+    "reason": "Διάκριση περιγραφόμενου οπτικού τεκμηρίου από άμεσα διαθέσιμη εικόνα.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-62",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-63",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-64",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "desc-65",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-66",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-67",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-68",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-69",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-70",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-71",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-72",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-73",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-74",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-75",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-76",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-77",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-78",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-79",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-80",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-81",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-82",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-83",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-84",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-85",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-86",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-87",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-88",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-89",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-90",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-91",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-92",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-93",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-94",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-95",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-96",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-97",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-98",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "desc-99",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-0",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "nar-1",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-2",
+    "status": "revised",
+    "reason": "Σαφές ζητούμενο χρονικής σχέσης, όχι γραμματικού χρόνου.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "nar-3",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "nar-4",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "nar-5",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "nar-6",
+    "status": "revised",
+    "reason": "Διάκριση μνείας του παρελθόντος από ανάπτυξη αναδρομικής αφήγησης.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-7",
+    "status": "revised",
+    "reason": "Εισαγωγή της αφηγηματολογικής έννοιας της χρονικής έλλειψης.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-8",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-9",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-10",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-11",
+    "status": "revised",
+    "reason": "Αποφυγή γενίκευσης για την αφηγηματική εστίαση από μεμονωμένο χωρίο.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-12",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-13",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-14",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 2
+  },
+  {
+    "id": "nar-15",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 2
+  },
+  {
+    "id": "nar-16",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 1
+  },
+  {
+    "id": "nar-17",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-18",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "nar-19",
+    "status": "revised",
+    "reason": "Η ακρόαση της φωνής δεν συνεπάγεται διακοπή του περιπάτου.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-20",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-21",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-22",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-23",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-24",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "nar-25",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-26",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-27",
+    "status": "revised",
+    "reason": "Διάκριση λήθης και απώλειας.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-28",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-29",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-30",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "nar-31",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-32",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "nar-33",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-34",
+    "status": "revised",
+    "reason": "Σαφής διάκριση χρόνου ιστορίας και διάρκειας αφήγησης.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "nar-35",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-36",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-37",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-38",
+    "status": "revised",
+    "reason": "Αποφυγή σύγχυσης τελευταίου αφηγούμενου γεγονότος με κατακλείδα παραγράφου.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-39",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-40",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-41",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-42",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-43",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-44",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-45",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-46",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-47",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-48",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-49",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-50",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-51",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-52",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-53",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-54",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-55",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-56",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-57",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-58",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-59",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-60",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-61",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-62",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-63",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-64",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 1
+  },
+  {
+    "id": "nar-65",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-66",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-67",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-68",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-69",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-70",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-71",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-72",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-73",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-74",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-75",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-76",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-77",
+    "status": "revised",
+    "reason": "Διάκριση σειράς αναφοράς και αποδεδειγμένης χρονικής διαδοχής.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-78",
+    "status": "revised",
+    "reason": "Αποφυγή αυθαίρετης χρονικής ερμηνείας της παράταξης.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-79",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-80",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-81",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-82",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-83",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-84",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-85",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-86",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-87",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-88",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-89",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-90",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-91",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-92",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-93",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-94",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-95",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-96",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-97",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-98",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "nar-99",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "par-0",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "par-1",
+    "status": "revised",
+    "reason": "Ρητή επισήμανση της προαιρετικότητας της κατακλείδας.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-2",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-3",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "par-4",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "par-5",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-6",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-7",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-8",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-9",
+    "status": "revised",
+    "reason": "Αποφυγή μηχανιστικού δομικού σχήματος.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-10",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-11",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-12",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 2
+  },
+  {
+    "id": "par-13",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 2
+  },
+  {
+    "id": "par-14",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 3
+  },
+  {
+    "id": "par-15",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-16",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-17",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-18",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-19",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-20",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-21",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-22",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-23",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-24",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-25",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-26",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-27",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-28",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-29",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-30",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-31",
+    "status": "revised",
+    "reason": "Ακριβέστερος ορισμός παρομοίωσης και διάκριση από άλλες μορφές συσχέτισης.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-32",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-33",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-34",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-35",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-36",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-37",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-38",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-39",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-40",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-41",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-42",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-43",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-44",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "par-45",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-46",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-47",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-48",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-49",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "par-50",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-51",
+    "status": "revised",
+    "reason": "Ορθότερη χρήση του όρου «μέτρηση» για την επιφάνεια.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-52",
+    "status": "revised",
+    "reason": "Αποφυγή της συνεπαγωγής ότι η προφορική μαρτυρία στερείται ιστορικής αξίας χωρίς διασταύρωση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-53",
+    "status": "revised",
+    "reason": "Πιστότητα στο Α: αδιευκρίνιστο φύλο αφηγητή και ημερομηνία, όχι γενική επιγραφή.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-54",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-55",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-56",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-57",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-58",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-59",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-60",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-61",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-62",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-63",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-64",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-65",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-66",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-67",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-68",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-69",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-70",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-71",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-72",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-73",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-74",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-75",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-76",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-77",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-78",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-79",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-80",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-81",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-82",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-83",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-84",
+    "status": "revised",
+    "reason": "Αναγνώριση συνδυασμού παραδείγματος και αντιπαραβολής.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-85",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-86",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-87",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-88",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-89",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-90",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-91",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-92",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-93",
+    "status": "revised",
+    "reason": "Διάκριση γραμματικής σχέσης σκοπού και νοηματικής σχέσης προϋπόθεσης.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-94",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-95",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-96",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-97",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-98",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-99",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-100",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-101",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-102",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-103",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-104",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-105",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-106",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-107",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-108",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-109",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-110",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-111",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-112",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-113",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-114",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-115",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-116",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-117",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-118",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-119",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-120",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-121",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-122",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-123",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-124",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-125",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-126",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-127",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-128",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-129",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-130",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-131",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-132",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-133",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-134",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-135",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-136",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-137",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-138",
+    "status": "revised",
+    "reason": "Διάκριση ελέγξιμης μορφολογικής διάταξης και αισθητικής κρίσης.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-139",
+    "status": "revised",
+    "reason": "Αντίστοιχη διόρθωση της άσκησης διάταξης.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-140",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-141",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-142",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-143",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-144",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-145",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-146",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-147",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-148",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "par-149",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-0",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "coh-1",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "coh-2",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "coh-3",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "coh-4",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "coh-5",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-6",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-7",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-8",
+    "status": "revised",
+    "reason": "Ακριβής ορολογία λεξιλογικής συνοχής.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-9",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "coh-10",
+    "status": "revised",
+    "reason": "Ρητή διάκριση συνεκτικότητας και συνοχής.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "coh-11",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 2
+  },
+  {
+    "id": "coh-12",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 2
+  },
+  {
+    "id": "coh-13",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 2
+  },
+  {
+    "id": "coh-14",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 2
+  },
+  {
+    "id": "coh-15",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "packet_text_reviewed_visual_pending",
+    "level": 2
+  },
+  {
+    "id": "coh-16",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-17",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-18",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-19",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-20",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-21",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-22",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "coh-23",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-24",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "coh-25",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "coh-26",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-27",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-28",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 1
+  },
+  {
+    "id": "coh-29",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-30",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 2
+  },
+  {
+    "id": "coh-31",
+    "status": "revised",
+    "reason": "Το ζητούμενο αφορά φράση και όχι μεμονωμένη λέξη.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "coh-32",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "coh-33",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "coh-34",
+    "status": "revised",
+    "reason": "Ανάδειξη συνεκτικότητας χωρίς εμφανή δείκτη συνοχής.",
+    "context_status": "standalone",
+    "level": 3
+  },
+  {
+    "id": "coh-35",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-36",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-37",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-38",
+    "status": "revised",
+    "reason": "Διάκριση αιτιολόγησης και συμπεράσματος που προκύπτει από προηγούμενη αιτία.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-39",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-40",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-41",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-42",
+    "status": "revised",
+    "reason": "Διάκριση τελικού συνδέσμου και αντιθετικού δείκτη.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-43",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-44",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-45",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-46",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-47",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-48",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-49",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-50",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-51",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-52",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-53",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-54",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-55",
+    "status": "revised",
+    "reason": "Διάκριση γραμματικής κατηγορίας και νοηματικής απόχρωσης.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-56",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-57",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-58",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-59",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-60",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-61",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-62",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-63",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-64",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 3
+  },
+  {
+    "id": "coh-65",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-66",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-67",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-68",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-69",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-70",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-71",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-72",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-73",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-74",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-75",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-76",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-77",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-78",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-79",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-80",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-81",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-82",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-83",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-84",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-85",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-86",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-87",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-88",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-89",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-90",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-91",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-92",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-93",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-94",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-95",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-96",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-97",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-98",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  },
+  {
+    "id": "coh-99",
+    "status": "retained_preliminary",
+    "reason": "Προκαταρκτική ανάγνωση εκφώνησης, λύσης, επιλογών και αιτιολόγησης· εκκρεμεί ανεξάρτητη επαλήθευση.",
+    "context_status": "case_text_reviewed",
+    "level": 2
+  }
+]
