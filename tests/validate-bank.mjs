@@ -108,3 +108,10 @@ assert.equal(horizontal5d1.changes.length,55);
 assert.equal(new Set(horizontal5d1.changes.map(x=>x.id)).size,55);
 for(const entry of horizontal5d1.changes){assert(oldIds.has(entry.id));assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5Δ1:')));}
 console.log('Horizontal 5D1: 53 contextual feedback revisions and 2 prompt clarifications.');
+
+const horizontal5d2=JSON.parse(readFileSync(new URL('../docs/review-horizontal-5d2.json',import.meta.url),'utf8'));
+assert.equal(horizontal5d2.changes.length,186);
+assert.equal(new Set(horizontal5d2.changes.map(x=>x.id)).size,186);
+for(const entry of horizontal5d2.changes){assert(oldIds.has(entry.id));assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος 5Δ2:')));}
+assert.equal(new Set([...map5c.values()].map(q=>q.why.normalize('NFC').toLowerCase().trim())).size,1500);
+console.log('Horizontal 5D2: 186 feedback revisions; 1500 distinct normalized feedback texts.');
