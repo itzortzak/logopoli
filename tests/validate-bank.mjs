@@ -72,3 +72,11 @@ assert.equal(new Set(fourthReview.map(x=>x.id)).size,570);
 for(const entry of fourthReview){assert(oldIds.has(entry.id));assert(['revised','retained_preliminary'].includes(entry.status));assert(entry.reason.trim());if(entry.status==='revised')assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Τέταρτος κύκλος:')));}
 assert.equal(new Set([...lexReview,...secondReview,...thirdReview,...fourthReview].map(x=>x.id)).size,1500);
 console.log('Fourth review ledger: 570 entries; cumulative first-pass coverage 1500.');
+
+const horizontal5a=JSON.parse(readFileSync(new URL('../docs/review-horizontal-5a.json',import.meta.url),'utf8'));
+assert.equal(horizontal5a.changes.length,50);
+assert.equal(new Set(horizontal5a.changes.map(x=>x.id)).size,50);
+for(const entry of horizontal5a.changes){assert(oldIds.has(entry.id));assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Οριζόντιος έλεγχος:')));}
+const desc5a=revised.modules.find(m=>m.id==='desc');for(let i=65;i<95;i+=2){assert.notEqual(desc5a.items[i].answer,desc5a.items[i+1].answer);assert.equal(desc5a.items[i].caseId,desc5a.items[i+1].caseId);}
+assert.equal(revised.modules.flatMap(m=>m.items).filter(q=>q.type==='choice'&&q.options.length===2).length,10);
+console.log('Horizontal 5A: 15 duplicate-answer description pairs differentiated; 10 intentional binary comparisons remain.');
