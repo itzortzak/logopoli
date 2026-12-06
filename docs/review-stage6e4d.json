@@ -1,0 +1,2709 @@
+{
+  "date": "2026-12-06",
+  "scope": "Internal thematic review of active prompts and keyed responses grouped by teaching objectives. No independent certification or full contextual/distractor validation. No changes to exercise content.",
+  "summary": {
+    "rows": 180,
+    "groups": 15,
+    "stationCounts": {
+      "read": 100,
+      "sum": 80
+    },
+    "statuses": {
+      "direct_topic": 85,
+      "complementary_topic": 85,
+      "supplementary_anchor_added": 10
+    },
+    "additionalAnchors": 57,
+    "independentlyVerified": 0,
+    "textualCorrections": []
+  },
+  "rows": [
+    {
+      "id": "read-2",
+      "group": "MAIN",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Το κεντρικό νόημα και η διάκριση κύριων/δευτερευουσών πληροφοριών στηρίζονται στην ενότητα ανάλυσης. Η σύνθεση δύο κειμένων είναι εφαρμογή της αρχής.",
+      "additional": [],
+      "promptSnapshot": "Κείμενο: «Η ψηφιακή επικοινωνία μάς φέρνει σε επαφή με ανθρώπους μακριά μας. Η καλλιέργεια ουσιαστικών σχέσεων, όμως, απαιτεί χρόνο και αμοιβαία προσοχή». Ποια απόδοση είναι πληρέστερη;",
+      "answerSnapshot": "Η ψηφιακή επαφή διευκολύνει την επικοινωνία, αλλά δεν αρκεί από μόνη της για ουσιαστικές σχέσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-8",
+      "group": "MAIN",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Το κεντρικό νόημα και η διάκριση κύριων/δευτερευουσών πληροφοριών στηρίζονται στην ενότητα ανάλυσης. Η σύνθεση δύο κειμένων είναι εφαρμογή της αρχής.",
+      "additional": [],
+      "promptSnapshot": "«Μερικοί έφηβοι προτιμούν την ομαδική άθληση, άλλοι την ατομική. Η επιλογή εξαρτάται από τα ενδιαφέροντα και τις ανάγκες τους». Ποιο είναι το κεντρικό νόημα;",
+      "answerSnapshot": "Οι προτιμήσεις στην άθληση διαφέρουν ανάλογα με το άτομο.",
+      "independentReview": false
+    },
+    {
+      "id": "read-9",
+      "group": "MAIN",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Το κεντρικό νόημα και η διάκριση κύριων/δευτερευουσών πληροφοριών στηρίζονται στην ενότητα ανάλυσης. Η σύνθεση δύο κειμένων είναι εφαρμογή της αρχής.",
+      "additional": [],
+      "promptSnapshot": "«Η ομάδα πρότεινε να γίνονται συναντήσεις εξ αποστάσεως, επειδή αρκετοί μαθητές μένουν μακριά. Άλλοι επισήμαναν ότι δεν διαθέτουν όλοι κατάλληλη σύνδεση». Ποιο ζήτημα αναδεικνύεται;",
+      "answerSnapshot": "Η εξ αποστάσεως συμμετοχή διευκολύνει ορισμένους, αλλά προϋποθέτει πρόσβαση.",
+      "independentReview": false
+    },
+    {
+      "id": "read-35",
+      "group": "MAIN",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Το κεντρικό νόημα και η διάκριση κύριων/δευτερευουσών πληροφοριών στηρίζονται στην ενότητα ανάλυσης. Η σύνθεση δύο κειμένων είναι εφαρμογή της αρχής.",
+      "additional": [],
+      "promptSnapshot": "Η λέσχη ανάγνωσης και το παιχνίδι — Ποια κοινή θέση προκύπτει από την εξέλιξη του Α και το Β;",
+      "answerSnapshot": "Διαφορετικές μορφές ψυχαγωγίας μπορούν να συνυπάρχουν.",
+      "independentReview": false
+    },
+    {
+      "id": "read-1",
+      "group": "REL",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης στηρίζει τη συσχέτιση πληροφοριών, μεταξύ άλλων σκοπού και αιτίας· οι συγκεκριμένες σχέσεις προκύπτουν από τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Κείμενο: «Το σχολείο άνοιξε τη βιβλιοθήκη και κατά το διάλειμμα, για να μπορούν περισσότεροι μαθητές να δανείζονται βιβλία». Ποιος ήταν ο σκοπός;",
+      "answerSnapshot": "Να διευκολυνθεί ο δανεισμός.",
+      "independentReview": false
+    },
+    {
+      "id": "read-6",
+      "group": "REL",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης στηρίζει τη συσχέτιση πληροφοριών, μεταξύ άλλων σκοπού και αιτίας· οι συγκεκριμένες σχέσεις προκύπτουν από τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "«Ο δήμος φύτεψε δέντρα για να δημιουργηθούν σκιερά σημεία στην πλατεία». Ποιος είναι ο σκοπός της δράσης;",
+      "answerSnapshot": "Η δημιουργία σκιάς.",
+      "independentReview": false
+    },
+    {
+      "id": "read-11",
+      "group": "REL",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης στηρίζει τη συσχέτιση πληροφοριών, μεταξύ άλλων σκοπού και αιτίας· οι συγκεκριμένες σχέσεις προκύπτουν από τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Ποιος είναι ο βασικός λόγος για τον οποίο οι μαθητές ζητούν αλλαγή ωραρίου;",
+      "answerSnapshot": "Η υποχρέωση να προλαβαίνουν το λεωφορείο μετά το μάθημα.",
+      "independentReview": false
+    },
+    {
+      "id": "read-40",
+      "group": "REL",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης στηρίζει τη συσχέτιση πληροφοριών, μεταξύ άλλων σκοπού και αιτίας· οι συγκεκριμένες σχέσεις προκύπτουν από τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Το ανταλλακτήριο ρούχων — Τι είχε προκαλέσει τον δισταγμό του Πέτρου;",
+      "answerSnapshot": "η φθορά της φόδρας",
+      "independentReview": false
+    },
+    {
+      "id": "read-45",
+      "group": "REL",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης στηρίζει τη συσχέτιση πληροφοριών, μεταξύ άλλων σκοπού και αιτίας· οι συγκεκριμένες σχέσεις προκύπτουν από τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η ξενάγηση και οι ειδικοί όροι — Ποιο αποτέλεσμα αποδίδει η ξεναγός στην τεχνική;",
+      "answerSnapshot": "δημιουργία εντύπωσης βάθους",
+      "independentReview": false
+    },
+    {
+      "id": "read-46",
+      "group": "REL",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης στηρίζει τη συσχέτιση πληροφοριών, μεταξύ άλλων σκοπού και αιτίας· οι συγκεκριμένες σχέσεις προκύπτουν από τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η συνταγή και οι οδηγίες — Γιατί η Ιωάννα ζήτησε ακριβέστερο προσδιορισμό;",
+      "answerSnapshot": "οι συμμαθητές της δεν είχαν την ίδια εμπειρία",
+      "independentReview": false
+    },
+    {
+      "id": "read-53",
+      "group": "REL",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης στηρίζει τη συσχέτιση πληροφοριών, μεταξύ άλλων σκοπού και αιτίας· οι συγκεκριμένες σχέσεις προκύπτουν από τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η ατάκα που παρεξηγήθηκε — Ποια ήταν η αιτία της καθυστέρησης σύμφωνα με τη φίλη;",
+      "answerSnapshot": "οικογενειακή δυσκολία",
+      "independentReview": false
+    },
+    {
+      "id": "read-10",
+      "group": "INTENT",
+      "section": "Ο λόγος · Ι.2ε. Το φανερό και το λανθάνον νόημα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η ερμηνεία της επικοινωνιακής πρόθεσης συνδέεται με τη διάκριση φανερού και λανθάνοντος νοήματος· η στάση αποδίδεται από συγκεκριμένες διατυπώσεις.",
+      "additional": [],
+      "promptSnapshot": "«Ο συντάκτης ζητά από τους αναγνώστες να επισκεφθούν τη βιβλιοθήκη και να προτείνουν βιβλία». Ποια είναι η επικοινωνιακή επιδίωξη;",
+      "answerSnapshot": "Η ενεργοποίηση των αναγνωστών.",
+      "independentReview": false
+    },
+    {
+      "id": "read-12",
+      "group": "INTENT",
+      "section": "Ο λόγος · Ι.2ε. Το φανερό και το λανθάνον νόημα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η ερμηνεία της επικοινωνιακής πρόθεσης συνδέεται με τη διάκριση φανερού και λανθάνοντος νοήματος· η στάση αποδίδεται από συγκεκριμένες διατυπώσεις.",
+      "additional": [],
+      "promptSnapshot": "Ποια στάση διατυπώνει η βιβλιοθηκονόμος;",
+      "answerSnapshot": "Αναγνωρίζει το όφελος, επισημαίνοντας μια οργανωτική ανάγκη.",
+      "independentReview": false
+    },
+    {
+      "id": "read-27",
+      "group": "INTENT",
+      "section": "Ο λόγος · Ι.2ε. Το φανερό και το λανθάνον νόημα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η ερμηνεία της επικοινωνιακής πρόθεσης συνδέεται με τη διάκριση φανερού και λανθάνοντος νοήματος· η στάση αποδίδεται από συγκεκριμένες διατυπώσεις.",
+      "additional": [],
+      "promptSnapshot": "«Το άρθρο αναγνωρίζει ότι οι ψηφιακές εφαρμογές εξοικονομούν χρόνο, επισημαίνει όμως ότι χρειάζεται έλεγχος των πληροφοριών». Ποια είναι η στάση του συντάκτη;",
+      "answerSnapshot": "θετική υπό προϋποθέσεις",
+      "independentReview": false
+    },
+    {
+      "id": "read-37",
+      "group": "INTENT",
+      "section": "Ο λόγος · Ι.2ε. Το φανερό και το λανθάνον νόημα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η ερμηνεία της επικοινωνιακής πρόθεσης συνδέεται με τη διάκριση φανερού και λανθάνοντος νοήματος· η στάση αποδίδεται από συγκεκριμένες διατυπώσεις.",
+      "additional": [],
+      "promptSnapshot": "Ο αγώνας και οι εθελοντές — Ποια ενέργεια των ομάδων μπορεί να ερμηνευθεί ως αναγνώριση της συμβολής των εθελοντών;",
+      "answerSnapshot": "το χειροκρότημα στο τέλος",
+      "independentReview": false
+    },
+    {
+      "id": "read-5",
+      "group": "INFER",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει συναγωγή συμπερασμάτων από πληροφορίες και συμφραζόμενα· δεν επιτρέπει γενίκευση πέρα από αυτά.",
+      "additional": [],
+      "promptSnapshot": "«Παρότι η αίθουσα ήταν μικρή, οι μαθητές κατάφεραν να παρουσιάσουν όλες τις εργασίες τους». Τι συνέβη;",
+      "answerSnapshot": "Η παρουσίαση ολοκληρώθηκε παρά τον περιορισμό χώρου.",
+      "independentReview": false
+    },
+    {
+      "id": "read-20",
+      "group": "INFER",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει συναγωγή συμπερασμάτων από πληροφορίες και συμφραζόμενα· δεν επιτρέπει γενίκευση πέρα από αυτά.",
+      "additional": [],
+      "promptSnapshot": "«Το εργαστήριο είναι δωρεάν, αλλά απαιτείται δήλωση συμμετοχής λόγω περιορισμένων θέσεων». Ποιο συμπέρασμα τεκμηριώνεται;",
+      "answerSnapshot": "Η δωρεάν πρόσβαση δεν απαλλάσσει από τη δήλωση συμμετοχής.",
+      "independentReview": false
+    },
+    {
+      "id": "read-22",
+      "group": "INFER",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει συναγωγή συμπερασμάτων από πληροφορίες και συμφραζόμενα· δεν επιτρέπει γενίκευση πέρα από αυτά.",
+      "additional": [],
+      "promptSnapshot": "«Ο σύλλογος εξετάζει την πρόταση για νέο χώρο, αλλά δεν έχει λάβει ακόμη απόφαση». Ποιο συμπέρασμα τεκμηριώνεται;",
+      "answerSnapshot": "Η πρόταση εξετάζεται και η έκβαση παραμένει ανοιχτή.",
+      "independentReview": false
+    },
+    {
+      "id": "read-25",
+      "group": "INFER",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει συναγωγή συμπερασμάτων από πληροφορίες και συμφραζόμενα· δεν επιτρέπει γενίκευση πέρα από αυτά.",
+      "additional": [],
+      "promptSnapshot": "«Η Μαρία προτιμά την ανάγνωση στο σπίτι. Ο Νίκος προτιμά τη βιβλιοθήκη, επειδή μπορεί να συζητά με άλλα μέλη». Ποια ανάγκη διακρίνεται στη θέση του Νίκου;",
+      "answerSnapshot": "η επικοινωνία με άλλους αναγνώστες",
+      "independentReview": false
+    },
+    {
+      "id": "read-26",
+      "group": "INFER",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει συναγωγή συμπερασμάτων από πληροφορίες και συμφραζόμενα· δεν επιτρέπει γενίκευση πέρα από αυτά.",
+      "additional": [],
+      "promptSnapshot": "«Η αφίσα αναφέρει ότι οι συμμετέχοντες μπορούν να φέρουν δικά τους υλικά, ενώ ο διοργανωτής διαθέτει βασικό εξοπλισμό». Ποια πληροφορία είναι ρητή;",
+      "answerSnapshot": "Η προσκόμιση προσωπικών υλικών είναι προαιρετική.",
+      "independentReview": false
+    },
+    {
+      "id": "read-29",
+      "group": "INFER",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει συναγωγή συμπερασμάτων από πληροφορίες και συμφραζόμενα· δεν επιτρέπει γενίκευση πέρα από αυτά.",
+      "additional": [],
+      "promptSnapshot": "«Μερικοί μαθητές συμμετείχαν στην εθελοντική δράση, ενώ άλλοι προτίμησαν να βοηθήσουν στην προετοιμασία». Τι μπορεί να συναχθεί;",
+      "answerSnapshot": "Η συμβολή πήρε διαφορετικές μορφές.",
+      "independentReview": false
+    },
+    {
+      "id": "read-39",
+      "group": "INFER",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει συναγωγή συμπερασμάτων από πληροφορίες και συμφραζόμενα· δεν επιτρέπει γενίκευση πέρα από αυτά.",
+      "additional": [],
+      "promptSnapshot": "Το ενημερωτικό σημείωμα του κυλικείου — Τι δεν έχει ακόμη ολοκληρωθεί, σύμφωνα με το Α;",
+      "answerSnapshot": "η συγκέντρωση των πληροφοριών από τους προμηθευτές",
+      "independentReview": false
+    },
+    {
+      "id": "read-15",
+      "group": "COMP",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "complementary_topic",
+      "note": "Η σύγκριση δύο κειμένων αποτελεί εφαρμογή της ανάλυσης σχέσεων και πληροφοριών, όχι αυτοτελή υποενότητα του συγκεκριμένου προορισμού.",
+      "additional": [],
+      "promptSnapshot": "Ποια δραστηριότητα αναφέρεται και στα δύο κείμενα;",
+      "answerSnapshot": "Το ηλεκτρονικό παιχνίδι",
+      "independentReview": false
+    },
+    {
+      "id": "read-23",
+      "group": "COMP",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "complementary_topic",
+      "note": "Η σύγκριση δύο κειμένων αποτελεί εφαρμογή της ανάλυσης σχέσεων και πληροφοριών, όχι αυτοτελή υποενότητα του συγκεκριμένου προορισμού.",
+      "additional": [],
+      "promptSnapshot": "«Η πρώτη ομάδα θέλει να διατηρηθεί το πάρκο ήσυχο. Η δεύτερη προτείνει περιστασιακές μουσικές εκδηλώσεις σε καθορισμένες ώρες». Ποια είναι η διαφορά;",
+      "answerSnapshot": "Η πρώτη δίνει προτεραιότητα στην ησυχία, η δεύτερη επιδιώκει ελεγχόμενη χρήση για εκδηλώσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-31",
+      "group": "COMP",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "complementary_topic",
+      "note": "Η σύγκριση δύο κειμένων αποτελεί εφαρμογή της ανάλυσης σχέσεων και πληροφοριών, όχι αυτοτελή υποενότητα του συγκεκριμένου προορισμού.",
+      "additional": [],
+      "promptSnapshot": "Σχολική συζήτηση για την αυλή — Ποια διαφορά έχουν τα κείμενα ως προς τη χρονική αναφορά;",
+      "answerSnapshot": "Το Α παρουσιάζει όσα συνέβησαν, ενώ το Β προσδιορίζει ενέργειες που θα ακολουθήσουν.",
+      "independentReview": false
+    },
+    {
+      "id": "read-33",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η παλιά φωτογραφία — Ποιο στοιχείο της φωτογραφίας μπορεί να βοηθήσει στη χρονολόγησή της;",
+      "answerSnapshot": "η δυσανάγνωστη ημερομηνία στην πίσω όψη",
+      "independentReview": false
+    },
+    {
+      "id": "read-63",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Οι κανόνες του ομαδικού παιχνιδιού — Ποιο τεκμήριο χρησιμοποίησε η υπεύθυνη;",
+      "answerSnapshot": "το σχετικό σημείο του γραπτού κανονισμού",
+      "independentReview": false
+    },
+    {
+      "id": "read-64",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Το ενημερωτικό φυλλάδιο της εκδήλωσης — Ποια έλλειψη εντόπισε η Βασιλική;",
+      "answerSnapshot": "απουσία αναφοράς στην πηγή της πληροφορίας",
+      "independentReview": false
+    },
+    {
+      "id": "read-70",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Οι δύο χρήσεις της αυλής — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Αποφασίστηκε να υποβληθούν δύο εναλλακτικές προτάσεις, χωρίς τελική επιλογή.",
+      "independentReview": false
+    },
+    {
+      "id": "read-72",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η επιλογή της προσφώνησης — Ποια πληροφορία για την προτίμηση της καλεσμένης δηλώνεται ρητά στο Α;",
+      "answerSnapshot": "Προτίμησε β΄ πληθυντικό στην εισαγωγή και οικειότερο τόνο στη συνέχεια.",
+      "independentReview": false
+    },
+    {
+      "id": "read-74",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η προφορική μαρτυρία του τεχνίτη — Ποια διαπίστωση για τη συγκατάθεση του τεχνίτη τεκμηριώνεται στο Α;",
+      "answerSnapshot": "Το γλωσσάρι ετοιμάστηκε με τη συγκατάθεσή του.",
+      "independentReview": false
+    },
+    {
+      "id": "read-76",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η οικογενειακή αλληλογραφία — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Συντάχθηκε παράλληλη απόδοση μετά τη σύγκριση διατυπώσεων.",
+      "independentReview": false
+    },
+    {
+      "id": "read-78",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η επιλογή ελεύθερης δραστηριότητας — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Η ομάδα συμφώνησε να δοκιμάσει δύο δραστηριότητες για έναν μήνα.",
+      "independentReview": false
+    },
+    {
+      "id": "read-80",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Το πρόγραμμα της μουσικής λέσχης — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Αποφασίστηκε δοκιμή μικτού προγράμματος σε μία εκδήλωση.",
+      "independentReview": false
+    },
+    {
+      "id": "read-82",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η αξιολόγηση της αθλητικής συμμετοχής — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Η ανακοίνωση οργανώθηκε σε δύο χωριστές ενότητες.",
+      "independentReview": false
+    },
+    {
+      "id": "read-84",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Ο σχεδιασμός μιας διαδρομής — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Παρουσιάστηκαν δύο εναλλακτικές διαδρομές.",
+      "independentReview": false
+    },
+    {
+      "id": "read-86",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η ετικέτα και το διαφημιστικό μήνυμα — Ποια διαπίστωση αποδίδει τη σειρά των ενεργειών πριν από τη δημιουργία του κοινού πίνακα στο Α;",
+      "answerSnapshot": "Οι μαθητές σημείωσαν τα μηνύματα και κατόπιν τις μονάδες των τιμών.",
+      "independentReview": false
+    },
+    {
+      "id": "read-88",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η ενημέρωση για τη σχολική δράση υγείας — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Το φυλλάδιο αναθεωρήθηκε με αναφορά στην πηγή.",
+      "independentReview": false
+    },
+    {
+      "id": "read-90",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Το ένδυμα και η έκθεση — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Οι μαθητές συνέταξαν περιγραφή που διέκρινε παρατήρηση και ερμηνεία.",
+      "independentReview": false
+    },
+    {
+      "id": "read-91",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Το εργαστήριο επαναχρησιμοποίησης υφασμάτων — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Καταγράφηκαν πιθανές κατασκευές μετά τη διαλογή.",
+      "independentReview": false
+    },
+    {
+      "id": "read-92",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Το χιούμορ μιας σχολικής στήλης — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Η νέα εκδοχή σχολίαζε μια γενική σχολική συνήθεια.",
+      "independentReview": false
+    },
+    {
+      "id": "read-93",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Το χρονογράφημα και η υπερβολή — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Αναθεωρήθηκε η δεύτερη εκδοχή ώστε η υπερβολή να συνδέεται με τον σχολιασμό.",
+      "independentReview": false
+    },
+    {
+      "id": "read-94",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η περιγραφή του δημόσιου χώρου — Ποια από τις ακόλουθες διαπιστώσεις για την τελική περιγραφή του κτηρίου στηρίζεται άμεσα στο Α;",
+      "answerSnapshot": "Η περιγραφή περιείχε χωριστό αξιολογικό σχόλιο.",
+      "independentReview": false
+    },
+    {
+      "id": "read-95",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Το αρχείο της γειτονιάς — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Το σχέδιο διέκρινε βέβαιες και αβέβαιες πληροφορίες.",
+      "independentReview": false
+    },
+    {
+      "id": "read-96",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Το κοινό της κινηματογραφικής λέσχης — Ποιο αποτέλεσμα της διαδικασίας επιλογής ταινίας αναφέρεται στο Α;",
+      "answerSnapshot": "Καταρτίστηκε κατάλογος τριών επιλογών προς συζήτηση.",
+      "independentReview": false
+    },
+    {
+      "id": "read-97",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η ερμηνεία των αποτελεσμάτων ενός αγώνα — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Η ομάδα σημείωσε ότι η ερμηνεία απαιτεί επιφύλαξη.",
+      "independentReview": false
+    },
+    {
+      "id": "read-98",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Η έντυπη και η ψηφιακή ενημέρωση — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Σχεδιάστηκε συμπληρωματική χρήση των δύο μέσων.",
+      "independentReview": false
+    },
+    {
+      "id": "read-99",
+      "group": "EVID",
+      "section": "Διαβάζω και αναλύω ένα κείμενο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα ανάλυσης διακρίνει γνώμες, διαπιστώσεις, συμπεράσματα και προτάσεις στήριξης· ο έλεγχος του συγκεκριμένου τεκμηρίου απαιτεί τον φάκελο.",
+      "additional": [],
+      "promptSnapshot": "Ο διάλογος για το ύφος μιας διαφήμισης — Ποια διαπίστωση υποστηρίζεται άμεσα από την αφήγηση Α;",
+      "answerSnapshot": "Οι μαθητές συνέταξαν ουδέτερη περιγραφή του προϊόντος.",
+      "independentReview": false
+    },
+    {
+      "id": "read-28",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "complementary_topic",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών. Η συγκεκριμένη άσκηση αφορά χρονικό υπολογισμό και όχι πίνακα.",
+      "additional": [],
+      "promptSnapshot": "«Η αίθουσα ανοίγει στις 17.30 και η παρουσίαση αρχίζει μισή ώρα αργότερα». Τι ώρα αρχίζει η παρουσίαση;",
+      "answerSnapshot": "στις 18.00",
+      "independentReview": false
+    },
+    {
+      "id": "read-71",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Οι δύο χρήσεις της αυλής — Σύγκρινε στο Γ τις επιλογές «Ήσυχη γωνιά» και «Χώρος παιχνιδιού». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answerSnapshot": "Η επιλογή «Ήσυχη γωνιά» έχει 2 περισσότερες απαντήσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-73",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η επιλογή της προσφώνησης — Σύγκρινε στο Γ τις επιλογές «Επίσημη εισαγωγή» και «Οικεία εισαγωγή». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answerSnapshot": "Η επιλογή «Επίσημη εισαγωγή» έχει 2 περισσότερες απαντήσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-75",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η προφορική μαρτυρία του τεχνίτη — Σύγκρινε στο Γ τις επιλογές «Αυτούσια απομαγνητοφώνηση» και «Γλωσσάρι». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answerSnapshot": "Η επιλογή «Γλωσσάρι» έχει 5 περισσότερες απαντήσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-77",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η οικογενειακή αλληλογραφία — Σύγκρινε στο Γ τις επιλογές «Πρωτότυπο» και «Σύγχρονη απόδοση». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answerSnapshot": "Η επιλογή «Πρωτότυπο» έχει μία περισσότερη απάντηση.",
+      "independentReview": false
+    },
+    {
+      "id": "read-79",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η επιλογή ελεύθερης δραστηριότητας — Σύγκρινε στο Γ τις επιλογές «Επιτραπέζια παιχνίδια» και «Ζωγραφική». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answerSnapshot": "Η επιλογή «Επιτραπέζια παιχνίδια» έχει 3 περισσότερες απαντήσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-81",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το πρόγραμμα της μουσικής λέσχης — Σύγκρινε στο Γ τις επιλογές «Ένα είδος» και «Μικτό πρόγραμμα». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answerSnapshot": "Η επιλογή «Μικτό πρόγραμμα» έχει 8 περισσότερες απαντήσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-83",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η αξιολόγηση της αθλητικής συμμετοχής — Σύγκρινε στο Γ τις επιλογές «Αθλητές» και «Εθελοντές». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answerSnapshot": "Η επιλογή «Αθλητές» έχει 5 περισσότερες απαντήσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-85",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Ο σχεδιασμός μιας διαδρομής — Σύγκρινε στο Γ τις επιλογές «Διαδρομή Α» και «Διαδρομή Β». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answerSnapshot": "Η επιλογή «Διαδρομή Α» έχει 2 περισσότερες απαντήσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-87",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η ετικέτα και το διαφημιστικό μήνυμα — Σύγκρινε στο Γ τις επιλογές «Σύνθημα» και «Πίνακας πληροφοριών». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answerSnapshot": "Η επιλογή «Πίνακας πληροφοριών» έχει 11 περισσότερες απαντήσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-89",
+      "group": "DATA",
+      "section": "2. Κειμενογλωσσολογία · 2.1 Το κείμενο και η έννοιά του",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η κειμενογλωσσολογία είναι γενική συνάφεια. Η ειδικότερη ενότητα πινάκων στηρίζει την ανάγνωση των δεδομένων, όχι τον αριθμητικό υπολογισμό ούτε την προέλευση των υποθετικών τιμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η ενημέρωση για τη σχολική δράση υγείας — Σύγκρινε στο Γ τις επιλογές «Αναζήτηση αρχικής πηγής» και «Αναφορά ημερομηνίας». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answerSnapshot": "Η επιλογή «Αναζήτηση αρχικής πηγής» έχει 4 περισσότερες απαντήσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "read-0",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Κείμενο: «Η λέσχη ανάγνωσης συναντιέται κάθε Τετάρτη. Τα μέλη της επιλέγουν από κοινού τα βιβλία». Ποιος επιλέγει τα βιβλία;",
+      "answerSnapshot": "Τα μέλη από κοινού",
+      "independentReview": false
+    },
+    {
+      "id": "read-3",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "«Η λέσχη ανάγνωσης συναντάται κάθε δεύτερη Παρασκευή στη βιβλιοθήκη». Πού γίνονται οι συναντήσεις;",
+      "answerSnapshot": "Στη βιβλιοθήκη",
+      "independentReview": false
+    },
+    {
+      "id": "read-4",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "«Η έκθεση θα παραμείνει ανοιχτή μέχρι το τέλος Μαΐου. Η είσοδος είναι δωρεάν». Τι δηλώνεται ρητά για το κόστος εισόδου;",
+      "answerSnapshot": "Δεν απαιτείται εισιτήριο με αντίτιμο.",
+      "independentReview": false
+    },
+    {
+      "id": "read-7",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "«Οι μαθητές δεν περιορίστηκαν στη συλλογή βιβλίων· οργάνωσαν και ανταλλαγή προτάσεων ανάγνωσης». Ποια πληροφορία προστίθεται;",
+      "answerSnapshot": "Η ανταλλαγή προτάσεων ανάγνωσης.",
+      "independentReview": false
+    },
+    {
+      "id": "read-13",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Πού και πότε έχει προγραμματιστεί η συνάντηση σύμφωνα με την ανακοίνωση;",
+      "answerSnapshot": "Στη βιβλιοθήκη την Παρασκευή στις 13.30",
+      "independentReview": false
+    },
+    {
+      "id": "read-14",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Ποια επιθυμία εκφράζει η γιαγιά και ποια βοήθεια δέχεται από την Ελένη;",
+      "answerSnapshot": "Να μπορεί να δοκιμάσει μόνη της με γραπτές οδηγίες",
+      "independentReview": false
+    },
+    {
+      "id": "read-16",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Πότε λήγει η προθεσμία δήλωσης προτίμησης;",
+      "answerSnapshot": "Τη Δευτέρα",
+      "independentReview": false
+    },
+    {
+      "id": "read-17",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Ποια προϋπόθεση θέτει η ανακοίνωση για τα ενδύματα;",
+      "answerSnapshot": "Να είναι καθαρά και σε καλή κατάσταση",
+      "independentReview": false
+    },
+    {
+      "id": "read-18",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Ποιος συγκεντρώνει τις προτάσεις για το κυλικείο;",
+      "answerSnapshot": "Το μαθητικό συμβούλιο",
+      "independentReview": false
+    },
+    {
+      "id": "read-19",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Πώς αντιδρά ο συμμαθητής στο αίτημα του Νίκου;",
+      "answerSnapshot": "Ακούει το αίτημα του Νίκου.",
+      "independentReview": false
+    },
+    {
+      "id": "read-21",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "«Η ομάδα θα συναντιέται κάθε Δευτέρα, εκτός από τις ημέρες που το σχολείο παραμένει κλειστό». Ποια εξαίρεση δηλώνεται;",
+      "answerSnapshot": "Δεν γίνεται συνάντηση όταν το σχολείο είναι κλειστό.",
+      "independentReview": false
+    },
+    {
+      "id": "read-24",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "«Για την έκθεση χρειάζεται κράτηση μόνο για σχολικές ομάδες». Ποιος έχει υποχρέωση κράτησης;",
+      "answerSnapshot": "οι σχολικές ομάδες",
+      "independentReview": false
+    },
+    {
+      "id": "read-30",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Σχολική συζήτηση για την αυλή — Ποια στοιχεία θα εξεταστούν πριν από την απόφαση;",
+      "answerSnapshot": "οι διαθέσιμες επιφάνειες και το κόστος",
+      "independentReview": false
+    },
+    {
+      "id": "read-32",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η παλιά φωτογραφία — Τι θυμόταν η γιαγιά;",
+      "answerSnapshot": "τη γιορτή του χωριού χωρίς βέβαιη χρονολογία",
+      "independentReview": false
+    },
+    {
+      "id": "read-34",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η λέσχη ανάγνωσης και το παιχνίδι — Πόσο συχνά πρότεινε η Λίνα να συναντιούνται στη βιβλιοθήκη;",
+      "answerSnapshot": "μία φορά τον μήνα",
+      "independentReview": false
+    },
+    {
+      "id": "read-36",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Ο αγώνας και οι εθελοντές — Ποιος εναλλακτικός ρόλος προτάθηκε στον μαθητή;",
+      "answerSnapshot": "καταγραφή των χρόνων",
+      "independentReview": false
+    },
+    {
+      "id": "read-38",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Το ενημερωτικό σημείωμα του κυλικείου — Ποια πληροφορία έλειπε από ορισμένες καρτέλες;",
+      "answerSnapshot": "τα συστατικά",
+      "independentReview": false
+    },
+    {
+      "id": "read-41",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Το ανταλλακτήριο ρούχων — Σε ποια ομάδα συμφωνήθηκε να παραδοθεί το παλτό για επισκευή;",
+      "answerSnapshot": "στην ομάδα ραπτικής",
+      "independentReview": false
+    },
+    {
+      "id": "read-42",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Το σκίτσο της σχολικής εφημερίδας — Τι σχολίαζε το αρχικό σκίτσο;",
+      "answerSnapshot": "την καθυστέρηση ενός μαθητή",
+      "independentReview": false
+    },
+    {
+      "id": "read-43",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Το σκίτσο της σχολικής εφημερίδας — Ποια μεταβολή πρότεινε ο σκιτσογράφος ως προς το θέμα;",
+      "answerSnapshot": "η καθυστέρηση να παρουσιαστεί ως γενική κατάσταση",
+      "independentReview": false
+    },
+    {
+      "id": "read-44",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η ξενάγηση και οι ειδικοί όροι — Ποιο ορατό γνώρισμα έδειξε η ξεναγός;",
+      "answerSnapshot": "τη σταδιακή μείωση του μεγέθους των μορφών",
+      "independentReview": false
+    },
+    {
+      "id": "read-47",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η συνταγή και οι οδηγίες — Τι έκανε η Ιωάννα στο τέλος της καταγραφής της συνταγής;",
+      "answerSnapshot": "διάβασε το κείμενο στον παππού",
+      "independentReview": false
+    },
+    {
+      "id": "read-48",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η σχολική θεατρική παράσταση — Ποια δυσκολία επισήμανε η σκηνοθέτρια;",
+      "answerSnapshot": "η τελευταία σκηνή ήταν δύσκολη για νεότερους θεατές",
+      "independentReview": false
+    },
+    {
+      "id": "read-49",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η σχολική θεατρική παράσταση — Ποιο μέσο επέλεξε η ομάδα για να βοηθήσει το κοινό;",
+      "answerSnapshot": "σύντομη εισαγωγή στο πρόγραμμα",
+      "independentReview": false
+    },
+    {
+      "id": "read-50",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Διαδρομή για όλους — Ποια διαφορά είχαν οι δύο διαδρομές;",
+      "answerSnapshot": "η μία ήταν επίπεδη και η άλλη ανηφορική σε ένα τμήμα",
+      "independentReview": false
+    },
+    {
+      "id": "read-51",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Το νερό στη σχολική εκδρομή — Πόσες στάσεις είχαν προγραμματιστεί;",
+      "answerSnapshot": "δύο",
+      "independentReview": false
+    },
+    {
+      "id": "read-52",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η ενδυμασία στην παράσταση — Τι ρώτησε η Ρέα για την κάπα;",
+      "answerSnapshot": "αν μπορεί να υποδηλώνει την κοινωνική θέση του ήρωα",
+      "independentReview": false
+    },
+    {
+      "id": "read-54",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Το δίγλωσσο φυλλάδιο — Με πόσους αναγνώστες δοκιμάστηκε το φυλλάδιο;",
+      "answerSnapshot": "δύο",
+      "independentReview": false
+    },
+    {
+      "id": "read-55",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η καταγραφή ενός τοπικού ιδιώματος — Τι κατέγραψε ο Μιχάλης εκτός από την ίδια τη λέξη;",
+      "answerSnapshot": "τη σημασία και τα παραδείγματα",
+      "independentReview": false
+    },
+    {
+      "id": "read-56",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η μικρή υπαίθρια συναυλία — Ποια πιθανή δυσκολία επισήμανε η Δανάη αν η συναυλία άρχιζε αργά;",
+      "answerSnapshot": "τη δυσκολία επιστροφής για κάποιους μαθητές",
+      "independentReview": false
+    },
+    {
+      "id": "read-57",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η αφίσα του σχολικού πρωταθλήματος — Ποιο πρόβλημα είχε εντοπιστεί;",
+      "answerSnapshot": "η ώρα δεν διαβαζόταν εύκολα",
+      "independentReview": false
+    },
+    {
+      "id": "read-58",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η ετικέτα του προϊόντος — Τι έπρεπε να είναι αντίστοιχο στη σύγκριση;",
+      "answerSnapshot": "οι κατηγορίες πληροφοριών και οι μονάδες",
+      "independentReview": false
+    },
+    {
+      "id": "read-59",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Το χρονογράφημα της τάξης — Ποιο ήταν το θέμα του χρονογραφήματος;",
+      "answerSnapshot": "η ακαταστασία των θρανίων",
+      "independentReview": false
+    },
+    {
+      "id": "read-60",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η συζήτηση στην ομάδα — Τι συμφωνήθηκε μετά το αίτημα της Ζωής;",
+      "answerSnapshot": "να τηρείται σειρά ομιλίας",
+      "independentReview": false
+    },
+    {
+      "id": "read-61",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η παλιά επιστολή — Τι παραξένεψε την Ελένη;",
+      "answerSnapshot": "η επίσημη προσφώνηση προς συγγενή",
+      "independentReview": false
+    },
+    {
+      "id": "read-62",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η έκθεση επιτραπέζιων παιχνιδιών — Ποια δυσκολία αντιμετώπισε η Ιφιγένεια;",
+      "answerSnapshot": "δεν κατανοούσε τους κανόνες",
+      "independentReview": false
+    },
+    {
+      "id": "read-65",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η επισκευή μιας τσάντας — Τι δήλωσε ο τεχνίτης ότι θα ελέγξει πρώτα;",
+      "answerSnapshot": "την κατάσταση του υφάσματος",
+      "independentReview": false
+    },
+    {
+      "id": "read-66",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η διαφορετική ανάγνωση της γελοιογραφίας — Πόσες πιθανές ερμηνείες κατέγραψε η τάξη;",
+      "answerSnapshot": "δύο",
+      "independentReview": false
+    },
+    {
+      "id": "read-67",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Το αίτημα για το αναγνωστήριο — Τι ζήτησε ο Φίλιππος;",
+      "answerSnapshot": "μεγαλύτερη διάρκεια λειτουργίας",
+      "independentReview": false
+    },
+    {
+      "id": "read-68",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η ψηφιακή πρόσκληση — Ποια πρακτική πληροφορία δεν εντόπισε εύκολα ο παππούς;",
+      "answerSnapshot": "την ώρα έναρξης",
+      "independentReview": false
+    },
+    {
+      "id": "read-69",
+      "group": "LITERAL",
+      "section": "Διαβάζω και κατανοώ",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα κατανόησης περιλαμβάνει ερωτήματα για διαπιστώσεις και θέσεις· ο εντοπισμός ρητών πρακτικών πληροφοριών είναι βασική εφαρμογή, όχι αυτοτελής ταξινόμηση της πηγής.",
+      "additional": [],
+      "promptSnapshot": "Η μικρή έκθεση βιβλίων — Πόσες προθήκες αναφέρονται στο ημερολόγιο προετοιμασίας Α;",
+      "answerSnapshot": "τρεις",
+      "independentReview": false
+    },
+    {
+      "id": "sum-0",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Κείμενο: «Η ομάδα φύτεψε δέκα δέντρα στην αυλή του σχολείου για να δημιουργήσει περισσότερη σκιά». Ποια απόδοση διατηρεί το βασικό νόημα;",
+      "answerSnapshot": "Η ομάδα φύτεψε δέντρα για περισσότερη σκιά.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-5",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "«Η αυλή διαθέτει τρία παγκάκια, δύο δέντρα και μία βρύση. Οι μαθητές ζητούν περισσότερη σκιά». Ποια σύνοψη εστιάζει στο αίτημα;",
+      "answerSnapshot": "Οι μαθητές ζητούν περισσότερη σκιά στην αυλή.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-12",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Ποια σύντομη απόδοση διατηρεί τη βασική ιδέα του Β;",
+      "answerSnapshot": "Οι γενιές μπορούν να μαθαίνουν η μία από την άλλη, όταν συνεργάζονται με υπομονή.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-27",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Η λέσχη ανάγνωσης και το παιχνίδι — Ποια σύνοψη αποδίδει το Β χωρίς επιβολή συγκεκριμένης επιλογής;",
+      "answerSnapshot": "Η ποικιλία της ψυχαγωγίας εμπλουτίζει τις εμπειρίες, με διαφορετικές επιλογές για κάθε νέο.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-28",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Ο αγώνας και οι εθελοντές — Ποια σύνοψη καλύπτει το κύριο νόημα του Β;",
+      "answerSnapshot": "Η συνεργασία στη σχολική άθληση ενισχύεται με διαφορετικούς ρόλους και αναγνώριση της προσπάθειας.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-32",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Η ξενάγηση και οι ειδικοί όροι — Ποια σύνοψη αποδίδει το Β;",
+      "answerSnapshot": "Η ειδική ορολογία αυξάνει την ακρίβεια, αλλά χρειάζεται επεξήγηση κατανοητή στο κοινό.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-33",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Η συνταγή και οι οδηγίες — Ποια σύνοψη αποδίδει τη βασική ιδέα του Β;",
+      "answerSnapshot": "Οι προφορικές οδηγίες χρειάζεται να αποσαφηνίζονται όταν μεταφέρονται σε γραπτό κείμενο για νέο κοινό.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-41",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Η μικρή υπαίθρια συναυλία — Ποια σύνοψη αποδίδει το Β;",
+      "answerSnapshot": "Η διοργάνωση ψυχαγωγίας χρειάζεται να λαμβάνει υπόψη τόσο το περιεχόμενο όσο και τις πρακτικές ανάγκες του κοινού.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-42",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Η αφίσα του σχολικού πρωταθλήματος — Ποια σύνοψη διατηρεί τη βασική ιδέα του Β;",
+      "answerSnapshot": "Η αφίσα χρειάζεται τόσο οπτική προσέλκυση όσο και ευανάγνωστη πρακτική πληροφορία.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-43",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Η ετικέτα του προϊόντος — Ποια σύνοψη αποδίδει το Β;",
+      "answerSnapshot": "Η ουσιαστική σύγκριση προϊόντων βασίζεται σε συγκρίσιμα στοιχεία και όχι μόνο σε προβαλλόμενα συνθήματα.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-44",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Το χρονογράφημα της τάξης — Ποια σύνοψη αποδίδει τη θέση του Β;",
+      "answerSnapshot": "Το χρονογράφημα σχολιάζει καθημερινά περιστατικά και μπορεί να χρησιμοποιεί συναφή υπερβολή για χιούμορ.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-56",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Οι δύο χρήσεις της αυλής — Ποια σύντομη περίληψη του Β διατηρεί τόσο τη συνύπαρξη των χρήσεων της αυλής όσο και τις προϋποθέσεις της επιλογής;",
+      "answerSnapshot": "Η συνύπαρξη χρήσεων της αυλής απαιτεί συνεννόηση, ασφαλείς διαδρομές και τεκμηριωμένη εκτίμηση του χώρου.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-58",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Η επιλογή της προσφώνησης — Ποια περίληψη του Β διατηρεί τη σχέση του ύφους με την περίσταση χωρίς να ταυτίζει την ευγένεια με ένα γραμματικό πρόσωπο;",
+      "answerSnapshot": "Το ύφος προσαρμόζεται στους συνομιλητές και στο ακροατήριο· η ευγένεια δεν εξαρτάται μόνο από το γραμματικό πρόσωπο.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-60",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Η προφορική μαρτυρία του τεχνίτη — Ποια πολύ σύντομη περίληψη καλύπτει την αξία της προφορικής ιστορίας και τις προϋποθέσεις παρουσίασης και τεκμηρίωσής της στο Β;",
+      "answerSnapshot": "Η προφορική ιστορία διασώζει εμπειρίες και απαιτεί πιστή, κατανοητή παρουσίαση με διάκριση της μαρτυρίας από τις ανεξάρτητες πηγές.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-62",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Η οικογενειακή αλληλογραφία — Ποια σύνοψη του Β αποδίδει τη χρησιμότητα της παλαιότερης γλώσσας και τον όρο της σύγχρονης απόδοσης;",
+      "answerSnapshot": "Η γλώσσα του πρωτοτύπου αποτελεί ιστορικό τεκμήριο· η σύγχρονη απόδοση διευκολύνει την ανάγνωση εφόσον παραμένει διακριτή.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-64",
+      "group": "MAIN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η επιλογή θεματικού κέντρου και σημαντικών λεπτομερειών τεκμηριώνεται άμεσα στην ενότητα περίληψης.",
+      "additional": [],
+      "promptSnapshot": "Η επιλογή ελεύθερης δραστηριότητας — Ποια περίληψη διατηρεί στο Β τη σχέση των προσωπικών ενδιαφερόντων με την επιλογή και τη δοκιμαστική εφαρμογή δραστηριοτήτων;",
+      "answerSnapshot": "Οι διαφορετικές ανάγκες ψυχαγωγίας δικαιολογούν εναλλακτικές επιλογές και δοκιμαστική εφαρμογή πριν από μόνιμη ρύθμιση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-1",
+      "group": "CONDENSE",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "complementary_topic",
+      "note": "Η αναλογική αφαίρεση τεκμηριώνεται· η αντικατάσταση απαρίθμησης από υπερώνυμο είναι ειδική εφαρμογή και όχι ρητά κατονομασμένη τεχνική στην ενότητα.",
+      "additional": [],
+      "promptSnapshot": "«Στη δράση συγκεντρώθηκαν μυθιστορήματα, ποιητικές συλλογές και βιβλία γνώσεων». Ποια λέξη συνοψίζει την απαρίθμηση;",
+      "answerSnapshot": "Βιβλία",
+      "independentReview": false
+    },
+    {
+      "id": "sum-3",
+      "group": "CONDENSE",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "complementary_topic",
+      "note": "Η αναλογική αφαίρεση τεκμηριώνεται· η αντικατάσταση απαρίθμησης από υπερώνυμο είναι ειδική εφαρμογή και όχι ρητά κατονομασμένη τεχνική στην ενότητα.",
+      "additional": [],
+      "promptSnapshot": "«Η ομάδα συνέλεξε χαρτί, πλαστικό και γυαλί για ανακύκλωση». Ποια φράση πυκνώνει την απαρίθμηση;",
+      "answerSnapshot": "Συνέλεξε ανακυκλώσιμα υλικά.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-19",
+      "group": "CONDENSE",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "complementary_topic",
+      "note": "Η αναλογική αφαίρεση τεκμηριώνεται· η αντικατάσταση απαρίθμησης από υπερώνυμο είναι ειδική εφαρμογή και όχι ρητά κατονομασμένη τεχνική στην ενότητα.",
+      "additional": [],
+      "promptSnapshot": "«Στην έκθεση παρουσιάστηκαν ελαιογραφίες, ακουαρέλες και σχέδια». Ποια γενικότερη φράση συμπυκνώνει την απαρίθμηση;",
+      "answerSnapshot": "έργα εικαστικής τέχνης",
+      "independentReview": false
+    },
+    {
+      "id": "sum-2",
+      "group": "NEUTRAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί αντικειμενικότητα χωρίς προσωπικό σχολιασμό και πιστότητα στο αρχικό κείμενο.",
+      "additional": [],
+      "promptSnapshot": "Ποια πρακτική είναι καταλληλότερη κατά τη συνοπτική απόδοση ενός κειμένου;",
+      "answerSnapshot": "Επιλογή των βασικών ιδεών και διατήρηση των νοηματικών σχέσεων.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-6",
+      "group": "NEUTRAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί αντικειμενικότητα χωρίς προσωπικό σχολιασμό και πιστότητα στο αρχικό κείμενο.",
+      "additional": [],
+      "promptSnapshot": "«Ο συγγραφέας υποστηρίζει ότι η ανάγνωση καλλιεργεί τη φαντασία». Ποια συνέχεια εισάγει αδικαιολόγητη προσωπική κρίση;",
+      "answerSnapshot": "Και έχει απόλυτο δίκιο.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-22",
+      "group": "NEUTRAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί αντικειμενικότητα χωρίς προσωπικό σχολιασμό και πιστότητα στο αρχικό κείμενο.",
+      "additional": [],
+      "promptSnapshot": "Ποια διατύπωση αποδίδει ουδέτερα τη θέση «Κατά τη γνώμη μου, η σχολική γιορτή χρειάζεται περισσότερες δραστηριότητες»;",
+      "answerSnapshot": "Ο συντάκτης προτείνει εμπλουτισμό της σχολικής γιορτής.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-4",
+      "group": "REL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η απόδοση της συλλογιστικής πορείας και η διατήρηση των νοηματικών σχέσεων συνδέονται άμεσα με την ενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "«Το σχολείο οργάνωσε επίσκεψη στο μουσείο, με στόχο τη γνωριμία με την τοπική ιστορία». Ποια σύνοψη διατηρεί τον σκοπό;",
+      "answerSnapshot": "Η σχολική επίσκεψη στο μουσείο αποσκοπούσε στη γνωριμία με την τοπική ιστορία.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-7",
+      "group": "REL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η απόδοση της συλλογιστικής πορείας και η διατήρηση των νοηματικών σχέσεων συνδέονται άμεσα με την ενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "«Η δράση αναβλήθηκε λόγω βροχής, αλλά θα γίνει την επόμενη εβδομάδα». Ποια σύνοψη είναι πιστή;",
+      "answerSnapshot": "Η βροχή προκάλεσε αναβολή της δράσης για την επόμενη εβδομάδα.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-8",
+      "group": "REL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η απόδοση της συλλογιστικής πορείας και η διατήρηση των νοηματικών σχέσεων συνδέονται άμεσα με την ενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "«Η συγγραφέας παρουσιάζει αρχικά τα αίτια της έλλειψης ελεύθερου χρόνου και έπειτα προτείνει λύσεις». Ποια σύνοψη αποδίδει τη δομή;",
+      "answerSnapshot": "Εξετάζει τα αίτια του προβλήματος και προτείνει τρόπους αντιμετώπισης.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-18",
+      "group": "REL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η απόδοση της συλλογιστικής πορείας και η διατήρηση των νοηματικών σχέσεων συνδέονται άμεσα με την ενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "«Το σχολείο ζήτησε προτάσεις για την αυλή, ώστε να εντοπίσει τις ανάγκες των μαθητών πριν από την ανακαίνιση». Ποια σύνοψη διατηρεί τη σχέση σκοπού;",
+      "answerSnapshot": "Το σχολείο ζήτησε προτάσεις για να εντοπίσει ανάγκες πριν από την ανακαίνιση της αυλής.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-23",
+      "group": "REL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η απόδοση της συλλογιστικής πορείας και η διατήρηση των νοηματικών σχέσεων συνδέονται άμεσα με την ενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "«Πρώτα καταγράφηκαν οι φθορές, έπειτα εκπονήθηκε σχέδιο συντήρησης και τέλος άρχισαν οι εργασίες». Ποια σύνοψη αποδίδει τη διαδικασία;",
+      "answerSnapshot": "Η συντήρηση άρχισε μετά την καταγραφή των φθορών και τον σχεδιασμό των επεμβάσεων.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-24",
+      "group": "REL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η απόδοση της συλλογιστικής πορείας και η διατήρηση των νοηματικών σχέσεων συνδέονται άμεσα με την ενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "«Ο συντάκτης παραθέτει ένα περιστατικό και έπειτα διατυπώνει γενικό συμπέρασμα για την αξία της υπομονής». Ποια σύνοψη αποδίδει την οργάνωση;",
+      "answerSnapshot": "Με αφετηρία ένα περιστατικό, ο συντάκτης αναδεικνύει την αξία της υπομονής.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-31",
+      "group": "REL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η απόδοση της συλλογιστικής πορείας και η διατήρηση των νοηματικών σχέσεων συνδέονται άμεσα με την ενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το σκίτσο της σχολικής εφημερίδας — Ποια σύνοψη αποδίδει τη συλλογιστική του Β;",
+      "answerSnapshot": "Η αναθεώρηση ενός αστείου μπορεί να διατηρήσει τη δημιουργικότητά του αποφεύγοντας την προσβολή.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-9",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "«Ορισμένοι μαθητές θεωρούν χρήσιμη την ομαδική εργασία, αλλά επισημαίνουν την ανάγκη ισότιμης κατανομής των υποχρεώσεων». Ποια απόδοση διατηρεί την επιφύλαξη;",
+      "answerSnapshot": "Ορισμένοι μαθητές αποτιμούν θετικά τη συνεργασία, επισημαίνοντας την ανάγκη ισότιμης ανάληψης υποχρεώσεων.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-10",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "«Η συμμετοχή αυξήθηκε μετά την αλλαγή του ωραρίου. Δεν γνωρίζουμε αν η αλλαγή ήταν η μοναδική αιτία». Ποια σύνοψη είναι ακριβής;",
+      "answerSnapshot": "Η συμμετοχή αυξήθηκε μετά την αλλαγή του ωραρίου, χωρίς να έχει εξακριβωθεί αν η αλλαγή ήταν η μοναδική αιτία.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-14",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "Ποια πρόταση αποδίδει τη θέση του Β χωρίς ατεκμηρίωτη γενίκευση;",
+      "answerSnapshot": "Ο σχολικός αθλητισμός μπορεί να καλλιεργεί συνεργασία και σεβασμό ανεξάρτητα από το αποτέλεσμα.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-16",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "Ποια σύνοψη αποδίδει με ακρίβεια το Β;",
+      "answerSnapshot": "Το χιούμορ μπορεί να διευκολύνει την επικοινωνία, εφόσον συνεκτιμάται η πρόσληψή του και γίνονται σεβαστά τα όρια του άλλου.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-17",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "«Η ομάδα κατέγραψε προτάσεις για την αυλή, τις συζήτησε με τους εκπαιδευτικούς και θα τις υποβάλει στο συμβούλιο». Ποια σύνοψη είναι πιστή;",
+      "answerSnapshot": "Η ομάδα επεξεργάστηκε προτάσεις για την αυλή και πρόκειται να τις υποβάλει στο συμβούλιο.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-20",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "«Ο συγγραφέας θεωρεί σημαντική την ξεκούραση, αλλά δεν αποκλείει τις οργανωμένες δραστηριότητες». Ποια απόδοση διατηρεί την επιφύλαξη;",
+      "answerSnapshot": "Ο συγγραφέας αναγνωρίζει την αξία της ξεκούρασης χωρίς να απορρίπτει τις οργανωμένες δραστηριότητες.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-21",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "«Η ομάδα δοκίμασε νέο τρόπο εργασίας. Η επίδοση βελτιώθηκε, αλλά δεν υπάρχουν αρκετά στοιχεία για την αιτία». Ποια σύνοψη είναι πιστή;",
+      "answerSnapshot": "Η επίδοση βελτιώθηκε μετά τη δοκιμή, χωρίς να έχει τεκμηριωθεί η αιτία.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-29",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "Το ενημερωτικό σημείωμα του κυλικείου — Ποια σύνοψη διατηρεί την επιφύλαξη του Β;",
+      "answerSnapshot": "Οι σαφείς πληροφορίες διευκολύνουν τις επιλογές, αλλά χρειάζεται και ποικιλία προϊόντων.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-30",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "Το ανταλλακτήριο ρούχων — Ποια απόδοση διατηρεί τον όρο που θέτει το Β;",
+      "answerSnapshot": "Η επαναχρησιμοποίηση μπορεί να μειώσει τη σπατάλη· για τη διάθεση των ενδυμάτων απαιτούνται καθαριότητα και κατάλληλη κατάσταση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-34",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "Η σχολική θεατρική παράσταση — Ποια σύνοψη αποδίδει το Β χωρίς να αλλοιώνει τη θέση του;",
+      "answerSnapshot": "Η παρουσίαση μιας παράστασης προσαρμόζεται στο κοινό· μια σύντομη εισαγωγή μπορεί να βοηθήσει την κατανόηση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-37",
+      "group": "QUAL",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 2. Τι πρέπει να προσέχω σε μια περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "status": "direct_topic",
+      "note": "Η αποφυγή υπερβολικής γενίκευσης και η πιστότητα στη θέση του συγγραφέα στηρίζουν τη διατήρηση επιφυλάξεων και περιορισμών.",
+      "additional": [],
+      "promptSnapshot": "Η ενδυμασία στην παράσταση — Ποια σύνοψη διατηρεί την επιφύλαξη του Β;",
+      "answerSnapshot": "Τα σκηνικά ενδύματα συμβάλλουν στην παρουσίαση χαρακτήρων, αλλά ερμηνεύονται σε συνδυασμό με άλλα εκφραστικά μέσα.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-11",
+      "group": "PROCESS",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η λογική σύνδεση σημαντικών πληροφοριών στηρίζει τη συνοπτική απόδοση της διαδικασίας, χωρίς μεταβολή της έκβασης.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Ποια σύνοψη αποδίδει την πρόταση, τον περιορισμό και την απόφαση;",
+      "answerSnapshot": "Το συμβούλιο πρότεινε διεύρυνση του ωραρίου της βιβλιοθήκης για τη διευκόλυνση των μαθητών και, λόγω οργανωτικών αναγκών, αποφάσισε να εισηγηθεί δοκιμαστική λειτουργία πριν από την οριστική πρόταση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-15",
+      "group": "PROCESS",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η λογική σύνδεση σημαντικών πληροφοριών στηρίζει τη συνοπτική απόδοση της διαδικασίας, χωρίς μεταβολή της έκβασης.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Ποια σύνοψη αποδίδει τη διαδικασία που περιγράφεται στο Α;",
+      "answerSnapshot": "Το συμβούλιο συγκεντρώνει απαντήσεις σε ανώνυμο ερωτηματολόγιο για το κυλικείο, ώστε να συζητηθούν με τη διεύθυνση πριν διατυπωθούν προτάσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-36",
+      "group": "PROCESS",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "direct_topic",
+      "note": "Η λογική σύνδεση σημαντικών πληροφοριών στηρίζει τη συνοπτική απόδοση της διαδικασίας, χωρίς μεταβολή της έκβασης.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το νερό στη σχολική εκδρομή — Ποια σύνοψη αποδίδει πιστά τις ενέργειες του συνοδού στο Α και τον προπαρασκευαστικό σκοπό τους;",
+      "answerSnapshot": "Ο συνοδός προσδιόρισε τις στάσεις και μοίρασε οδηγίες, ώστε οι μαθητές να προετοιμαστούν.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-13",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Ποια πρόταση αποδίδει την κοινή ιδέα των δύο κειμένων;",
+      "answerSnapshot": "Η εναλλαγή δραστηριοτήτων μπορεί να εμπλουτίσει τον ελεύθερο χρόνο.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-25",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Σχολική συζήτηση για την αυλή — Ποια σύνοψη συνδυάζει τις βασικές πληροφορίες Α και Β;",
+      "answerSnapshot": "Οι μαθητές συζητούν διαφορετικές χρήσεις της αυλής και καλούνται να υποβάλουν προτάσεις πριν από τον έλεγχο των δυνατοτήτων.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-26",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η παλιά φωτογραφία — Ποια σύνοψη διατηρεί τη βασική ιδέα και των δύο κειμένων;",
+      "answerSnapshot": "Η παλιά φωτογραφία γίνεται αφορμή για διαγενεακή ανταλλαγή, ενώ η χρονολόγησή της απαιτεί έλεγχο.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-35",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Διαδρομή για όλους — Ποια σύνοψη αποδίδει και τα δύο κείμενα;",
+      "answerSnapshot": "Η ενημέρωση για τις διαδρομές επιτρέπει στους μαθητές να επιλέξουν ανάλογα με τις δυνατότητές τους.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-38",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η ατάκα που παρεξηγήθηκε — Ποια σύνοψη αποδίδει το νόημα των κειμένων;",
+      "answerSnapshot": "Η κατανόηση ενός αστείου εξαρτάται από την περίσταση και η διευκρίνιση μιας παρεξήγησης μπορεί να αποκαταστήσει την επικοινωνία.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-39",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το δίγλωσσο φυλλάδιο — Ποια σύνοψη είναι ακριβής;",
+      "answerSnapshot": "Η ομάδα προσάρμοσε το φυλλάδιο στις ανάγκες των επισκεπτών και δοκίμασε την κατανόησή του, ενώ το Β τονίζει την ακρίβεια της μετάφρασης.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-40",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η καταγραφή ενός τοπικού ιδιώματος — Ποια σύνοψη συνδέει τα δύο κείμενα;",
+      "answerSnapshot": "Η καταγραφή τοπικών λέξεων στηρίζεται στη γνώση της σημασίας και της πραγματικής χρήσης τους.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-45",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η συζήτηση στην ομάδα — Ποια σύνοψη συνδέει την αφήγηση με το σχόλιο;",
+      "answerSnapshot": "Η ομάδα βελτίωσε τη διαδικασία διαλόγου με σεβασμό στον χρόνο ομιλίας κάθε μέλους.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-46",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η παλιά επιστολή — Ποια σύνοψη συνδέει την απορία για την επίσημη προσφώνηση στο Α με τη γενική θέση του Β;",
+      "answerSnapshot": "Η επίσημη προσφώνηση της παλιάς επιστολής οδηγεί σε διερεύνηση των επικοινωνιακών συμβάσεων της εποχής της.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-47",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η έκθεση επιτραπέζιων παιχνιδιών — Ποια σύνοψη αποδίδει το Β και την εμπειρία του Α;",
+      "answerSnapshot": "Η σταδιακή εξήγηση με πρακτικό παράδειγμα βοηθά τους νέους παίκτες να κατανοούν κανόνες.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-48",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Οι κανόνες του ομαδικού παιχνιδιού — Ποια σύνοψη είναι πιστή;",
+      "answerSnapshot": "Οι σαφείς και γνωστοί κανόνες παρέχουν κοινά κριτήρια για την αντιμετώπιση διαφωνιών.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-49",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το ενημερωτικό φυλλάδιο της εκδήλωσης — Ποια σύνοψη αποδίδει τον κοινό προβληματισμό;",
+      "answerSnapshot": "Η ενημέρωση για την υγεία απαιτεί σαφή προέλευση και έλεγχο πληροφοριών πριν από τη δημοσίευση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-50",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η επισκευή μιας τσάντας — Ποια σύνοψη συνδέει τα δύο κείμενα;",
+      "answerSnapshot": "Η επισκευή μπορεί να παρατείνει τη χρήση ενός αντικειμένου, αφού προηγηθεί έλεγχος της κατάστασής του.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-51",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η διαφορετική ανάγνωση της γελοιογραφίας — Ποια σύνοψη είναι πιστή στα δύο κείμενα;",
+      "answerSnapshot": "Η εξέταση μιας γελοιογραφίας χρειάζεται συνεκτίμηση εικόνας και λεζάντας για τη διερεύνηση του νοήματος.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-52",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το αίτημα για το αναγνωστήριο — Ποια σύνοψη αποδίδει την κοινή ιδέα;",
+      "answerSnapshot": "Το επίσημο αίτημα για διεύρυνση του ωραρίου χρειάζεται σαφήνεια και αιτιολόγηση βάσει αναγκών.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-53",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η ψηφιακή πρόσκληση — Ποια σύνοψη αποδίδει και τα δύο κείμενα;",
+      "answerSnapshot": "Η αναθεώρηση της ψηφιακής πρόσκλησης με βάση τις ανάγκες του αναγνώστη διευκολύνει την επικοινωνία μεταξύ γενεών.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-54",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η μικρή έκθεση βιβλίων — Ποια σύνοψη συνδέει το Α με το Β;",
+      "answerSnapshot": "Οι μαθητές ετοίμασαν λεζάντες για να εξηγήσουν τις επιλογές βιβλίων και να βοηθήσουν την κατανόηση της έκθεσης.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-55",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Οι δύο χρήσεις της αυλής — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Οι εκπρόσωποι διερεύνησαν διαφορετικές χρήσεις της αυλής· η επιλογή προϋποθέτει συνεννόηση και χωρική τεκμηρίωση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-57",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η επιλογή της προσφώνησης — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Η ομάδα ραδιοφώνου συζήτησε την προσφώνηση και έλαβε υπόψη τον δημόσιο χαρακτήρα και την προτίμηση της καλεσμένης.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-59",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η προφορική μαρτυρία του τεχνίτη — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Οι μαθητές άκουσαν τη μαρτυρία και ετοίμασαν γλωσσάρι· το εγχείρημα απαιτεί πιστότητα και τεκμηρίωση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-61",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η οικογενειακή αλληλογραφία — Ποια σύνοψη συνδέει τη συγκεκριμένη εργασία στις επιστολές του Α με τη διάκριση πρωτοτύπου και απόδοσης στο Β;",
+      "answerSnapshot": "Η παράλληλη απόδοση των επιστολών με σχόλια διευκολύνει την κατανόηση, διατηρώντας διακριτό το ιστορικό πρωτότυπο.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-63",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η επιλογή ελεύθερης δραστηριότητας — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Οι διαφορετικές προτιμήσεις οδήγησαν σε δοκιμαστικό πρόγραμμα δύο δραστηριοτήτων πριν από μόνιμη απόφαση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-65",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το πρόγραμμα της μουσικής λέσχης — Ποια σύνοψη συνδυάζει την απόφαση της μουσικής λέσχης στο Α με την επιφύλαξη για την ποικιλία στο Β;",
+      "answerSnapshot": "Η λέσχη αποφάσισε να δοκιμάσει μικτό πρόγραμμα· η ποικιλία χρειάζεται συνεκτική οργάνωση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-66",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η αξιολόγηση της αθλητικής συμμετοχής — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Οι υπεύθυνοι συνέταξαν ανακοίνωση με χωριστή αναφορά στην επίδοση και την εθελοντική συμβολή.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-67",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Ο σχεδιασμός μιας διαδρομής — Ποια συνοπτική σύνθεση αποδίδει την παρουσίαση των διαδρομών στο Α και την αρχή επιλογής του Β;",
+      "answerSnapshot": "Η ομάδα παρουσίασε δύο διαδρομές· η τελική επιλογή απαιτεί εκτίμηση των χαρακτηριστικών τους και των αναγκών της ομάδας.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-68",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η ετικέτα και το διαφημιστικό μήνυμα — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Οι μαθητές κατέγραψαν τα διαφημιστικά μηνύματα και οργάνωσαν τις πληροφορίες των ετικετών με συγκρίσιμες μονάδες.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-69",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η ενημέρωση για τη σχολική δράση υγείας — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Η ομάδα έλεγξε την προέλευση και την απόδοση μιας πληροφορίας πριν αναθεωρήσει το φυλλάδιο.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-70",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το ένδυμα και η έκθεση — Ποια σύνοψη συνδέει τη μελέτη του γιλέκου στο Α με τις προϋποθέσεις ιστορικής ερμηνείας στο Β;",
+      "answerSnapshot": "Η ομάδα διέκρινε παρατήρηση και ερμηνεία του γιλέκου· η ιστορική χρήση απαιτεί συνεξέταση πολλών στοιχείων.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-71",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το εργαστήριο επαναχρησιμοποίησης υφασμάτων — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Η ομάδα έλεγξε και ταξινόμησε τα υφάσματα για πιθανή επαναχρησιμοποίηση, η οποία προϋποθέτει έλεγχο καταλληλότητας.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-72",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το χιούμορ μιας σχολικής στήλης — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Η συντακτική ομάδα αναθεώρησε το αστείο ώστε να σατιρίζει συμπεριφορά χωρίς προσωπική στοχοποίηση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-73",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το χρονογράφημα και η υπερβολή — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Η σύγκριση ουδέτερης και χιουμοριστικής περιγραφής οδήγησε σε αξιοποίηση της υπερβολής με συγκεκριμένο σκοπό.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-74",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η περιγραφή του δημόσιου χώρου — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Οι μαθητές κατέγραψαν τα αρχιτεκτονικά γνωρίσματα πριν διατυπώσουν χωριστά την προσωπική εντύπωσή τους.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-75",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το αρχείο της γειτονιάς — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Οι μαθητές αξιοποίησαν τη μαρτυρία και τους χάρτες, σημειώνοντας τη διάκριση βέβαιων και αβέβαιων πληροφοριών στο σχέδιο.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-76",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Το κοινό της κινηματογραφικής λέσχης — Ποια σύνοψη διακρίνει το αποτέλεσμα της διαδικασίας στο Α από τα γενικά κριτήρια επιλογής του Β;",
+      "answerSnapshot": "Η ομάδα κατέληξε σε τρεις υποψήφιες ταινίες· η επιλογή συνδυάζει συμμετοχή και παιδαγωγικά κριτήρια.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-77",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η ερμηνεία των αποτελεσμάτων ενός αγώνα — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Η ομάδα συνέκρινε τις περιγραφές των διαδρομών και επισήμανε τα όρια της ερμηνείας των καταγεγραμμένων χρόνων.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-78",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Η έντυπη και η ψηφιακή ενημέρωση — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Οι μαθητές εξέτασαν τις ιδιαίτερες δυνατότητες έντυπης και ψηφιακής έκδοσης και σχεδίασαν συνδυασμένη χρήση.",
+      "independentReview": false
+    },
+    {
+      "id": "sum-79",
+      "group": "SYN",
+      "section": "II. Περίληψη · Περίληψη γραπτού λόγου · 1. Πώς οδηγούμαι στην περίληψη",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "status": "complementary_topic",
+      "note": "Η σύνθεση δύο διαφορετικών κειμένων επεκτείνει τις αρχές περίληψης ενός κειμένου· δεν αποτελεί αυτοτελή σχολική υποενότητα.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+          "section": "Διαβάζω και αναλύω ένα κείμενο",
+          "evidence": "official HTML text retrieved in 6E4d"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+          "section": "Τι πρέπει να προσέχω σε μια περίληψη",
+          "evidence": "official HTML text retrieved in 6E4d"
+        }
+      ],
+      "promptSnapshot": "Ο διάλογος για το ύφος μιας διαφήμισης — Ποια συνοπτική απόδοση συνδέει τα βασικά νοήματα των Α και Β χωρίς αυθαίρετο συμπέρασμα;",
+      "answerSnapshot": "Η ομάδα εξέτασε το σύνθημα και την εικόνα και διέκρινε την πληροφορία από την αξιολογική προτροπή.",
+      "independentReview": false
+    }
+  ]
+}
