@@ -231,11 +231,14 @@ const activeById7=new Map(modules.flatMap(m=>m.items.map((q,i)=>[m.id+'-'+i,q]))
 /* Preserve Stage 7 historical snapshots; apply documented Stage 8 changes in sequence. */
 const stage8a=JSON.parse(read('docs/review-stage8a.json'));
 const stage8a2=JSON.parse(read('docs/review-stage8a2.json'));
+const stage8a3=JSON.parse(read('docs/review-stage8a3.json'));
 const stage8aById=new Map(stage8a.changes.map(r=>[r.id,r]));
 const stage8a2ById=new Map(stage8a2.rows.map(r=>[r.id,r]));
+const stage8a3ById=new Map(stage8a3.rows.map(r=>[r.id,r]));
+assert.equal(stage8a3ById.size,stage8a3.rows.length);
 assert.equal(stage8aById.size,stage8a.changes.length);
 assert.equal(stage8a2ById.size,stage8a2.rows.length);
-for(const id of [...stage8aById.keys(),...stage8a2ById.keys()])assert(stage7ById.has(id),id);
+for(const id of [...stage8aById.keys(),...stage8a2ById.keys(),...stage8a3ById.keys()])assert(stage7ById.has(id),id);
 
 assert.equal(stage7aById.size,82);
 assert.equal(stage7a.rows.filter(r=>r.status==='revised').length,14);
@@ -261,6 +264,15 @@ for(const [id,t] of stage7ById){
   assert.equal(s8a2.after.options.filter(o=>o===expected.answer).length,1,id);
   assert(s8a2.note.trim(),id);
   expected=s8a2.after;
+ }
+ const s8a3=stage8a3ById.get(id);
+ if(s8a3){
+  assert.equal(JSON.stringify(expected),JSON.stringify(s8a3.before),id);
+  assert.equal(JSON.stringify({...expected,options:s8a3.after.options}),JSON.stringify(s8a3.after),id);
+  assert.equal(s8a3.after.options.length,expected.options.length,id);
+  assert.equal(s8a3.after.options.filter(o=>o===expected.answer).length,1,id);
+  assert(s8a3.note.trim(),id);
+  expected=s8a3.after;
  }
  assert.equal(JSON.stringify(activeById7.get(id)),JSON.stringify(expected),id);
  assert.equal(JSON.stringify(t.before.answer),JSON.stringify(t.after.answer),id);
