@@ -611,12 +611,12 @@
       "section": "2. Κειμενογλωσσολογία",
       "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
       "status": "supplementary_anchor_added",
-      "note": "Η λειτουργία του χρονογραφήματος συνδέεται με τη γενική προθετικότητα αλλά χρειάζεται ειδική ενότητα· η ειδική πηγή του έργου είναι η γενική κειμενογλωσσολογία, όχι αυτοτελής θεωρία του είδους.",
+      "note": "Η λειτουργία του χρονογραφήματος συνδέεται με τη γενική προθετικότητα· η ειδική ενότητα της Α΄ Λυκείου αναπτύσσει ρητά τον σχολιασμό της επικαιρότητας και τους σκοπούς του χρονογράφου.",
       "additional": [
         {
-          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
-          "section": "Προφορικός και γραπτός λόγος — επικοινωνία και λανθάνον νόημα",
-          "evidence": "official HTML text retrieved in 6E4c"
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_3.html",
+          "section": "Το χρονογράφημα",
+          "evidence": "official HTML section search excerpt retrieved in 6E4c"
         }
       ],
       "promptSnapshot": "Το χρονογράφημα της τάξης — Ποια είναι η επικοινωνιακή λειτουργία του χρονογραφήματος σύμφωνα με το Β;",
