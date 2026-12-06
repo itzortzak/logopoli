@@ -72,10 +72,12 @@ try{
  results.push('5TH: all 7 workshops, 8 stages, revision and persistence');
 
  const missionIds=bank.map(m=>m.id);
- for(const id of missionIds){await click('#locations [data-id="'+id+'"]');await click('#missionStart');let rounds=0;while(await p.locator('#missionCheck').count()){const q=await p.evaluate(()=>missionRun.def.rounds[missionRun.r]);if(q.kind==='match'||q.kind==='sort'){for(let i=0;i<q.rows.length;i++){await click('[data-row="'+i+'"]');const cat=await p.evaluate(v=>missionRun.categories.indexOf(v),q.rows[i][1]);await click('[data-cat="'+cat+'"]')}}else if(q.kind==='edit'){for(const i of q.answer)await click('[data-token="'+i+'"]')}else{for(const v of Array.isArray(q.answer)?q.answer:[q.answer]){const k=await p.evaluate(v=>missionRun.options.indexOf(v),v);await click('[data-mopt="'+k+'"]')}}await click('#missionCheck');assert.match(await p.locator('#mbody .feedback').textContent(),/Σωστή λύση/);await click('#missionContinue');assert(++rounds<10)}assert(await p.locator('#doneCity').isVisible());await click('#doneCity');}await check('#missionScore','14/14');results.push('all 14 local missions');
+ for(const id of missionIds){await click('#locations [data-id="'+id+'"]');await click('#missionStart');let rounds=0;while(await p.locator('#missionCheck').count()){const progress=p.getByRole('progressbar',{name:'Πρόοδος αποστολής'});assert.equal(await progress.count(),1,id);assert.equal(Number(await progress.getAttribute('aria-valuenow')),rounds,id);const q=await p.evaluate(()=>missionRun.def.rounds[missionRun.r]);if(q.kind==='match'||q.kind==='sort'){for(let i=0;i<q.rows.length;i++){await click('[data-row="'+i+'"]');const cat=await p.evaluate(v=>missionRun.categories.indexOf(v),q.rows[i][1]);await click('[data-cat="'+cat+'"]')}}else if(q.kind==='edit'){for(const i of q.answer)await click('[data-token="'+i+'"]')}else{for(const v of Array.isArray(q.answer)?q.answer:[q.answer]){const k=await p.evaluate(v=>missionRun.options.indexOf(v),v);await click('[data-mopt="'+k+'"]')}}await click('#missionCheck');assert.match(await p.locator('#mbody .feedback').textContent(),/Σωστή λύση/);await click('#missionContinue');assert(++rounds<10)}assert(await p.locator('#doneCity').isVisible());await click('#doneCity');}await check('#missionScore','14/14');results.push('all 14 local missions');
  await p.locator('#map').focus();await click('#home');await p.locator('#map').focus();const before=await p.evaluate(()=>[player.x,player.z]);await p.keyboard.press('ArrowUp');const after=await p.evaluate(()=>[player.x,player.z]);assert.notDeepEqual(before,after);await p.locator('#help').focus();await p.keyboard.press('ArrowDown');assert.deepEqual(await p.evaluate(()=>[player.x,player.z]),after);await p.keyboard.press('Enter');assert(await p.locator('#modal').evaluate(d=>d.open));await p.keyboard.press('Escape');assert.equal(await p.locator('#modal').evaluate(d=>d.open),false);assert.equal(await p.evaluate(()=>document.activeElement.id),'help');results.push('keyboard movement, Escape, focus restoration');
  const dl=p.waitForEvent('download');await click('#report');await click('#export');assert.match((await dl).suggestedFilename(),/logopoli/);await close();results.push('report download');
  await p.setViewportSize({width:390,height:844});await p.reload();assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await click('#corpus');assert(await p.evaluate(()=>document.querySelector('#modal').scrollWidth<=document.querySelector('#modal').clientWidth+2));await p.screenshot({path:resolve(root,'dist/browser/'+engine+'-mobile.png')});await close();results.push('390px layout');
+ // 6D5: test whether text extends outside the viewBox (not a subjective visual inspection).
+ const checkSvgText=async(svg,id)=>{const clipped=await svg.evaluate(el=>{const vb=el.viewBox.baseVal;return [...el.querySelectorAll('text')].filter(n=>{const b=n.getBBox();return b.x<vb.x-2||b.y<vb.y-2||b.x+b.width>vb.x+vb.width+2||b.y+b.height>vb.y+vb.height+2}).map(n=>n.textContent)});assert.deepEqual(clipped,[],id+' SVG text bounds');};
  // 5H: render every visual folder and survey at mobile size.
  const visualPackets=await p.evaluate(()=>textPackets.map(({id,alt})=>({id,alt})));
  assert.equal(visualPackets.length,7);
@@ -85,6 +87,8 @@ try{
   assert.equal(await svg.count(),1,id);
   assert.equal(await svg.getAttribute('aria-label'),alt,id);
   assert((await p.locator('.packetfigure figcaption').textContent()).includes(alt),id);
+  await checkSvgText(svg,id);
+  await p.locator('.packetfigure').screenshot({path:resolve(root,'dist/browser/'+engine+'-'+id+'-visual.png')});
   assert(await svg.evaluate(el=>el.getBoundingClientRect().width>0&&el.getBoundingClientRect().width<=el.parentElement.clientWidth+1),id);
   await close();
  }
@@ -95,6 +99,12 @@ try{
   const table=p.locator('.survey094 table');
   assert.equal(await table.count(),1,id);
   assert((await p.locator('.survey094 figcaption').textContent()).includes(s.question),id);
+  const name='Υποθετική μικροέρευνα: '+s.question+' Σύνολο '+s.n+' απαντήσεις, μία επιλογή ανά άτομο.';
+  assert.equal(await p.getByRole('table',{name,exact:true}).count(),1,id);
+  assert.equal(await table.locator('th[scope="col"]').count(),2,id);
+  assert.equal(await table.locator('th[scope="row"]').count(),3,id);
+  assert.equal(await table.locator('.survey-bar[aria-hidden="true"]').count(),3,id);
+  await p.locator('.survey094').screenshot({path:resolve(root,'dist/browser/'+engine+'-'+id+'-table.png')});
   const actual=await table.locator('tbody tr').evaluateAll(rows=>rows.map(r=>({label:r.querySelector('th').textContent,value:Number(r.querySelector('strong').textContent),width:parseFloat(r.querySelector('.survey-bar').style.width)})));
   assert.equal(actual.length,s.labels.length,id);
   for(const [i,row] of actual.entries()){
@@ -151,6 +161,7 @@ try{
   assert((await fig.locator('figcaption').textContent()).includes('Πρωτότυπη εκπαιδευτική προσομοίωση'),id);
   assert(await svg.evaluate(el=>el.getBoundingClientRect().width>0&&el.getBoundingClientRect().width<=el.parentElement.clientWidth+1),id);
   if(kind==='Δ')assert.equal(await p.locator('.survey094').count(),1,id);
+  await checkSvgText(svg,id);
   await fig.screenshot({path:resolve(root,'dist/browser/'+engine+'-'+id+'-visual.png')});
   await click('[data-pq="'+n+'"]');
   assert.equal(await p.locator('.casevisual5ia3 svg').getAttribute('aria-label'),alt,id);
@@ -161,6 +172,23 @@ try{
   await close();
  }
  results.push('5IA3: all nine new visual exhibits, linked tasks, teacher material and mobile screenshots');
+ // 6D5: exercise the 36 folder exhibits at narrow phone width; this is a layout/markup check only.
+ await p.setViewportSize({width:320,height:780});
+ const exhibitIds=[...new Set([...visualPackets.map(x=>x.id),...surveyPackets.map(x=>x.id),...visualCases.map(x=>x.id)])];
+ let exhibits=0;
+ for(const id of exhibitIds){
+  await p.evaluate(id=>openPacket(id),id);
+  const figures=p.locator('#mbody .packetfigure, #mbody .survey094');
+  for(const fig of await figures.all()){
+   assert(await fig.evaluate(e=>e.getBoundingClientRect().width>0&&e.scrollWidth<=e.clientWidth+2),id+' figure horizontal overflow');
+   assert(await fig.locator('figcaption').count()===1,id);
+   exhibits++;
+  }
+  await close();
+ }
+ assert.equal(exhibits,36);
+ await p.setViewportSize({width:390,height:844});
+ results.push('6D5: 36 folder exhibits at 320px, semantic tables and SVG text bounds');
 
 
 
