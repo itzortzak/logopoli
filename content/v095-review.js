@@ -1596,4 +1596,22 @@ const stage6DReasons={
 };
 for(const [id,patch] of Object.entries(stage6DPatches)){review095.patches[id]={...review095.patches[id],...patch};review095.reasons[id]=[...(review095.reasons[id]||[]),'v1.0-rc.1 / Στάδιο 6: '+stage6DReasons[id]];}
 
+/* Stage 6E4c: local textual fidelity corrections discovered during alignment review. */
+const stage6E4cPatches={
+  "nar-65": {
+    "prompt": "Οι δύο χρήσεις της αυλής — Ποια ενέργεια τοποθετείται ανάμεσα στα στάδια «Ακούστηκαν οι δύο απόψεις.» και «Αποφασίστηκε η υποβολή δύο εναλλακτικών προτάσεων.»;"
+  },
+  "nar-67": {
+    "prompt": "Η επιλογή της προσφώνησης — Ποια ενέργεια τοποθετείται ανάμεσα στα στάδια «Διατυπώθηκαν δύο απόψεις για την προσφώνηση.» και «Δηλώθηκε η προτίμησή της για την εισαγωγή και τη συνέχεια.»;",
+    "answer": "Συμφωνήθηκε να ζητηθεί η γνώμη της καλεσμένης.",
+    "options": [
+      "Συμφωνήθηκε να ζητηθεί η γνώμη της καλεσμένης.",
+      "Δηλώθηκε η προτίμησή της για την εισαγωγή.",
+      "Διατυπώθηκαν δύο απόψεις για την προσφώνηση."
+    ],
+    "why": "Το Α δηλώνει ρητά τη συμφωνία της ομάδας να ρωτήσει την καλεσμένη πριν από τη συνέντευξη. Ακολουθεί η δήλωση της προτίμησής της για την εισαγωγή και τη συνέχεια."
+  }
+};
+for(const [id,patch] of Object.entries(stage6E4cPatches)){review095.patches[id]={...review095.patches[id],...patch};review095.reasons[id]=[...(review095.reasons[id]||[]),'v1.0-rc.1 / Στάδιο 6: 6Ε4γ: πιστή απόδοση των ρητών σταδίων του Α.'];}
+
 for(const [id,changes] of Object.entries(review095.patches)){const [station,i]=id.split('-');const q=modules.find(m=>m.id===station)?.items[Number(i)];if(!q)throw Error('Missing reviewed activity '+id);Object.assign(q,changes);}
