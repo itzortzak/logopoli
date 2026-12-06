@@ -202,10 +202,10 @@
     }
   ],
   "originalReferences": {
-    "EE": "official_record_retrieved",
-    "GA": "official_record_retrieved",
-    "TK": "official_record_retrieved",
-    "EG": "indirect_NTUA_bibliographic_reference_only_current_direct_record_unavailable",
-    "OD": "official_2026_2027_index_search_result_only_current_linked_republication_2025_2026"
+    "EE": "official_record_and_pdf_contents_text_retrieved",
+    "GA": "official_record_and_pdf_contents_visually_verified",
+    "TK": "official_record_and_html_contents_verified",
+    "EG": "secondary_transcription_retrieved_original_pagination_unverified",
+    "OD": "current_2026_2027_official_attachment_text_retrieved_page_images_unavailable"
   }
 }
