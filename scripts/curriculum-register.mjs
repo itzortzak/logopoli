@@ -9,8 +9,8 @@ const refs={
  EE:{title:'Έκφραση – Έκθεση Α΄',url:'https://ebooks.edu.gr/ebooks/handle/8547/2370',verification:'Επίσημη εγγραφή: συγγραφείς και θεματική διάρθρωση'},
  GA:{title:'Γλωσσικές Ασκήσεις',url:'https://ebooks.edu.gr/ebooks/handle/8547/2369',verification:'Επίσημη εγγραφή και περιεχόμενα ψηφιακού αντιτύπου'},
  TK:{title:'Θεματικοί Κύκλοι',url:'https://ebooks.edu.gr/ebooks/handle/8547/2371',verification:'Επίσημη εγγραφή: συγγραφείς και ενδεικτική αντιστοίχιση κύκλων'},
- EG:{title:'Το εγκόλπιο της ορθής γραφής',url:'https://www.itia.ntua.gr/en/docinfo/481/',verification:'Βιβλιογραφική εγγραφή ΕΜΠ, όχι έλεγχος συγκεκριμένης σελίδας'},
- OD:{title:'Οδηγίες διδασκαλίας 2026–2027',url:'https://www.iep.edu.gr/yli-kai-odigies-didaskalias-genikou-lykeiou-gia-to-scholiko-etos-2026-2027/',verification:'Επίσημη καταχώριση και αναδημοσίευση περιεχομένου· επίσημο συνημμένο μη ανακτηθέν'}
+ EG:{title:'Το εγκόλπιο της ορθής γραφής',url:'https://www.itia.ntua.gr/en/docinfo/481/',verification:'Παλαιότερη εγγραφή ΕΜΠ· στον 6Ε μόνο έμμεση βιβλιογραφική αναφορά, χωρίς έλεγχο συγκεκριμένης σελίδας'},
+ OD:{title:'Οδηγίες διδασκαλίας 2026–2027',url:'https://www.iep.edu.gr/yli-kai-odigies-didaskalias-genikou-lykeiou-gia-to-scholiko-etos-2026-2027/',verification:'Επίσημη καταχώριση σε αποτέλεσμα αναζήτησης· στον 6Ε η ανακτηθείσα αναδημοσίευση αφορά 2025–2026· επίσημο κείμενο 2026–2027 μη ανακτηθέν'}
 };
 // Broad station-level correspondences. Not a claim that each exercise is found in the cited book.
 const station={
