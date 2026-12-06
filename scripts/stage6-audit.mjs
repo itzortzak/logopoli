@@ -57,5 +57,16 @@ const tests=[
  ['crit-59',()=>s('crit-59').question.includes('πραγματοποιούσατε πρώτη')&&key('crit-59').includes('προτίμηση, όχι επίδοση')]
 ];
 for(const [id,test] of tests)assert(test(),id);
-const report={scope:'Automated checks and targeted AI-assisted editorial interventions; flags are review leads, not proof of errors; no independent expert validation.',summary:{total:rows.length,stations:modules.length,folders:Object.keys(packetById).length,choice:rows.filter(r=>r.q.type==='choice').length,order:rows.filter(r=>r.q.type==='order').length,levels,patchedIds:Object.keys(review095.patches).length,failures:failures.length,repeatedGroups:repeated.length,repeatedRows:repeatedIds.size,flags,stage6TargetedIds:output.filter(r=>r.stage6Change).length,numericRegressionChecks:tests.length,independentlyVerified:0},stationSummary,repeated,rows:output};
+const review6g1=JSON.parse(read('docs/review-stage6g1.json')).rows;
+assert.equal(review6g1.length,40);
+assert.equal(new Set(review6g1.map(r=>r.id)).size,40);
+assert.equal(review6g1.filter(r=>r.status==='revised').length,20);
+for(const entry of review6g1){
+ assert(byId.has(entry.id)&&entry.reason.trim(),entry.id);
+ assert(['revised','retained_preliminary'].includes(entry.status),entry.id);
+ if(entry.status==='revised')assert(review095.reasons[entry.id]?.some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 6: 6Γ1:')),entry.id);
+}
+const review6g1ById=new Map(review6g1.map(r=>[r.id,r.status]));
+for(const row of output)row.review6g1=review6g1ById.get(row.id)||null;
+const report={scope:'Automated checks and targeted AI-assisted editorial interventions; flags are review leads, not proof of errors; no independent expert validation.',summary:{total:rows.length,stations:modules.length,folders:Object.keys(packetById).length,choice:rows.filter(r=>r.q.type==='choice').length,order:rows.filter(r=>r.q.type==='order').length,levels,patchedIds:Object.keys(review095.patches).length,failures:failures.length,repeatedGroups:repeated.length,repeatedRows:repeatedIds.size,flags,stage6TargetedIds:output.filter(r=>r.stage6Change).length,numericRegressionChecks:tests.length,review6g1Coverage:review6g1.length,review6g1Revisions:review6g1.filter(r=>r.status==='revised').length,independentlyVerified:0},stationSummary,repeated,rows:output};
 mkdirSync(new URL('dist/',root),{recursive:true});writeFileSync(new URL('dist/Logopoli_v1.0-rc.1_stage6-audit.json',root),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report.summary,null,2));
