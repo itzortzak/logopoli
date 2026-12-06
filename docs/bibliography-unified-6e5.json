@@ -1,0 +1,943 @@
+{
+  "date": "2026-12-06",
+  "scope": "Central bibliography of teaching, language and ethics sources in the active exercise register; canonical source metadata rechecked, not every linked locator. Prior reports preserved.",
+  "summary": {
+    "sources": 13,
+    "distinctDestinations": 87,
+    "primaryDestinations": 29,
+    "additionalDestinations": 34,
+    "specialDestinations": 39,
+    "independentReview": 0
+  },
+  "entries": [
+    {
+      "id": "EE-A",
+      "apa": "Τσολάκης, Χ. Λ., Αδαλόγλου, Κ., Αυδή, Α., Λόππα, Ε., & Τάνης, Δ. (χ.χ.-α). *Έκφραση – Έκθεση: Α΄ τεύχος* (αναθ. έκδ.). ΙΤΥΕ «Διόφαντος».",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/",
+      "match": [
+        "/2674/",
+        "/handle/8547/2370",
+        "/2478/"
+      ],
+      "note": "Πλήρης συγγραφική ομάδα και αναθεωρημένη έκδοση επιβεβαιώθηκαν στην εισαγωγή. Κωδ. 22-0014."
+    },
+    {
+      "id": "EE-B",
+      "apa": "Τσολάκης, Χ. Λ., Αδαλόγλου, Κ., Αυδή, Α., Λόππα, Ε., & Τάνης, Δ. (χ.χ.-β). *Έκφραση – Έκθεση: Β΄ τεύχος* (αναθ. έκδ.). ΙΤΥΕ «Διόφαντος».",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/",
+      "match": [
+        "/2676/",
+        "/handle/8547/2376"
+      ],
+      "note": "Συγγραφική ομάδα πρώτης αναθεώρησης, όπως δηλώνεται στα στοιχεία έκδοσης."
+    },
+    {
+      "id": "EE-C",
+      "apa": "Τσολάκης, Χ. Λ., Αδαλόγλου, Κ., Αυδή, Α., Γρηγοριάδης, Ν., Δανιήλ, Α., Ζερβού, Ι., Λόππα, Ε., Τάνης, Δ., & Ιντζίδης, Β. (χ.χ.). *Έκφραση – Έκθεση: Γ΄ τεύχος* (αναθ. έκδ.). ΙΤΥΕ «Διόφαντος».",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/",
+      "match": [
+        "/2678/",
+        "/handle/8547/2380"
+      ],
+      "note": "Η συγγραφική ομάδα πρώτης και δεύτερης αναθεώρησης περιλαμβάνει και τον Βαγγέλη Ιντζίδη· χρησιμοποιείται η αναθεωρημένη ψηφιακή έκδοση."
+    },
+    {
+      "id": "GA",
+      "apa": "Κανδήρου, Γ., Πασχαλίδης, Δ. Ε., & Ρίζου, Σ. Ν. (χ.χ.). *Γλωσσικές ασκήσεις για το γενικό λύκειο*. ΙΤΥΕ «Διόφαντος».",
+      "url": "https://lb2.ebooks.edu.gr/ebooks/v/html/8547/2750/Glossikes-Askiseis_A-B-G-Lykeiou_html-apli/",
+      "match": [
+        "/2750/",
+        "/2476/",
+        "/handle/8547/2369"
+      ],
+      "note": "Κωδ. 22-0011. Το Β. της Κανδήρου στην παλαιότερη καταγραφή δεν επιβεβαιώνεται στα στοιχεία αρχικής έκδοσης της ανακτηθείσας HTML."
+    },
+    {
+      "id": "TK",
+      "apa": "Μανωλίδης, Γ., Μπεχλιβάνης, Θ., & Φλωρού, Φ. (χ.χ.). *Έκφραση – Έκθεση για το ενιαίο λύκειο: Θεματικοί κύκλοι*. ΙΤΥΕ «Διόφαντος».",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2722/Thematikoi-Kykloi_A-B-G-Lykeiou_html-apli/",
+      "match": [
+        "/2722/",
+        "/handle/8547/2371"
+      ],
+      "note": "Κωδ. 22-0268. Ο τίτλος ακολουθεί την επίσημη εισαγωγή."
+    },
+    {
+      "id": "GRAM",
+      "apa": "Χατζησαββίδης, Σ., & Χατζησαββίδου, Α. (χ.χ.). *Γραμματική νέας ελληνικής γλώσσας: Α΄, Β΄, Γ΄ Γυμνασίου*. ΙΤΥΕ «Διόφαντος».",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/",
+      "match": [
+        "/2334/",
+        "/774/"
+      ],
+      "note": "Συμπληρωματική γραμματική θεωρία."
+    },
+    {
+      "id": "NG-GYM",
+      "apa": "Κατσαρού, Ε., Μαγγανά, Α., Σκιά, Α., & Τσέλιου, Β. (χ.χ.). *Νεοελληνική γλώσσα: Γ΄ Γυμνασίου*. ΙΤΥΕ «Διόφαντος».",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/",
+      "match": [
+        "/2216/",
+        "/handle/8547/343"
+      ],
+      "note": "Συμπληρωματική θεωρία ευθέος και πλάγιου λόγου."
+    },
+    {
+      "id": "EG",
+      "apa": "Μαρωνίτης, Δ. Ν. (1998). *Το εγκόλπιο της ορθής γραφής*. Ταχυδρόμος.",
+      "url": "https://www.itia.ntua.gr/en/docinfo/481/",
+      "match": [
+        "itia.ntua.gr/",
+        "schooltime.gr/wp-content/uploads/2013/02/orthoslogos-maronitis.pdf"
+      ],
+      "note": "Η εγγραφή ΕΜΠ ανακτήθηκε στο 6Ε5 και διαθέτει χωριστά σάρωση πρωτοτύπου και επεξεργασμένη μεταγραφή. Η αρχική σελιδοποίηση δεν επαληθεύθηκε."
+    },
+    {
+      "id": "OD",
+      "apa": "Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού. (2026). *Οδηγίες διδασκαλίας για τη Νεοελληνική Γλώσσα και Λογοτεχνία Α΄ και Β΄ τάξης Γενικού Λυκείου για το σχολικό έτος 2026–2027* (Συνημμένο 1, ενότητα Ι).",
+      "url": "https://www.iep.edu.gr/yli-kai-odigies-didaskalias-genikou-lykeiou-gia-to-scholiko-etos-2026-2027/",
+      "match": [
+        "iep.edu.gr/",
+        "pdepelop.gr/"
+      ],
+      "note": "Η επίσημη καταχώριση ΙΕΠ ανακτήθηκε στο 6Ε5. Η έντυπη σελιδοποίηση και το διαβιβαστικό παραμένουν υπό έλεγχο."
+    },
+    {
+      "id": "LKN",
+      "apa": "Ινστιτούτο Νεοελληνικών Σπουδών (Ίδρυμα Μανόλη Τριανταφυλλίδη). (1998). *Λεξικό της κοινής νεοελληνικής*.",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/",
+      "match": [
+        "greek-language.gr/greekLang/modern_greek/tools/lexica/"
+      ],
+      "note": "Πύλη Κέντρου Ελληνικής Γλώσσας. Οι σύνδεσμοι συνδυαστικής αναζήτησης απαιτούν έλεγχο του λεξικού που εμφανίζεται."
+    },
+    {
+      "id": "XL",
+      "apa": "Ακαδημία Αθηνών. (2023). *Χρηστικό λεξικό της νεοελληνικής γλώσσας* (2η αναθ. και εμπλουτ. έκδ.) [Ηλεκτρονική έκδοση].",
+      "url": "https://christikolexiko.academyofathens.gr/index.php/leksiko/prologos",
+      "match": [
+        "christikolexiko.academyofathens.gr/"
+      ],
+      "note": "Η δεύτερη έκδοση και η διάθεση της ηλεκτρονικής έκδοσης το 2023 τεκμηριώνονται από τον επίσημο πρόλογο· την ευθύνη της αναθεώρησης είχε ο Χριστόφορος Χαραλαμπάκης."
+    },
+    {
+      "id": "ORTH",
+      "apa": "Καψάλης, Γ. Δ., Πασχάλης, Α., Τσιάλος, Σ., & Γουλής, Δ. (χ.χ.). *Ορθογραφικό-ερμηνευτικό λεξικό Δ΄, Ε΄, ΣΤ΄ Δημοτικού: Το λεξικό μας*. ΙΤΥΕ «Διόφαντος».",
+      "url": "https://lb1.ebooks.edu.gr/ebooks/v/html/8547/2354/Orthografiko-Lexiko_D-E-ST-Dimotikou_html-apli/",
+      "match": [
+        "/2354/",
+        "/599/"
+      ],
+      "note": "Συγγραφική ομάδα επιβεβαιώθηκε από τα επίσημα στοιχεία αρχικής έκδοσης. Συμπληρωματική χρήση."
+    },
+    {
+      "id": "ETH",
+      "apa": "Ένωση Συντακτών Ημερησίων Εφημερίδων Αθηνών. (1998). *Αρχές δεοντολογίας του δημοσιογραφικού επαγγέλματος*.",
+      "url": "https://www.esiea.gr/kodikas-deontologias/arxes-deontologias-dimosiografikoy/?print=print",
+      "match": [
+        "esiea.gr/kodikas-deontologias/"
+      ],
+      "note": "Άρθρα 2 και 7· επανέλεγχος του HTML στο 6Ε5."
+    }
+  ],
+  "sourceLinks": [
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 86,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_6.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 51,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_4.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 5,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_3.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 2,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 84,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_2.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 100,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_1.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 105,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_2.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 51,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 98,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_2.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 14,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_2_1.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 126,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_01.htm",
+      "sourceId": "EE-B",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 63,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexo_03.htm",
+      "sourceId": "EE-B",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 54,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "sourceId": "EE-B",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 27,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "sourceId": "EE-B",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 11,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexc_01.htm",
+      "sourceId": "EE-B",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 9,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_03.html",
+      "sourceId": "EE-C",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 84,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "sourceId": "EE-C",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 48,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_01.html",
+      "sourceId": "EE-C",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 6,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_03.html",
+      "sourceId": "EE-C",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 8,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexb_00.html",
+      "sourceId": "EE-C",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 4,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_03.html",
+      "sourceId": "EE-C",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 8,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "sourceId": "EE-C",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 11,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "sourceId": "EE-C",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 94,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_C_09.html",
+      "sourceId": "GRAM",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 13,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "sourceId": "GRAM",
+      "roles": [
+        "primary",
+        "additional"
+      ],
+      "exerciseCount": 165,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "sourceId": "NG-GYM",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 43,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "sourceId": "GA",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 476,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/774/21-0058-02_V2_Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou/",
+      "sourceId": "GRAM",
+      "roles": [
+        "primary"
+      ],
+      "exerciseCount": 74,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=45",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=69",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 38,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=106",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 5,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%83%CF%85%CE%B3%CE%B3%CE%BD%CF%8E%CE%BC%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "additional",
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=118",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 2,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_B_03.html",
+      "sourceId": "GRAM",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 38,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=159",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 4,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_D_05.html",
+      "sourceId": "GRAM",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 3,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=175",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 42,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=171",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 21,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=185",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 6,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=170",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 32,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_02.html",
+      "sourceId": "EE-C",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 56,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_7.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 41,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_4.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 3,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=176",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 3,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=12",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/#page=48",
+      "sourceId": "GA",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_3.html",
+      "sourceId": "EE-A",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+      "sourceId": "EE-C",
+      "roles": [
+        "additional"
+      ],
+      "exerciseCount": 53,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CF%83%CF%85%CE%BC%CE%BC%CE%B5%CF%84%CE%AD%CF%87%CF%89",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CF%83%CF%85%CE%BC%CE%BC%CE%B5%CF%84%CE%BF%CF%87%CE%AE",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%25%CF%8C%CF%84%CE%B7%CF%84%CE%B1&page=53",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%83%CF%85%CE%BD%CE%B5%CE%AF%CE%B4%CE%B7%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://christikolexiko.academyofathens.gr/index.php?catid=2&id=2&option=com_content&pageS=8&simas_pedio=3f9492c1bec41470bee25e9423e19cb192983033c1ab9ed23f8f2e856905cca2&view=article",
+      "sourceId": "XL",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2354/Orthografiko-Lexiko_D-E-ST-Dimotikou_html-apli/index_18.html",
+      "sourceId": "ORTH",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CE%B1%CE%BB%CE%BB%CE%B7%CE%BB%CE%B5%CE%B3%CE%B3%CF%8D%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%22%CE%B1%CE%BD%CE%B5%CE%BE%CE%AC%CF%81%CF%84%CE%B7%CF%84%CE%BF%CF%82+-%CE%B7+-%CE%BF%22",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B1%CE%BD%CE%B1%CE%B2%CE%AC%CE%BB%CE%BB%CF%89",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%80%CE%B1%CF%81%CE%B5%CE%BE%CE%AE%CE%B3%CE%B7%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AF%CE%B1",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%22%CE%AF%CE%B4%CE%B9%CE%BF%CF%82+%CE%B9%CE%B4%CE%AF%CE%B1+%CE%AF%CE%B4%CE%B9%CE%BF%22",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B5%CF%8D%CF%81%CE%B7%CE%BC%CE%B1",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%83%CF%85%CE%BD%CF%84%CE%AE%CF%81%CE%B7%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B4%CE%B9%CE%B1%CF%83%CF%84%CE%B1%CF%8D%CF%81%CF%89%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B1%CE%BD%CE%B1%CE%BA%CF%81%CE%B9%CE%B2%CE%AE%CF%82",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B5%CF%85%CE%B1%CE%B9%CF%83%CE%B8%CE%B7%CF%83%CE%AF%CE%B1",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%83%CF%8D%CE%BD%CE%B8%CE%B5%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B1%CE%BD%CE%B1%CF%86%CE%BF%CF%81%CE%B1",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%95&start=100",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/search.html?lq=%CE%B4%CE%B9&page=150&sin=all&start=1050",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/search.html?dl=%CE%9F24&start=660",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%84%CE%B1%CE%BE%CE%B9%CE%BD%CF%8C%CE%BC%CE%B7%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B5%CE%BA%CE%B4%CE%BF%CF%87%CE%AE",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CE%B5%CF%80%CE%AF&page=13&start=180",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B5%CE%BD%CE%B1%CE%BB%CE%BB%CE%B1%CE%BA%CF%84%CE%B9%CE%BA%CF%8C%CF%82",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/search.html?dq=&lq=%CE%B4%CE%B9%CE%B1%CF%86%CF%89%CE%BD%CE%AF%CE%B1",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&loptall=true&lq=%CE%B4%CE%B5%CE%B4%CE%BF%CE%BC%CE%B5%CE%BD%CF%89%CE%BD",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%84%CE%B5%CE%BA%CE%BC%CE%B7%CF%81%CE%AF%CF%89%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B5%CF%80%CE%B9%CF%84%CE%B5%CF%85%CE%BE%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/search.html?lq=%CE%B1%CE%BE%CE%B9%CE%BF%CE%BB%CF%8C%CE%B3%CE%B7%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://christikolexiko.academyofathens.gr/index.php?catid=2&id=2&option=com_content&pageS=836&view=article",
+      "sourceId": "XL",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%BA%CE%B1%CF%84%CE%B1%CE%BD%CF%8C%CE%B7%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B4%CE%B9%CE%B5%CF%81%CE%B5%CF%8D%CE%BD%CE%B7%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%AF%CE%B5%CF%85%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CE%91%CF%80%CF%8C&page=22",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B1%CE%BD%CE%B1%CE%B3%CE%BD%CF%8E%CF%81%CE%B9%CF%83%CE%B7",
+      "sourceId": "LKN",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 1,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    },
+    {
+      "url": "https://www.esiea.gr/kodikas-deontologias/arxes-deontologias-dimosiografikoy/",
+      "sourceId": "ETH",
+      "roles": [
+        "special"
+      ],
+      "exerciseCount": 2,
+      "linkStatus": "recorded_prior_review_not_rechecked_individually_in_6e5"
+    }
+  ]
+}
