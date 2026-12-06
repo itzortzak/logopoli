@@ -238,6 +238,9 @@ const stage8a2ById=new Map(stage8a2.rows.map(r=>[r.id,r]));
 const stage8a3ById=new Map(stage8a3.rows.map(r=>[r.id,r]));
 const stage8b2=JSON.parse(read('docs/review-stage8b2.json'));
 const stage8b3=JSON.parse(read('docs/review-stage8b3.json'));
+const stage8g1a=JSON.parse(read('docs/review-stage8g1a.json'));
+const stage8g1aById=new Map(stage8g1a.rows.map(r=>[r.id,r]));
+assert.equal(stage8g1aById.size,134);
 const stage8b3ById=new Map(stage8b3.rows.map(r=>[r.id,r]));
 assert.equal(stage8b3ById.size,52);
 const snapshot8b=q=>({type:q.type,prompt:q.prompt,options:q.options,answer:q.answer,why:q.why,level:q.level});
@@ -311,6 +314,12 @@ for(const [id,t] of stage7ById){
   assert.equal(JSON.stringify([...s8b3.after.options].sort()),JSON.stringify([...s8b3.after.answer].sort()),id);
   assert(s8b3.note.trim()&&!s8b3.independentReview,id);
   expected={...expected,...s8b3.after};
+ }
+ const s8g1a=stage8g1aById.get(id);
+ if(s8g1a){
+  assert.equal(expected.why,s8g1a.before,id);
+  assert(s8g1a.after.trim()&&s8g1a.note.trim()&&!s8g1a.independentReview,id);
+  expected={...expected,why:s8g1a.after};
  }
  assert.equal(JSON.stringify(activeById7.get(id)),JSON.stringify(expected),id);
  assert.equal(JSON.stringify(t.before.answer),JSON.stringify(t.after.answer),id);

@@ -292,3 +292,13 @@ assert.equal(order8b3.rows.length,52);
 assert.deepEqual(order8b3.rows.map(r=>r.id),[...map5c].filter(([,q])=>q.type==='order').map(([id])=>id));
 for(const r of order8b3.rows){const q=map5c.get(r.id);assert.equal(JSON.stringify(snap8b2(q)),JSON.stringify(r.after),r.id);assert.equal(q.caseId??null,r.caseId,r.id);assert.equal(q.level,r.before.level,r.id);assert.equal(q.options.length,r.before.options.length,r.id);assert.equal(new Set(q.options.map(norm8b2)).size,q.options.length,r.id);assert.equal(JSON.stringify([...q.options].sort()),JSON.stringify([...q.answer].sort()),r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Β3:')),r.id);}
 console.log('Stage 8B3: all 52 order activities redesigned; identifiers, levels and option counts retained.');
+
+/* Stage 8G1a: feedback-only revisions and exact outstanding short-feedback scope. */
+const feedback8g1a=JSON.parse(readFileSync(new URL('../docs/review-stage8g1a.json',import.meta.url),'utf8'));
+const words8g1a=s=>s.trim().split(/\s+/).length;
+assert.equal(feedback8g1a.rows.length,134);
+assert.deepEqual(feedback8g1a.rows.map(r=>r.id),difficulty8b1.flags.shortFeedbackAtMostSixWords.filter(id=>/^(lex|edit)-/.test(id)));
+for(const r of feedback8g1a.rows){assert.equal(map5c.get(r.id).why,r.after,r.id);assert(words8g1a(r.before)<=6&&words8g1a(r.after)>6,r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Γ1α:')),r.id);}
+assert.deepEqual([...map5c].filter(([,q])=>words8g1a(q.why)<=6).map(([id])=>id),feedback8g1a.remaining);
+assert.equal(feedback8g1a.remaining.length,104);
+console.log('Stage 8G1a: 134 contextual explanations; 104 short-feedback flags remain.');
