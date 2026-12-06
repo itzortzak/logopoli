@@ -1,0 +1,2534 @@
+{
+  "date": "2026-12-06",
+  "scope": "Internal thematic alignment review of active prompts and keyed responses grouped by teaching objectives, using retrieved official schoolbook HTML. No independent certification, full assessment of distractors or proof of answer uniqueness. Specialized ethics and historical method remain outside verified source scope.",
+  "summary": {
+    "rows": 190,
+    "groups": 25,
+    "stationCounts": {
+      "the": 60,
+      "news": 60,
+      "crit": 70
+    },
+    "statuses": {
+      "direct_topic": 112,
+      "supplementary_anchor_added": 25,
+      "complementary_topic": 53
+    },
+    "additionalAnchors": 35,
+    "independentlyVerified": 0,
+    "textualCorrections": []
+  },
+  "rows": [
+    {
+      "id": "the-0",
+      "group": "REGISTER",
+      "section": "Ι.2β. Διαφορές του προφορικού λόγου από το γραπτό",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η προσαρμογή του ύφους συναρτάται με την επικοινωνιακή περίσταση· δεν ταυτίζεται μηχανιστικά το επίσημο ύφος με τον γραπτό λόγο.",
+      "additional": [],
+      "promptSnapshot": "Ποια διατύπωση ταιριάζει περισσότερο σε καθημερινή συνομιλία μεταξύ φίλων;",
+      "answerSnapshot": "Θες να πάμε μαζί στην εκδήλωση;",
+      "independentReview": false
+    },
+    {
+      "id": "the-2",
+      "group": "REGISTER",
+      "section": "Ι.2β. Διαφορές του προφορικού λόγου από το γραπτό",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η προσαρμογή του ύφους συναρτάται με την επικοινωνιακή περίσταση· δεν ταυτίζεται μηχανιστικά το επίσημο ύφος με τον γραπτό λόγο.",
+      "additional": [],
+      "promptSnapshot": "Ποια διατύπωση είναι κατάλληλη για γραπτή ανακοίνωση του σχολείου;",
+      "answerSnapshot": "Η εκδήλωση θα πραγματοποιηθεί την Τρίτη στην αίθουσα πολλαπλών χρήσεων.",
+      "independentReview": false
+    },
+    {
+      "id": "the-4",
+      "group": "REGISTER",
+      "section": "Ι.2β. Διαφορές του προφορικού λόγου από το γραπτό",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η προσαρμογή του ύφους συναρτάται με την επικοινωνιακή περίσταση· δεν ταυτίζεται μηχανιστικά το επίσημο ύφος με τον γραπτό λόγο.",
+      "additional": [],
+      "promptSnapshot": "Ποια φράση ταιριάζει σε αυθόρμητη συνομιλία μεταξύ φίλων;",
+      "answerSnapshot": "Λοιπόν, πού θα πάμε μετά;",
+      "independentReview": false
+    },
+    {
+      "id": "the-10",
+      "group": "REGISTER",
+      "section": "Ι.2β. Διαφορές του προφορικού λόγου από το γραπτό",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η προσαρμογή του ύφους συναρτάται με την επικοινωνιακή περίσταση· δεν ταυτίζεται μηχανιστικά το επίσημο ύφος με τον γραπτό λόγο.",
+      "additional": [],
+      "promptSnapshot": "Ποια επιλογή διατηρεί το περιεχόμενο του «Μην ξεχάσετε να φέρετε τα βιβλία αύριο!» σε επίσημη ανακοίνωση;",
+      "answerSnapshot": "Παρακαλούνται οι μαθητές να προσκομίσουν τα βιβλία τους αύριο.",
+      "independentReview": false
+    },
+    {
+      "id": "the-24",
+      "group": "REGISTER",
+      "section": "Ι.2β. Διαφορές του προφορικού λόγου από το γραπτό",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η προσαρμογή του ύφους συναρτάται με την επικοινωνιακή περίσταση· δεν ταυτίζεται μηχανιστικά το επίσημο ύφος με τον γραπτό λόγο.",
+      "additional": [],
+      "promptSnapshot": "Το ενημερωτικό σημείωμα του κυλικείου — Ποια απόδοση της ερώτησης της Εύας είναι κατάλληλη σε επίσημο γραπτό αίτημα;",
+      "answerSnapshot": "Παρακαλούμε να εξετάσετε τη δυνατότητα σαφέστερης αναγραφής των πληροφοριών για τα προϊόντα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-5",
+      "group": "EXPLICIT",
+      "section": "Ι.2α–β. Ο προφορικός και ο γραπτός λόγος ως μέσα επικοινωνίας· Διαφορές του προφορικού λόγου από το γραπτό",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η μετάβαση από κοινό προφορικό πλαίσιο σε αυτοτελές γραπτό μήνυμα απαιτεί ρητή αναφορά σε όσα δεν γνωρίζει ο αναγνώστης.",
+      "additional": [],
+      "promptSnapshot": "Ποια διατύπωση μετατρέπει το προφορικό «Ε, ξέρεις, αργήσαμε λίγο» σε ουδέτερο γραπτό μήνυμα;",
+      "answerSnapshot": "Καθυστερήσαμε λίγο.",
+      "independentReview": false
+    },
+    {
+      "id": "the-8",
+      "group": "EXPLICIT",
+      "section": "Ι.2α–β. Ο προφορικός και ο γραπτός λόγος ως μέσα επικοινωνίας· Διαφορές του προφορικού λόγου από το γραπτό",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η μετάβαση από κοινό προφορικό πλαίσιο σε αυτοτελές γραπτό μήνυμα απαιτεί ρητή αναφορά σε όσα δεν γνωρίζει ο αναγνώστης.",
+      "additional": [],
+      "promptSnapshot": "Στο προφορικό μήνυμα «Η συνάντηση θα γίνει εκεί» το «εκεί» αναφέρεται στη σχολική βιβλιοθήκη. Ποια γραπτή διατύπωση είναι σαφέστερη για αναγνώστη που δεν γνωρίζει το κοινό πλαίσιο;",
+      "answerSnapshot": "Η συνάντηση θα γίνει στη σχολική βιβλιοθήκη.",
+      "independentReview": false
+    },
+    {
+      "id": "the-13",
+      "group": "EXPLICIT",
+      "section": "Ι.2α–β. Ο προφορικός και ο γραπτός λόγος ως μέσα επικοινωνίας· Διαφορές του προφορικού λόγου από το γραπτό",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η μετάβαση από κοινό προφορικό πλαίσιο σε αυτοτελές γραπτό μήνυμα απαιτεί ρητή αναφορά σε όσα δεν γνωρίζει ο αναγνώστης.",
+      "additional": [],
+      "promptSnapshot": "Ποια γραπτή ανακοίνωση αποδίδει το προφορικό «Παιδιά, ελάτε εδώ στις δέκα», όταν «εδώ» σημαίνει τη βιβλιοθήκη;",
+      "answerSnapshot": "Οι μαθητές καλούνται να προσέλθουν στη βιβλιοθήκη στις δέκα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-15",
+      "group": "EXPLICIT",
+      "section": "Ι.2α–β. Ο προφορικός και ο γραπτός λόγος ως μέσα επικοινωνίας· Διαφορές του προφορικού λόγου από το γραπτό",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η μετάβαση από κοινό προφορικό πλαίσιο σε αυτοτελές γραπτό μήνυμα απαιτεί ρητή αναφορά σε όσα δεν γνωρίζει ο αναγνώστης.",
+      "additional": [],
+      "promptSnapshot": "Ο ομιλητής δείχνει ένα αντικείμενο και λέει «βάλ’ το εκεί». Ποια πληροφορία πρέπει να προστεθεί σε γραπτές οδηγίες;",
+      "answerSnapshot": "το αντικείμενο και ο ακριβής τόπος τοποθέτησης",
+      "independentReview": false
+    },
+    {
+      "id": "the-19",
+      "group": "EXPLICIT",
+      "section": "Ι.2α–β. Ο προφορικός και ο γραπτός λόγος ως μέσα επικοινωνίας· Διαφορές του προφορικού λόγου από το γραπτό",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η μετάβαση από κοινό προφορικό πλαίσιο σε αυτοτελές γραπτό μήνυμα απαιτεί ρητή αναφορά σε όσα δεν γνωρίζει ο αναγνώστης.",
+      "additional": [],
+      "promptSnapshot": "Η προφορική οδηγία «Λοιπόν, φέρτε το χαρτί σας εδώ αύριο» αφορά μαθητές και αίτηση που κατατίθεται στη γραμματεία. Ποια γραπτή απόδοση είναι σαφέστερη, αν αποσταλεί την ίδια ημέρα;",
+      "answerSnapshot": "Οι μαθητές καλούνται να καταθέσουν την αίτησή τους στη γραμματεία αύριο.",
+      "independentReview": false
+    },
+    {
+      "id": "the-3",
+      "group": "PARALING",
+      "section": "Ι.1. Επισημαίνω τα στοιχεία της ομιλίας",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η γραπτή αποτύπωση παύσεων και επιτονισμού χρησιμοποιεί συμβάσεις που δεν αναπαράγουν πλήρως την ακουστική εκφορά.",
+      "additional": [],
+      "promptSnapshot": "Ποιο στοιχείο της πρόσωπο με πρόσωπο ομιλίας δεν αποδίδεται απευθείας με τις γραπτές λέξεις;",
+      "answerSnapshot": "Ο επιτονισμός",
+      "independentReview": false
+    },
+    {
+      "id": "the-18",
+      "group": "PARALING",
+      "section": "Ι.1. Επισημαίνω τα στοιχεία της ομιλίας",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η γραπτή αποτύπωση παύσεων και επιτονισμού χρησιμοποιεί συμβάσεις που δεν αναπαράγουν πλήρως την ακουστική εκφορά.",
+      "additional": [],
+      "promptSnapshot": "Σε προφορική συζήτηση η φράση «Ναι, αλλά…» συνοδεύεται από παύση. Τι αποδίδουν τα αποσιωπητικά στη γραπτή μεταφορά;",
+      "answerSnapshot": "τη διακοπή ή τον δισταγμό",
+      "independentReview": false
+    },
+    {
+      "id": "the-6",
+      "group": "PLAN",
+      "section": "Ι.2γ. Απροσχεδίαστος και προσχεδιασμένος λόγος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Ο προσχεδιασμός και το μέσο εκφοράς αποτελούν διαφορετικές διαστάσεις.",
+      "additional": [],
+      "promptSnapshot": "Ποια περίπτωση είναι παράδειγμα προσχεδιασμένου προφορικού λόγου;",
+      "answerSnapshot": "Μια προετοιμασμένη ομιλία σε σχολική εκδήλωση.",
+      "independentReview": false
+    },
+    {
+      "id": "the-14",
+      "group": "PLAN",
+      "section": "Ι.2γ. Απροσχεδίαστος και προσχεδιασμένος λόγος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Ο προσχεδιασμός και το μέσο εκφοράς αποτελούν διαφορετικές διαστάσεις.",
+      "additional": [],
+      "promptSnapshot": "Ποια περίπτωση αποτελεί παράδειγμα γραπτού κειμένου προσχεδιασμένου για προφορική εκφορά;",
+      "answerSnapshot": "Το κείμενο μιας ομιλίας που θα διαβαστεί σε εκδήλωση.",
+      "independentReview": false
+    },
+    {
+      "id": "the-7",
+      "group": "ACT",
+      "section": "Ι.2στ. Τελεστικός λόγος (προφορικός και γραπτός)",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα κατονομάζει τις λεκτικές πράξεις, την ευχαριστία και την αρμοδιότητα για ορισμένες θεσμικές πράξεις.",
+      "additional": [],
+      "promptSnapshot": "«Σας ευχαριστώ για τη συνεργασία». Τι επιτελεί ο ομιλητής με αυτή τη φράση;",
+      "answerSnapshot": "Εκφράζει ευχαριστία.",
+      "independentReview": false
+    },
+    {
+      "id": "the-9",
+      "group": "ACT",
+      "section": "Ι.2στ. Τελεστικός λόγος (προφορικός και γραπτός)",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα κατονομάζει τις λεκτικές πράξεις, την ευχαριστία και την αρμοδιότητα για ορισμένες θεσμικές πράξεις.",
+      "additional": [],
+      "promptSnapshot": "Ο αρμόδιος πρόεδρος της συνεδρίασης δηλώνει, κατά τη λήξη των εργασιών, «Κηρύσσω τη συνεδρίαση λήξασα». Ποιο χαρακτηριστικό του λόγου αναδεικνύεται;",
+      "answerSnapshot": "Η τελεστική λειτουργία του λόγου.",
+      "independentReview": false
+    },
+    {
+      "id": "the-12",
+      "group": "AD",
+      "section": "Ι.2ε. Το φανερό και το λανθάνον νόημα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η διάκριση φανερού και λανθάνοντος νοήματος στηρίζει τη διάκριση πληροφοριακής και προτρεπτικής λειτουργίας· η διαφήμιση εξετάζεται ειδικότερα στο Γ΄ τεύχος.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexb_00.html",
+          "section": "Η πειθώ στη διαφήμιση",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Στην υποθετική διαφήμιση Β, ποια ουδέτερη διατύπωση αποδίδει την πληροφορία για την έκπτωση χωρίς διαφημιστική προτροπή;",
+      "answerSnapshot": "Η ενδεικτική έκπτωση στο μπουφάν είναι 20% μόνο το συγκεκριμένο Σαββατοκύριακο.",
+      "independentReview": false
+    },
+    {
+      "id": "the-1",
+      "group": "DEIXIS",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο — Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Ο μετασχηματισμός προσαρμόζει τη δείξη στην οπτική του αφηγητή· ο χρόνος του ρήματος δεν αλλάζει υποχρεωτικά και η ειδική χρονική δείξη δεν εξαντλείται στην ενότητα.",
+      "additional": [],
+      "promptSnapshot": "Μετέτρεψε τη φράση «Η Άννα είπε: “Θα έρθω αύριο”» σε πλάγιο λόγο, από την οπτική αφηγητή που μιλά αργότερα.",
+      "answerSnapshot": "Η Άννα είπε ότι θα ερχόταν την επόμενη ημέρα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-16",
+      "group": "DEIXIS",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο — Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Ο μετασχηματισμός προσαρμόζει τη δείξη στην οπτική του αφηγητή· ο χρόνος του ρήματος δεν αλλάζει υποχρεωτικά και η ειδική χρονική δείξη δεν εξαντλείται στην ενότητα.",
+      "additional": [],
+      "promptSnapshot": "Η Μαρία είπε: «Θα τελειώσω την εργασία σήμερα». Ποια απόδοση ταιριάζει σε αφήγηση αρκετές ημέρες αργότερα;",
+      "answerSnapshot": "Η Μαρία είπε ότι θα τελείωνε την εργασία εκείνη την ημέρα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-23",
+      "group": "DEIXIS",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο — Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Ο μετασχηματισμός προσαρμόζει τη δείξη στην οπτική του αφηγητή· ο χρόνος του ρήματος δεν αλλάζει υποχρεωτικά και η ειδική χρονική δείξη δεν εξαντλείται στην ενότητα.",
+      "additional": [],
+      "promptSnapshot": "Ο αγώνας και οι εθελοντές — Ποια μεταφορά σε γραπτό ρεπορτάζ αποδίδει τα λόγια του μαθητή χωρίς να αλλάζει το νόημα;",
+      "answerSnapshot": "Ο μαθητής ανέφερε ότι ήθελε να συμμετέχει, αλλά δεν μπορούσε να τρέξει εκείνη την ημέρα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-11",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Ποια απόδοση σε πλάγιο λόγο διατηρεί το νόημα της πρώτης ερώτησης;",
+      "answerSnapshot": "Η Ελένη ρώτησε τη γιαγιά της αν της είχε δείξει πώς στέλνονται φωτογραφίες από το κινητό.",
+      "independentReview": false
+    },
+    {
+      "id": "the-17",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Ο Πέτρος ρώτησε: «Πού βρίσκεται η αίθουσα;». Ποια απόδοση είναι πλάγιος λόγος;",
+      "answerSnapshot": "Ο Πέτρος ρώτησε πού βρισκόταν η αίθουσα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-20",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Σχολική συζήτηση για την αυλή — Ποια απόδοση σε πλάγιο λόγο διατηρεί την ερώτηση του Νίκου;",
+      "answerSnapshot": "Ο Νίκος ρώτησε πού θα έπαιζαν.",
+      "independentReview": false
+    },
+    {
+      "id": "the-21",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Η παλιά φωτογραφία — Ποια απόδοση της ερώτησης «Θυμάσαι πότε τραβήχτηκε;» είναι σε πλάγιο λόγο;",
+      "answerSnapshot": "Ρώτησα τη γιαγιά αν θυμόταν πότε είχε τραβηχτεί η φωτογραφία.",
+      "independentReview": false
+    },
+    {
+      "id": "the-25",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Το ανταλλακτήριο ρούχων — Ποια απόδοση σε πλάγιο λόγο διατηρεί την πρόταση της Ελένης;",
+      "answerSnapshot": "Η Ελένη ρώτησε αν μπορούσαν να το επισκευάσουν πριν το διαθέσουν.",
+      "independentReview": false
+    },
+    {
+      "id": "the-26",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Το σκίτσο της σχολικής εφημερίδας — Ποια μεταφορά της παρατήρησης της Λένας σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Η Λένα αναρωτήθηκε μήπως τον έφερναν σε δύσκολη θέση.",
+      "independentReview": false
+    },
+    {
+      "id": "the-27",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Η ξενάγηση και οι ειδικοί όροι — Ποια απόδοση της ερώτησης του Γιώργου είναι σε πλάγιο λόγο;",
+      "answerSnapshot": "Ο Γιώργος ρώτησε τι εννοούσε η ξεναγός με τον όρο προοπτική.",
+      "independentReview": false
+    },
+    {
+      "id": "the-31",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Το νερό στη σχολική εκδρομή — Ποια διατύπωση αποδίδει την ερώτηση της Κατερίνας σε πλάγιο λόγο;",
+      "answerSnapshot": "Η Κατερίνα ρώτησε αν θα υπήρχε δυνατότητα ανεφοδιασμού στη διαδρομή.",
+      "independentReview": false
+    },
+    {
+      "id": "the-32",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Η ενδυμασία στην παράσταση — Ποια πλάγια απόδοση της ερώτησης της Ρέας είναι ακριβής;",
+      "answerSnapshot": "Η Ρέα ρώτησε αν η κάπα θα μπορούσε να δηλώνει την κοινωνική θέση του ήρωα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-33",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Η ατάκα που παρεξηγήθηκε — Ποια απόδοση της ερώτησης είναι σε πλάγιο λόγο;",
+      "answerSnapshot": "Ο Μάνος τη ρώτησε αν την πείραξε αυτό που είχε πει.",
+      "independentReview": false
+    },
+    {
+      "id": "the-35",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Η καταγραφή ενός τοπικού ιδιώματος — Ποια απόδοση διατηρεί την ερώτηση του Μιχάλη σε πλάγιο λόγο;",
+      "answerSnapshot": "Ο Μιχάλης ρώτησε τη θεία του αν μπορούσε να του δώσει ένα παράδειγμα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-38",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Η ετικέτα του προϊόντος — Ποια πλάγια απόδοση είναι πιστή στην ερώτηση του Ορέστη;",
+      "answerSnapshot": "Ο Ορέστης ρώτησε ποια στοιχεία έπρεπε να προσέξουν για να συγκρίνουν τα προϊόντα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-39",
+      "group": "QUEST",
+      "section": "3η ενότητα · Β2. Οι ερωτήσεις στον πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα διακρίνει ερωτήσεις ολικής και μερικής άγνοιας και τους δείκτες εισαγωγής τους στον πλάγιο λόγο. Η λύση εξαρτάται από τα πρόσωπα και τα συμφραζόμενα.",
+      "additional": [],
+      "promptSnapshot": "Το χρονογράφημα της τάξης — Ποια πλάγια απόδοση της ερώτησης της Ελπίδας είναι πιστή;",
+      "answerSnapshot": "Η Ελπίδα αναρωτήθηκε μήπως η υπερβολή έκανε το περιστατικό πιο αστείο.",
+      "independentReview": false
+    },
+    {
+      "id": "the-22",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Η λέσχη ανάγνωσης και το παιχνίδι — Ποια απόδοση σε πλάγιο λόγο διατηρεί την επιφύλαξη του αφηγητή;",
+      "answerSnapshot": "Είπα στη Λίνα ότι δεν ήθελα να χάσω την παρέα μου στο παιχνίδι.",
+      "independentReview": false
+    },
+    {
+      "id": "the-28",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Η συνταγή και οι οδηγίες — Ποια απόδοση της οδηγίας του παππού σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο παππούς τής είπε ότι θα έβαζε όσο χρειαζόταν.",
+      "independentReview": false
+    },
+    {
+      "id": "the-30",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Διαδρομή για όλους — Ποια απόδοση σε πλάγιο λόγο διατηρεί πιστά την παρατήρηση της Στέλλας «Δεν γνωρίζουμε αν όλοι μπορούν να ακολουθήσουν τη μεγάλη διαδρομή»;",
+      "answerSnapshot": "Η Στέλλα παρατήρησε ότι δεν γνώριζαν αν όλοι μπορούσαν να ακολουθήσουν τη μεγάλη διαδρομή.",
+      "independentReview": false
+    },
+    {
+      "id": "the-34",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Το δίγλωσσο φυλλάδιο — Ποια απόδοση σε πλάγιο λόγο διατηρεί πιστά τη δήλωση του Αλί «Κάποιοι επισκέπτες δεν κατανοούν όλα τα ελληνικά»;",
+      "answerSnapshot": "Ο Αλί επισήμανε ότι κάποιοι επισκέπτες δεν κατανοούσαν όλα τα ελληνικά.",
+      "independentReview": false
+    },
+    {
+      "id": "the-36",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Η μικρή υπαίθρια συναυλία — Ποια απόδοση σε πλάγιο λόγο διατηρεί την προϋπόθεση της Δανάης;",
+      "answerSnapshot": "Η Δανάη επισήμανε ότι, αν άρχιζαν αργά, κάποιοι μαθητές δεν θα μπορούσαν να επιστρέψουν εύκολα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-37",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Η αφίσα του σχολικού πρωταθλήματος — Ποια πλάγια απόδοση διατηρεί την παρατήρηση του Δημήτρη;",
+      "answerSnapshot": "Ο Δημήτρης παρατήρησε ότι η ώρα των αγώνων δεν διαβαζόταν εύκολα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-40",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Οι δύο χρήσεις της αυλής — Υποθετική διατύπωση σε ευθύ λόγο (Η εκπρόσωπος της Α΄ τάξης): «Θα ήθελα να υπάρχει μια ήσυχη γωνιά για συζήτηση.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Η εκπρόσωπος δήλωσε ότι θα ήθελε να υπάρχει μια ήσυχη γωνιά για συζήτηση.",
+      "independentReview": false
+    },
+    {
+      "id": "the-41",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Η επιλογή της προσφώνησης — Υποθετική διατύπωση σε ευθύ λόγο (Η καλεσμένη): «Στην αρχή θα προτιμούσα να μου μιλήσετε στον πληθυντικό.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Η καλεσμένη δήλωσε ότι στην αρχή θα προτιμούσε να της μιλήσουν στον πληθυντικό.",
+      "independentReview": false
+    },
+    {
+      "id": "the-42",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Η προφορική μαρτυρία του τεχνίτη — Υποθετική διατύπωση σε ευθύ λόγο (Ο συνταξιούχος τεχνίτης): «Μάθαμε τη δουλειά παρατηρώντας τους παλιότερους.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο τεχνίτης ανέφερε ότι είχαν μάθει τη δουλειά παρατηρώντας τους παλιότερους.",
+      "independentReview": false
+    },
+    {
+      "id": "the-43",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Η οικογενειακή αλληλογραφία — Υποθετική διατύπωση σε ευθύ λόγο (Ο Νικόλας): «Θέλω να διαβάζουμε δίπλα δίπλα το παλιό κείμενο και τη νέα απόδοση.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Νικόλας δήλωσε ότι ήθελε να διαβάζουν δίπλα δίπλα το παλιό κείμενο και τη νέα απόδοση.",
+      "independentReview": false
+    },
+    {
+      "id": "the-44",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Η επιλογή ελεύθερης δραστηριότητας — Υποθετική διατύπωση σε ευθύ λόγο (Ο Λευτέρης): «Θα ήθελα να μπορούμε να επιλέγουμε ανάμεσα σε δύο δραστηριότητες.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Λευτέρης δήλωσε ότι θα ήθελε να μπορούν να επιλέγουν ανάμεσα σε δύο δραστηριότητες.",
+      "independentReview": false
+    },
+    {
+      "id": "the-52",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Το χιούμορ μιας σχολικής στήλης — Υποθετική διατύπωση σε ευθύ λόγο (Ο Σίμος): «Μπορούμε να σατιρίσουμε τη συνήθεια χωρίς να αναγνωρίζεται ο συμμαθητής μας.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Σίμος είπε ότι μπορούσαν να σατιρίσουν τη συνήθεια χωρίς να αναγνωρίζεται ο συμμαθητής τους.",
+      "independentReview": false
+    },
+    {
+      "id": "the-53",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Το χρονογράφημα και η υπερβολή — Υποθετική διατύπωση σε ευθύ λόγο (Ο Αλέκος): «Η υπερβολή μπορεί να κάνει πιο εύστοχο το χιουμοριστικό σχόλιο.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Αλέκος υποστήριξε ότι η υπερβολή μπορούσε να κάνει πιο εύστοχο το χιουμοριστικό σχόλιο.",
+      "independentReview": false
+    },
+    {
+      "id": "the-58",
+      "group": "DECL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα περιγράφει την εξάρτηση δηλώσεων από ρήμα μεταφοράς· η διατήρηση τροπικότητας, άρνησης και χρονικών σχέσεων ελέγχεται στην εκάστοτε διατύπωση.",
+      "additional": [],
+      "promptSnapshot": "Η έντυπη και η ψηφιακή ενημέρωση — Υποθετική διατύπωση σε ευθύ λόγο (Ο Αλέξης): «Η ψηφιακή έκδοση μπορεί να ενημερώνεται πιο γρήγορα.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Αλέξης επισήμανε ότι η ψηφιακή έκδοση μπορούσε να ενημερώνεται πιο γρήγορα.",
+      "independentReview": false
+    },
+    {
+      "id": "the-29",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Η σχολική θεατρική παράσταση — Ποια απόδοση της πρότασης του Αλέξη είναι σε πλάγιο λόγο;",
+      "answerSnapshot": "Ο Αλέξης πρότεινε να εξηγήσουν ποιος ήταν ο ήρωας πριν από την έναρξη.",
+      "independentReview": false
+    },
+    {
+      "id": "the-45",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Το πρόγραμμα της μουσικής λέσχης — Υποθετική διατύπωση σε ευθύ λόγο (Ο Ορέστης): «Ας δοκιμάσουμε διαφορετικά μουσικά είδη στην ίδια εκδήλωση.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Ορέστης πρότεινε να δοκιμάσουν διαφορετικά μουσικά είδη στην ίδια εκδήλωση.",
+      "independentReview": false
+    },
+    {
+      "id": "the-46",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Η αξιολόγηση της αθλητικής συμμετοχής — Υποθετική διατύπωση σε ευθύ λόγο (Η Αριάδνη): «Να αναφέρουμε και όσους βοήθησαν στη διοργάνωση.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Η Αριάδνη πρότεινε να αναφέρουν και όσους βοήθησαν στη διοργάνωση.",
+      "independentReview": false
+    },
+    {
+      "id": "the-47",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Ο σχεδιασμός μιας διαδρομής — Υποθετική διατύπωση σε ευθύ λόγο (Ο Μιχάλης): «Πριν αποφασίσουμε, ας δούμε πόσο δύσκολες είναι οι δύο διαδρομές.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Μιχάλης πρότεινε να εξετάσουν πόσο δύσκολες ήταν οι δύο διαδρομές πριν αποφασίσουν.",
+      "independentReview": false
+    },
+    {
+      "id": "the-48",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Η ετικέτα και το διαφημιστικό μήνυμα — Υποθετική διατύπωση σε ευθύ λόγο (Ο Μάρκος): «Ας συγκρίνουμε τις ίδιες κατηγορίες πληροφοριών.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Μάρκος πρότεινε να συγκρίνουν τις ίδιες κατηγορίες πληροφοριών.",
+      "independentReview": false
+    },
+    {
+      "id": "the-49",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Η ενημέρωση για τη σχολική δράση υγείας — Υποθετική διατύπωση σε ευθύ λόγο (Ο Πάνος): «Να βρούμε πρώτα από πού προέρχεται η πληροφορία.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Πάνος πρότεινε να βρουν πρώτα από πού προερχόταν η πληροφορία.",
+      "independentReview": false
+    },
+    {
+      "id": "the-50",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Το ένδυμα και η έκθεση — Υποθετική διατύπωση σε ευθύ λόγο (Ο Ηλίας): «Ας εξετάσουμε τη λεζάντα πριν χαρακτηρίσουμε το γιλέκο.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Ηλίας πρότεινε να εξετάσουν τη λεζάντα πριν χαρακτηρίσουν το γιλέκο.",
+      "independentReview": false
+    },
+    {
+      "id": "the-51",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Το εργαστήριο επαναχρησιμοποίησης υφασμάτων — Υποθετική διατύπωση σε ευθύ λόγο (Ο Φοίβος): «Ας χωρίσουμε πρώτα τα υφάσματα ανάλογα με την κατάστασή τους.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Φοίβος πρότεινε να χωρίσουν πρώτα τα υφάσματα ανάλογα με την κατάστασή τους.",
+      "independentReview": false
+    },
+    {
+      "id": "the-54",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Η περιγραφή του δημόσιου χώρου — Υποθετική διατύπωση σε ευθύ λόγο (Ο Αχιλλέας): «Ας καταγράψουμε πρώτα τι φαίνεται στην πρόσοψη.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Αχιλλέας πρότεινε να καταγράψουν πρώτα τι φαινόταν στην πρόσοψη.",
+      "independentReview": false
+    },
+    {
+      "id": "the-55",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Το αρχείο της γειτονιάς — Υποθετική διατύπωση σε ευθύ λόγο (Ο Αργύρης): «Ας συγκρίνουμε την ανάμνηση με τους παλιούς χάρτες.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Αργύρης πρότεινε να συγκρίνουν την ανάμνηση με τους παλιούς χάρτες.",
+      "independentReview": false
+    },
+    {
+      "id": "the-56",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Το κοινό της κινηματογραφικής λέσχης — Υποθετική διατύπωση σε ευθύ λόγο (Ο Βασίλης): «Ας συμφωνήσουμε πρώτα στα κριτήρια της επιλογής.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Βασίλης πρότεινε να συμφωνήσουν πρώτα στα κριτήρια της επιλογής.",
+      "independentReview": false
+    },
+    {
+      "id": "the-57",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Η ερμηνεία των αποτελεσμάτων ενός αγώνα — Υποθετική διατύπωση σε ευθύ λόγο (Ο Στέφανος): «Να ελέγξουμε αν οι δύο διαδρομές ήταν πράγματι ίδιες.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Στέφανος πρότεινε να ελέγξουν αν οι δύο διαδρομές ήταν πράγματι ίδιες.",
+      "independentReview": false
+    },
+    {
+      "id": "the-59",
+      "group": "PROPOSAL",
+      "section": "3η ενότητα · Β2. Οι πρώτες μου γνώσεις για τον ευθύ και πλάγιο λόγο",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2216/Neoelliniki-Glossa_GGymnasiou_html-empl/indexd_2.html",
+      "status": "complementary_topic",
+      "note": "Η επιλογή ρήματος μεταφοράς πρέπει να διατηρεί τη λειτουργία της προτροπής· η πρόταση με να είναι εφαρμογή της γενικής θεωρίας και δεν δηλώνει τετελεσμένο γεγονός.",
+      "additional": [],
+      "promptSnapshot": "Ο διάλογος για το ύφος μιας διαφήμισης — Υποθετική διατύπωση σε ευθύ λόγο (Ο Οδυσσέας): «Ας δούμε αν το σύνθημα στηρίζεται σε πραγματικά δεδομένα.» Ποια μεταφορά σε πλάγιο λόγο είναι πιστή;",
+      "answerSnapshot": "Ο Οδυσσέας πρότεινε να εξετάσουν αν το σύνθημα στηριζόταν σε πραγματικά δεδομένα.",
+      "independentReview": false
+    },
+    {
+      "id": "news-0",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "complementary_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Ποιος τίτλος είναι καταλληλότερος για ενημερωτικό άρθρο σχετικά με μία σχολική δράση ανακύκλωσης;",
+      "answerSnapshot": "Μαθητική δράση ανακύκλωσης στο σχολείο",
+      "independentReview": false
+    },
+    {
+      "id": "news-4",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "complementary_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Ποιος τίτλος είναι σαφέστερος για άρθρο σχετικά με την ομαδική άθληση;",
+      "answerSnapshot": "Η αξία της ομαδικής άθλησης για τους εφήβους",
+      "independentReview": false
+    },
+    {
+      "id": "news-11",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Ποιος τίτλος αποδίδει ακριβέστερα το κοινό θέμα των δύο κειμένων;",
+      "answerSnapshot": "Μαθητική συνάντηση για τη χρήση κινητών στα διαλείμματα",
+      "independentReview": false
+    },
+    {
+      "id": "news-13",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Ποιος τίτλος ενημερωτικού δημοσιεύματος αποδίδει το Α με ακρίβεια;",
+      "answerSnapshot": "Σχολικό ανταλλακτήριο ενδυμάτων την Παρασκευή",
+      "independentReview": false
+    },
+    {
+      "id": "news-20",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Σχολική συζήτηση για την αυλή — Ποιος τίτλος αποδίδει την είδηση χωρίς να προδικάζει την απόφαση;",
+      "answerSnapshot": "Συγκέντρωση προτάσεων για τη σχολική αυλή",
+      "independentReview": false
+    },
+    {
+      "id": "news-36",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η μικρή υπαίθρια συναυλία — Ποιος τίτλος θα ήταν κατάλληλος για τη σχετική ανακοίνωση;",
+      "answerSnapshot": "Δήλωση προτιμώμενης ώρας για τη σχολική συναυλία",
+      "independentReview": false
+    },
+    {
+      "id": "news-39",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "complementary_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Το χρονογράφημα της τάξης — Ποιος τίτλος ταιριάζει στο χιουμοριστικό χρονογράφημα;",
+      "answerSnapshot": "Το θρανίο που χάθηκε κάτω από τα βιβλία",
+      "independentReview": false
+    },
+    {
+      "id": "news-40",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Οι δύο χρήσεις της αυλής — Ποιος τίτλος διακρίνει με ακρίβεια την απόφαση υποβολής προτάσεων από την τελική επιλογή χρήσης της αυλής;",
+      "answerSnapshot": "Απόφαση για υποβολή δύο προτάσεων χρήσης της αυλής",
+      "independentReview": false
+    },
+    {
+      "id": "news-41",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η επιλογή της προσφώνησης — Ποιος τίτλος θα ήταν καταλληλότερος για σχολικό δημοσίευμα που στηρίζεται στα Α και Β;",
+      "answerSnapshot": "Προσαρμογή του ύφους στη σχολική ραδιοφωνική συνέντευξη",
+      "independentReview": false
+    },
+    {
+      "id": "news-42",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η προφορική μαρτυρία του τεχνίτη — Ποιος τίτλος αποδίδει την εργασία της ομάδας χωρίς να συγχέει τη μαρτυρία με γενική ιστορική τεκμηρίωση;",
+      "answerSnapshot": "Μαρτυρία τεχνίτη και γλωσσάρι τοπικών λέξεων",
+      "independentReview": false
+    },
+    {
+      "id": "news-43",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η οικογενειακή αλληλογραφία — Ποιος τίτλος θα ήταν καταλληλότερος για σχολικό δημοσίευμα που στηρίζεται στα Α και Β;",
+      "answerSnapshot": "Παλιές επιστολές σε παράλληλη γλωσσική παρουσίαση",
+      "independentReview": false
+    },
+    {
+      "id": "news-44",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η επιλογή ελεύθερης δραστηριότητας — Ποιος τίτλος δηλώνει τη συμφωνία του ομίλου, τη διάρκειά της και τον δοκιμαστικό χαρακτήρα της;",
+      "answerSnapshot": "Συμφωνία για δοκιμή δύο δραστηριοτήτων επί έναν μήνα",
+      "independentReview": false
+    },
+    {
+      "id": "news-45",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Το πρόγραμμα της μουσικής λέσχης — Ποιος τίτλος αποδίδει την απόφαση της μουσικής λέσχης χωρίς πρόωρη αξιολόγηση του αποτελέσματος;",
+      "answerSnapshot": "Απόφαση για δοκιμή μικτού προγράμματος σε μία εκδήλωση",
+      "independentReview": false
+    },
+    {
+      "id": "news-46",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η αξιολόγηση της αθλητικής συμμετοχής — Ποιος τίτλος δηλώνει με ακρίβεια το στάδιο και το περιεχόμενο της ανακοίνωσης του αγώνα;",
+      "answerSnapshot": "Συντάχθηκε ανακοίνωση για επιδόσεις και εθελοντική συμβολή",
+      "independentReview": false
+    },
+    {
+      "id": "news-47",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Ο σχεδιασμός μιας διαδρομής — Ποιος τίτλος θα ήταν καταλληλότερος για σχολικό δημοσίευμα που στηρίζεται στα Α και Β;",
+      "answerSnapshot": "Δύο εναλλακτικές διαδρομές για τον σχολικό περίπατο",
+      "independentReview": false
+    },
+    {
+      "id": "news-48",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η ετικέτα και το διαφημιστικό μήνυμα — Ποιος τίτλος προσδιορίζει με ακρίβεια τόσο το εκπαιδευτικό αντικείμενο όσο και το είδος των τεκμηρίων;",
+      "answerSnapshot": "Σύγκριση πληροφοριών σε υποθετικές συσκευασίες στο μάθημα",
+      "independentReview": false
+    },
+    {
+      "id": "news-49",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η ενημέρωση για τη σχολική δράση υγείας — Ποιος τίτλος θα ήταν καταλληλότερος για σχολικό δημοσίευμα που στηρίζεται στα Α και Β;",
+      "answerSnapshot": "Έλεγχος πηγής κατά την αναθεώρηση ενημερωτικού φυλλαδίου",
+      "independentReview": false
+    },
+    {
+      "id": "news-50",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Το ένδυμα και η έκθεση — Ποιος τίτλος αναδεικνύει τη διάκριση παρατήρησης και ερμηνείας χωρίς να προδικάζει τη χρήση του εκθέματος;",
+      "answerSnapshot": "Από την παρατήρηση του γιλέκου στην ερμηνεία του",
+      "independentReview": false
+    },
+    {
+      "id": "news-51",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Το εργαστήριο επαναχρησιμοποίησης υφασμάτων — Ποιος τίτλος αποδίδει την ολοκληρωμένη εργασία και διακρίνει τις μελλοντικές δυνατότητες του εργαστηρίου;",
+      "answerSnapshot": "Ταξινόμηση υφασμάτων και καταγραφή πιθανών κατασκευών",
+      "independentReview": false
+    },
+    {
+      "id": "news-52",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Το χιούμορ μιας σχολικής στήλης — Ποιος τίτλος θα ήταν καταλληλότερος για σχολικό δημοσίευμα που στηρίζεται στα Α και Β;",
+      "answerSnapshot": "Αναθεώρηση σχολικού σκίτσου με στόχο τον σεβασμό",
+      "independentReview": false
+    },
+    {
+      "id": "news-53",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Το χρονογράφημα και η υπερβολή — Ποιος τίτλος θα ήταν καταλληλότερος για σχολικό δημοσίευμα που στηρίζεται στα Α και Β;",
+      "answerSnapshot": "Από την ουδέτερη περιγραφή στο χιουμοριστικό χρονογράφημα",
+      "independentReview": false
+    },
+    {
+      "id": "news-54",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η περιγραφή του δημόσιου χώρου — Ποιος τίτλος θα ήταν καταλληλότερος για σχολικό δημοσίευμα που στηρίζεται στα Α και Β;",
+      "answerSnapshot": "Παρατήρηση και αξιολόγηση της όψης ενός κτηρίου",
+      "independentReview": false
+    },
+    {
+      "id": "news-55",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Το αρχείο της γειτονιάς — Ποιος τίτλος αποδίδει την εργασία του αρχείου χωρίς να εξαλείφει τις αβεβαιότητες των πηγών;",
+      "answerSnapshot": "Σχέδιο του παλιού δρόμου με διακριτή σήμανση αβεβαιότητας",
+      "independentReview": false
+    },
+    {
+      "id": "news-56",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Το κοινό της κινηματογραφικής λέσχης — Ποιος τίτλος δηλώνει με ακρίβεια το αποτέλεσμα της διαδικασίας επιλογής στη λέσχη;",
+      "answerSnapshot": "Τρεις υποψήφιες ταινίες προς συζήτηση στη σχολική λέσχη",
+      "independentReview": false
+    },
+    {
+      "id": "news-57",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η ερμηνεία των αποτελεσμάτων ενός αγώνα — Ποιος τίτλος θα ήταν καταλληλότερος για σχολικό δημοσίευμα που στηρίζεται στα Α και Β;",
+      "answerSnapshot": "Έλεγχος των συνθηκών πριν από τη σύγκριση επιδόσεων",
+      "independentReview": false
+    },
+    {
+      "id": "news-58",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Η έντυπη και η ψηφιακή ενημέρωση — Ποιος τίτλος θα ήταν καταλληλότερος για σχολικό δημοσίευμα που στηρίζεται στα Α και Β;",
+      "answerSnapshot": "Συμπληρωματική χρήση έντυπης και ψηφιακής σχολικής εφημερίδας",
+      "independentReview": false
+    },
+    {
+      "id": "news-59",
+      "group": "TITLE",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τη λειτουργία, τις γλωσσικές επιλογές και το ύφος των τίτλων· η πιστότητα στο στάδιο εξέλιξης απαιτεί σύγκριση με τα κείμενα.",
+      "additional": [],
+      "promptSnapshot": "Ο διάλογος για το ύφος μιας διαφήμισης — Ποιος τίτλος θα ήταν καταλληλότερος για σχολικό δημοσίευμα που στηρίζεται στα Α και Β;",
+      "answerSnapshot": "Κριτική ανάγνωση του συνθήματος μιας διαφήμισης ενδύματος",
+      "independentReview": false
+    },
+    {
+      "id": "news-23",
+      "group": "ANGLE",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "direct_topic",
+      "note": "Η ενότητα συνδέει την οπτική γωνία με την επιλογή και την ιεράρχηση των πληροφοριών στον τίτλο και στην είδηση.",
+      "additional": [],
+      "promptSnapshot": "Ο αγώνας και οι εθελοντές — Ποιος τίτλος αναδεικνύει την ιδιαίτερη οπτική του ρεπορτάζ;",
+      "answerSnapshot": "Πολλοί τρόποι συμμετοχής στον σχολικό αγώνα",
+      "independentReview": false
+    },
+    {
+      "id": "news-12",
+      "group": "COMMENT",
+      "section": "Η είδηση · I.1 Το γεγονός και το σχόλιο στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexc_01.htm",
+      "status": "direct_topic",
+      "note": "Η διάκριση γεγονότος και σχολίου θεμελιώνει την αναγνώριση αξιολογικού λόγου.",
+      "additional": [],
+      "promptSnapshot": "Ποια πρόταση του υλικού για τη σχολική αθλητική συνάντηση διατυπώνει αξιολογική θέση και όχι πρακτική πληροφορία για το πρόγραμμα;",
+      "answerSnapshot": "Η προσπάθεια και ο σεβασμός των κανόνων αξίζουν αναγνώριση.",
+      "independentReview": false
+    },
+    {
+      "id": "news-10",
+      "group": "EVID",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "supplementary_anchor_added",
+      "note": "Η οπτική γωνία δεν αποτελεί πλήρη θεωρία επαλήθευσης πηγών· η ειδικότερη ενότητα αξιολόγησης τεκμηρίων προσφέρει συμπληρωματική στήριξη.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+          "section": "Σημασία και αξιολόγηση των τεκμηρίων",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Ποια αλλαγή κάνει μια πρόταση πιο τεκμηριωμένη χωρίς να επινοεί δεδομένα;",
+      "answerSnapshot": "Παραθέτω τα διαθέσιμα στοιχεία και αναφέρω την πηγή τους.",
+      "independentReview": false
+    },
+    {
+      "id": "news-21",
+      "group": "EVID",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "supplementary_anchor_added",
+      "note": "Η οπτική γωνία δεν αποτελεί πλήρη θεωρία επαλήθευσης πηγών· η ειδικότερη ενότητα αξιολόγησης τεκμηρίων προσφέρει συμπληρωματική στήριξη.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+          "section": "Σημασία και αξιολόγηση των τεκμηρίων",
+          "evidence": "official HTML text retrieved in 6E4e"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η παλιά φωτογραφία — Ποια λεζάντα θα ήταν τεκμηριωμένη για τον σχολικό κατάλογο;",
+      "answerSnapshot": "Τρεις γυναίκες δίπλα σε κρήνη· η ακριβής χρονολογία παραμένει αβέβαιη.",
+      "independentReview": false
+    },
+    {
+      "id": "news-24",
+      "group": "EVID",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "supplementary_anchor_added",
+      "note": "Η οπτική γωνία δεν αποτελεί πλήρη θεωρία επαλήθευσης πηγών· η ειδικότερη ενότητα αξιολόγησης τεκμηρίων προσφέρει συμπληρωματική στήριξη.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+          "section": "Σημασία και αξιολόγηση των τεκμηρίων",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Το ενημερωτικό σημείωμα του κυλικείου — Ποια αλλαγή χρειάζεται ένα προσχέδιο άρθρου που αναφέρει ότι οι καρτέλες έχουν ήδη διορθωθεί;",
+      "answerSnapshot": "να αναφέρει το αίτημα και την ανάγκη συλλογής στοιχείων, χωρίς να δηλώνει ολοκλήρωση",
+      "independentReview": false
+    },
+    {
+      "id": "news-25",
+      "group": "EVID",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "supplementary_anchor_added",
+      "note": "Η οπτική γωνία δεν αποτελεί πλήρη θεωρία επαλήθευσης πηγών· η ειδικότερη ενότητα αξιολόγησης τεκμηρίων προσφέρει συμπληρωματική στήριξη.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+          "section": "Σημασία και αξιολόγηση των τεκμηρίων",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Το ανταλλακτήριο ρούχων — Ποια πληροφορία πρέπει να αποφύγει ένα ρεπορτάζ για το ανταλλακτήριο;",
+      "answerSnapshot": "ότι όλα τα φθαρμένα ενδύματα επισκευάστηκαν",
+      "independentReview": false
+    },
+    {
+      "id": "news-32",
+      "group": "EVID",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "supplementary_anchor_added",
+      "note": "Η οπτική γωνία δεν αποτελεί πλήρη θεωρία επαλήθευσης πηγών· η ειδικότερη ενότητα αξιολόγησης τεκμηρίων προσφέρει συμπληρωματική στήριξη.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+          "section": "Σημασία και αξιολόγηση των τεκμηρίων",
+          "evidence": "official HTML text retrieved in 6E4e"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η ενδυμασία στην παράσταση — Ποια λεζάντα θα ήταν τεκμηριωμένη για το πρόγραμμα της παράστασης;",
+      "answerSnapshot": "Σκούρα κάπα από χοντρό ύφασμα, μία από τις δοκιμαστικές επιλογές.",
+      "independentReview": false
+    },
+    {
+      "id": "news-35",
+      "group": "EVID",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "supplementary_anchor_added",
+      "note": "Η οπτική γωνία δεν αποτελεί πλήρη θεωρία επαλήθευσης πηγών· η ειδικότερη ενότητα αξιολόγησης τεκμηρίων προσφέρει συμπληρωματική στήριξη.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+          "section": "Σημασία και αξιολόγηση των τεκμηρίων",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η καταγραφή ενός τοπικού ιδιώματος — Τι θα βελτίωνε μια καταχώριση της λέξης στο σχολικό γλωσσάρι;",
+      "answerSnapshot": "παράδειγμα χρήσης και δήλωση της τοπικής προέλευσης",
+      "independentReview": false
+    },
+    {
+      "id": "news-38",
+      "group": "EVID",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "supplementary_anchor_added",
+      "note": "Η οπτική γωνία δεν αποτελεί πλήρη θεωρία επαλήθευσης πηγών· η ειδικότερη ενότητα αξιολόγησης τεκμηρίων προσφέρει συμπληρωματική στήριξη.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+          "section": "Σημασία και αξιολόγηση των τεκμηρίων",
+          "evidence": "official HTML text retrieved in 6E4e"
+        },
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η ετικέτα του προϊόντος — Ποια επιλογή ενδείκνυται για άρθρο που συγκρίνει δύο ετικέτες;",
+      "answerSnapshot": "παράθεση των αντίστοιχων στοιχείων με σαφή μονάδα και πηγή",
+      "independentReview": false
+    },
+    {
+      "id": "news-26",
+      "group": "ETHICS",
+      "section": "Η είδηση · I.1 Το γεγονός και το σχόλιο στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexc_01.htm",
+      "status": "complementary_topic",
+      "note": "Η διάκριση σχολίου από γεγονός έχει γενική συνάφεια· η αποφυγή στοχοποίησης και έκθεσης ιδιωτικών πληροφοριών απαιτεί ειδική δεοντολογική πηγή που δεν έχει επαληθευθεί στον παρόντα κύκλο.",
+      "additional": [],
+      "promptSnapshot": "Το σκίτσο της σχολικής εφημερίδας — Ποια αναθεώρηση υπηρετεί τον στόχο της ομάδας;",
+      "answerSnapshot": "να μεταφερθεί το αστείο από συγκεκριμένο μαθητή σε γενική σχολική κατάσταση",
+      "independentReview": false
+    },
+    {
+      "id": "news-33",
+      "group": "ETHICS",
+      "section": "Η είδηση · I.1 Το γεγονός και το σχόλιο στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexc_01.htm",
+      "status": "complementary_topic",
+      "note": "Η διάκριση σχολίου από γεγονός έχει γενική συνάφεια· η αποφυγή στοχοποίησης και έκθεσης ιδιωτικών πληροφοριών απαιτεί ειδική δεοντολογική πηγή που δεν έχει επαληθευθεί στον παρόντα κύκλο.",
+      "additional": [],
+      "promptSnapshot": "Η ατάκα που παρεξηγήθηκε — Ποια διατύπωση είναι καταλληλότερη σε σχολικό άρθρο που αξιοποιεί το περιστατικό χωρίς να εκθέτει τη φίλη;",
+      "answerSnapshot": "Ένα αστείο για καθυστέρηση μπορεί να παρεξηγηθεί όταν δεν γνωρίζουμε την περίσταση.",
+      "independentReview": false
+    },
+    {
+      "id": "news-1",
+      "group": "PLAN",
+      "section": "Γράφω · 2. Οργανώνω και συνθέτω το υλικό που συγκέντρωσα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_01.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα τεκμηριώνει τη διάρθρωση και τη λογική οργάνωση του υλικού· ο πλήρης κύκλος συγγραφής και αναθεώρησης χρειάζεται και την ενότητα ελέγχου κειμένου.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_03.html",
+          "section": "Ελέγχω το κείμενό μου",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Οργάνωσε τα στάδια ενός ενδεικτικού πρώτου κύκλου παραγωγής άρθρου.",
+      "answerSnapshot": [
+        "Καθορίζω τον σκοπό και τους αποδέκτες.",
+        "Συγκεντρώνω και οργανώνω τις ιδέες μου.",
+        "Συντάσσω το πρώτο κείμενο.",
+        "Αναθεωρώ το περιεχόμενο και τη μορφή.",
+        "Οριστικοποιώ το κείμενο."
+      ],
+      "independentReview": false
+    },
+    {
+      "id": "news-2",
+      "group": "PLAN",
+      "section": "Γράφω · 2. Οργανώνω και συνθέτω το υλικό που συγκέντρωσα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_01.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα τεκμηριώνει τη διάρθρωση και τη λογική οργάνωση του υλικού· ο πλήρης κύκλος συγγραφής και αναθεώρησης χρειάζεται και την ενότητα ελέγχου κειμένου.",
+      "additional": [],
+      "promptSnapshot": "Ποια αλλαγή αφορά κυρίως την οργάνωση ενός κειμένου;",
+      "answerSnapshot": "Μετακινώ μια παράγραφο ώστε να προηγούνται τα αίτια από τις συνέπειες.",
+      "independentReview": false
+    },
+    {
+      "id": "news-5",
+      "group": "PLAN",
+      "section": "Γράφω · 2. Οργανώνω και συνθέτω το υλικό που συγκέντρωσα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_01.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα τεκμηριώνει τη διάρθρωση και τη λογική οργάνωση του υλικού· ο πλήρης κύκλος συγγραφής και αναθεώρησης χρειάζεται και την ενότητα ελέγχου κειμένου.",
+      "additional": [],
+      "promptSnapshot": "Ποια πρόταση αποτελεί κατάλληλη εισαγωγή άρθρου για τον ελεύθερο χρόνο;",
+      "answerSnapshot": "Οι υποχρεώσεις των εφήβων περιορίζουν συχνά τον χρόνο που διαθέτουν για ξεκούραση.",
+      "independentReview": false
+    },
+    {
+      "id": "news-8",
+      "group": "PLAN",
+      "section": "Γράφω · 2. Οργανώνω και συνθέτω το υλικό που συγκέντρωσα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_01.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα τεκμηριώνει τη διάρθρωση και τη λογική οργάνωση του υλικού· ο πλήρης κύκλος συγγραφής και αναθεώρησης χρειάζεται και την ενότητα ελέγχου κειμένου.",
+      "additional": [],
+      "promptSnapshot": "Ποια διατύπωση είναι κατάλληλη ως κατακλείδα άρθρου που προτείνει τη δημιουργία σχολικής λέσχης;",
+      "answerSnapshot": "Η δημιουργία της λέσχης μπορεί να προσφέρει νέες ευκαιρίες συνεργασίας και έκφρασης.",
+      "independentReview": false
+    },
+    {
+      "id": "news-15",
+      "group": "PLAN",
+      "section": "Γράφω · 2. Οργανώνω και συνθέτω το υλικό που συγκέντρωσα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_01.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα τεκμηριώνει τη διάρθρωση και τη λογική οργάνωση του υλικού· ο πλήρης κύκλος συγγραφής και αναθεώρησης χρειάζεται και την ενότητα ελέγχου κειμένου.",
+      "additional": [],
+      "promptSnapshot": "Η εκφώνηση ζητά άρθρο για τα οφέλη και τις δυσκολίες της ομαδικής εργασίας. Ποιο διάγραμμα ανταποκρίνεται και στα δύο ζητούμενα;",
+      "answerSnapshot": "Εισαγωγή, οφέλη, δυσκολίες, συμπέρασμα.",
+      "independentReview": false
+    },
+    {
+      "id": "news-22",
+      "group": "PLAN",
+      "section": "Γράφω · 2. Οργανώνω και συνθέτω το υλικό που συγκέντρωσα",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_01.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα τεκμηριώνει τη διάρθρωση και τη λογική οργάνωση του υλικού· ο πλήρης κύκλος συγγραφής και αναθεώρησης χρειάζεται και την ενότητα ελέγχου κειμένου.",
+      "additional": [],
+      "promptSnapshot": "Η λέσχη ανάγνωσης και το παιχνίδι — Ποια προσθήκη σε άρθρο για τον ελεύθερο χρόνο θα ανέπτυσσε ουσιαστικά το Β;",
+      "answerSnapshot": "παραδείγματα διαφορετικών επιλογών που ανταποκρίνονται στις ανάγκες των νέων",
+      "independentReview": false
+    },
+    {
+      "id": "news-7",
+      "group": "REVISE",
+      "section": "Γράφω · 4. Ελέγχω το κείμενό μου",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί έλεγχο ενότητας, πληρότητας, τεκμηρίωσης και διάρθρωσης· ειδικές δοκιμές κατανόησης ή μετάφρασης αποτελούν εφαρμογές.",
+      "additional": [],
+      "promptSnapshot": "Ποια αλλαγή αποτελεί αναθεώρηση του περιεχομένου;",
+      "answerSnapshot": "Προσθέτω τεκμήριο που στηρίζει έναν ισχυρισμό.",
+      "independentReview": false
+    },
+    {
+      "id": "news-9",
+      "group": "REVISE",
+      "section": "Γράφω · 4. Ελέγχω το κείμενό μου",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί έλεγχο ενότητας, πληρότητας, τεκμηρίωσης και διάρθρωσης· ειδικές δοκιμές κατανόησης ή μετάφρασης αποτελούν εφαρμογές.",
+      "additional": [],
+      "promptSnapshot": "Ένα άρθρο για τον αθλητισμό περιλαμβάνει τρεις σχεδόν ίδιες παραγράφους για το ίδιο όφελος. Ποια αναθεώρηση ενδείκνυται;",
+      "answerSnapshot": "Συνενώνω τις επαναλήψεις και αναπτύσσω διακριτά επιχειρήματα.",
+      "independentReview": false
+    },
+    {
+      "id": "news-14",
+      "group": "REVISE",
+      "section": "Γράφω · 4. Ελέγχω το κείμενό μου",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί έλεγχο ενότητας, πληρότητας, τεκμηρίωσης και διάρθρωσης· ειδικές δοκιμές κατανόησης ή μετάφρασης αποτελούν εφαρμογές.",
+      "additional": [],
+      "promptSnapshot": "Κατά την αναθεώρηση άρθρου, ο συντάκτης διαπιστώνει ότι αναφέρει μόνο οφέλη, ενώ η εκφώνηση ζητά και προϋποθέσεις. Τι χρειάζεται;",
+      "answerSnapshot": "Προσθήκη τεκμηριωμένης ανάπτυξης των προϋποθέσεων",
+      "independentReview": false
+    },
+    {
+      "id": "news-17",
+      "group": "REVISE",
+      "section": "Γράφω · 4. Ελέγχω το κείμενό μου",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί έλεγχο ενότητας, πληρότητας, τεκμηρίωσης και διάρθρωσης· ειδικές δοκιμές κατανόησης ή μετάφρασης αποτελούν εφαρμογές.",
+      "additional": [],
+      "promptSnapshot": "Ποια ενέργεια βοηθά να διαπιστωθεί αν ένα κείμενο απαντά στα ζητούμενα;",
+      "answerSnapshot": "Αντιστοιχίζω κάθε ζητούμενο με τα σημεία όπου αναπτύσσεται.",
+      "independentReview": false
+    },
+    {
+      "id": "news-19",
+      "group": "REVISE",
+      "section": "Γράφω · 4. Ελέγχω το κείμενό μου",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί έλεγχο ενότητας, πληρότητας, τεκμηρίωσης και διάρθρωσης· ειδικές δοκιμές κατανόησης ή μετάφρασης αποτελούν εφαρμογές.",
+      "additional": [],
+      "promptSnapshot": "Κατά την αναθεώρηση ο μαθητής διαπιστώνει ότι το παράδειγμα αντιφάσκει με τη θέση του. Τι πρέπει να κάνει;",
+      "answerSnapshot": "Να εξετάσει την αντίφαση, να αναθεωρήσει τη θέση αν χρειάζεται και να χρησιμοποιήσει αντιπροσωπευτικά τεκμήρια.",
+      "independentReview": false
+    },
+    {
+      "id": "news-34",
+      "group": "REVISE",
+      "section": "Γράφω · 4. Ελέγχω το κείμενό μου",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_03.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί έλεγχο ενότητας, πληρότητας, τεκμηρίωσης και διάρθρωσης· ειδικές δοκιμές κατανόησης ή μετάφρασης αποτελούν εφαρμογές.",
+      "additional": [],
+      "promptSnapshot": "Το δίγλωσσο φυλλάδιο — Ποια βελτίωση θα προτείναμε πριν από την έκδοση;",
+      "answerSnapshot": "έλεγχο της μετάφρασης από κατάλληλο γνώστη και δοκιμή κατανόησης",
+      "independentReview": false
+    },
+    {
+      "id": "news-37",
+      "group": "REVISE",
+      "section": "Γράφω · 4. Ελέγχω το κείμενό μου",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_03.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί έλεγχο ενότητας, πληρότητας, τεκμηρίωσης και διάρθρωσης· ειδικές δοκιμές κατανόησης ή μετάφρασης αποτελούν εφαρμογές.",
+      "additional": [],
+      "promptSnapshot": "Η αφίσα του σχολικού πρωταθλήματος — Ποια ενέργεια θα αποτελούσε έλεγχο της τελικής αφίσας;",
+      "answerSnapshot": "να ζητηθεί από μαθητές να εντοπίσουν την ώρα και τον τόπο των αγώνων",
+      "independentReview": false
+    },
+    {
+      "id": "news-3",
+      "group": "AUDIENCE",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "status": "complementary_topic",
+      "note": "Η κοινωνική γλωσσική ποικιλία στηρίζει την προσαρμογή του ύφους· οι συμβάσεις συγκεκριμένων πρακτικών ειδών και η πληρότητα πληροφοριών είναι συμπληρωματικές εφαρμογές.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Ποια στοιχεία χρειάζεται κατ’ αρχάς ένας συντάκτης για να σχεδιάσει ανακοίνωση;",
+      "answerSnapshot": "Ο σκοπός και οι αποδέκτες της.",
+      "independentReview": false
+    },
+    {
+      "id": "news-6",
+      "group": "AUDIENCE",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "status": "complementary_topic",
+      "note": "Η κοινωνική γλωσσική ποικιλία στηρίζει την προσαρμογή του ύφους· οι συμβάσεις συγκεκριμένων πρακτικών ειδών και η πληρότητα πληροφοριών είναι συμπληρωματικές εφαρμογές.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Ποιο σύνολο πρακτικών πληροφοριών είναι απαραίτητο σε πρόσκληση για σχολική έκθεση;",
+      "answerSnapshot": "Η ημερομηνία, η ώρα και ο τόπος.",
+      "independentReview": false
+    },
+    {
+      "id": "news-16",
+      "group": "AUDIENCE",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "status": "complementary_topic",
+      "note": "Η κοινωνική γλωσσική ποικιλία στηρίζει την προσαρμογή του ύφους· οι συμβάσεις συγκεκριμένων πρακτικών ειδών και η πληρότητα πληροφοριών είναι συμπληρωματικές εφαρμογές.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Ποιο στοιχείο πρέπει να ελέγξει ο συντάκτης μιας επιστολής πριν την αποστολή;",
+      "answerSnapshot": "αν το αίτημα και ο αποδέκτης δηλώνονται με σαφήνεια",
+      "independentReview": false
+    },
+    {
+      "id": "news-18",
+      "group": "AUDIENCE",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "status": "complementary_topic",
+      "note": "Η κοινωνική γλωσσική ποικιλία στηρίζει την προσαρμογή του ύφους· οι συμβάσεις συγκεκριμένων πρακτικών ειδών και η πληρότητα πληροφοριών είναι συμπληρωματικές εφαρμογές.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Ποια εισαγωγή ταιριάζει σε ομιλία προς συμμαθητές για την αξία της ανάγνωσης;",
+      "answerSnapshot": "Αγαπητοί συμμαθητές, σήμερα θα ήθελα να συζητήσουμε πώς η ανάγνωση μπορεί να εμπλουτίσει την καθημερινότητά μας.",
+      "independentReview": false
+    },
+    {
+      "id": "news-27",
+      "group": "AUDIENCE",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "status": "complementary_topic",
+      "note": "Η κοινωνική γλωσσική ποικιλία στηρίζει την προσαρμογή του ύφους· οι συμβάσεις συγκεκριμένων πρακτικών ειδών και η πληρότητα πληροφοριών είναι συμπληρωματικές εφαρμογές.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η ξενάγηση και οι ειδικοί όροι — Ποια πρόταση θα ήταν καταλληλότερη σε ενημερωτικό φυλλάδιο για νέους επισκέπτες;",
+      "answerSnapshot": "Η προοπτική δημιουργεί εντύπωση βάθους· στον συγκεκριμένο πίνακα παρατήρησε πώς μικραίνουν οι μορφές προς το βάθος.",
+      "independentReview": false
+    },
+    {
+      "id": "news-28",
+      "group": "AUDIENCE",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "status": "complementary_topic",
+      "note": "Η κοινωνική γλωσσική ποικιλία στηρίζει την προσαρμογή του ύφους· οι συμβάσεις συγκεκριμένων πρακτικών ειδών και η πληρότητα πληροφοριών είναι συμπληρωματικές εφαρμογές.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η συνταγή και οι οδηγίες — Ποια παρέμβαση βελτιώνει ένα γραπτό κείμενο οδηγιών;",
+      "answerSnapshot": "να αναγράφεται η δοκιμασμένη ποσότητα με κατάλληλη μονάδα μέτρησης",
+      "independentReview": false
+    },
+    {
+      "id": "news-29",
+      "group": "AUDIENCE",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "status": "complementary_topic",
+      "note": "Η κοινωνική γλωσσική ποικιλία στηρίζει την προσαρμογή του ύφους· οι συμβάσεις συγκεκριμένων πρακτικών ειδών και η πληρότητα πληροφοριών είναι συμπληρωματικές εφαρμογές.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η σχολική θεατρική παράσταση — Ποια επιλογή είναι κατάλληλη για σύντομη εισαγωγή στο πρόγραμμα;",
+      "answerSnapshot": "παρουσίαση του βασικού προσώπου και της αρχικής κατάστασης",
+      "independentReview": false
+    },
+    {
+      "id": "news-30",
+      "group": "AUDIENCE",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "status": "complementary_topic",
+      "note": "Η κοινωνική γλωσσική ποικιλία στηρίζει την προσαρμογή του ύφους· οι συμβάσεις συγκεκριμένων πρακτικών ειδών και η πληρότητα πληροφοριών είναι συμπληρωματικές εφαρμογές.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Διαδρομή για όλους — Ποια πληροφορία θα χρειαζόταν να προστεθεί σε πρακτικό οδηγό διαδρομών;",
+      "answerSnapshot": "το ακριβές μήκος και η εκτιμώμενη διάρκεια καθεμιάς",
+      "independentReview": false
+    },
+    {
+      "id": "news-31",
+      "group": "AUDIENCE",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "status": "complementary_topic",
+      "note": "Η κοινωνική γλωσσική ποικιλία στηρίζει την προσαρμογή του ύφους· οι συμβάσεις συγκεκριμένων πρακτικών ειδών και η πληρότητα πληροφοριών είναι συμπληρωματικές εφαρμογές.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Το νερό στη σχολική εκδρομή — Τι χρειάζεται να αναφέρει ένα ενημερωτικό σημείωμα για την εκδρομή;",
+      "answerSnapshot": "τις θέσεις των στάσεων και τις διαθέσιμες παροχές",
+      "independentReview": false
+    },
+    {
+      "id": "crit-0",
+      "group": "FACT",
+      "section": "Η είδηση · I.1 Το γεγονός και το σχόλιο στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexc_01.htm",
+      "status": "direct_topic",
+      "note": "Η διάκριση ειδησεογραφίας και σχολίου στηρίζει τον διαχωρισμό πληροφοριών και αξιολογήσεων.",
+      "additional": [],
+      "promptSnapshot": "Ποια πρόταση διατυπώνει αξιολογική κρίση;",
+      "answerSnapshot": "Η εκδήλωση ήταν εξαιρετική.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-3",
+      "group": "FACT",
+      "section": "Η είδηση · I.1 Το γεγονός και το σχόλιο στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexc_01.htm",
+      "status": "direct_topic",
+      "note": "Η διάκριση ειδησεογραφίας και σχολίου στηρίζει τον διαχωρισμό πληροφοριών και αξιολογήσεων.",
+      "additional": [],
+      "promptSnapshot": "Ποια πρόταση περιέχει γνώμη;",
+      "answerSnapshot": "Η ταινία ήταν συναρπαστική.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-7",
+      "group": "FACT",
+      "section": "Η είδηση · I.1 Το γεγονός και το σχόλιο στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexc_01.htm",
+      "status": "direct_topic",
+      "note": "Η διάκριση ειδησεογραφίας και σχολίου στηρίζει τον διαχωρισμό πληροφοριών και αξιολογήσεων.",
+      "additional": [],
+      "promptSnapshot": "Ποιος τίτλος αποδίδει ουδέτερα το γεγονός «Η συνέλευση ανέβαλε την απόφαση»;",
+      "answerSnapshot": "Αναβλήθηκε η απόφαση της συνέλευσης",
+      "independentReview": false
+    },
+    {
+      "id": "crit-11",
+      "group": "FACT",
+      "section": "Η είδηση · I.1 Το γεγονός και το σχόλιο στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexc_01.htm",
+      "status": "direct_topic",
+      "note": "Η διάκριση ειδησεογραφίας και σχολίου στηρίζει τον διαχωρισμό πληροφοριών και αξιολογήσεων.",
+      "additional": [],
+      "promptSnapshot": "Ποια είναι η βασική διαφορά των δύο κειμένων;",
+      "answerSnapshot": "Το πρώτο ενημερώνει για τη δράση, ενώ το δεύτερο εκφράζει θετική αξιολόγηση και προσδοκία.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-12",
+      "group": "FACT",
+      "section": "Η είδηση · I.1 Το γεγονός και το σχόλιο στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexc_01.htm",
+      "status": "direct_topic",
+      "note": "Η διάκριση ειδησεογραφίας και σχολίου στηρίζει τον διαχωρισμό πληροφοριών και αξιολογήσεων.",
+      "additional": [],
+      "promptSnapshot": "Ποια διατύπωση στο κείμενο Β αποτελεί αξιολογικό χαρακτηρισμό;",
+      "answerSnapshot": "εξαιρετική ευκαιρία",
+      "independentReview": false
+    },
+    {
+      "id": "crit-13",
+      "group": "FACT",
+      "section": "Η είδηση · I.1 Το γεγονός και το σχόλιο στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexc_01.htm",
+      "status": "direct_topic",
+      "note": "Η διάκριση ειδησεογραφίας και σχολίου στηρίζει τον διαχωρισμό πληροφοριών και αξιολογήσεων.",
+      "additional": [],
+      "promptSnapshot": "Τι προσθέτει το Β σε σχέση με το Α;",
+      "answerSnapshot": "Την προσωπική άποψη του συντάκτη για τα κινητά",
+      "independentReview": false
+    },
+    {
+      "id": "crit-9",
+      "group": "ANGLE",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "direct_topic",
+      "note": "Η οπτική γωνία συνδέεται με την ιεράρχηση πληροφοριών· η ανάλυση εικόνων αποτελεί πολυτροπική εφαρμογή με συμπληρωματική στήριξη στην κειμενογλωσσολογία.",
+      "additional": [],
+      "promptSnapshot": "Δύο άρθρα παρουσιάζουν το ίδιο γεγονός με διαφορετικούς τίτλους. Τι εξετάζουμε πρώτα για να συγκρίνουμε την οπτική τους;",
+      "answerSnapshot": "Τις λέξεις που αξιολογούν το γεγονός και τις πληροφορίες που προβάλλονται.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-14",
+      "group": "ANGLE",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "supplementary_anchor_added",
+      "note": "Η οπτική γωνία συνδέεται με την ιεράρχηση πληροφοριών· η ανάλυση εικόνων αποτελεί πολυτροπική εφαρμογή με συμπληρωματική στήριξη στην κειμενογλωσσολογία.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Ποια σχέση συνδέει την εικονογράφηση με τα δύο κείμενα;",
+      "answerSnapshot": "Αποδίδει οπτικά την αμοιβαία μεταβίβαση γνώσεων",
+      "independentReview": false
+    },
+    {
+      "id": "crit-19",
+      "group": "ANGLE",
+      "section": "Η είδηση · II.2 Η οπτική γωνία του δημοσιογράφου στην είδηση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_02.htm",
+      "status": "supplementary_anchor_added",
+      "note": "Η οπτική γωνία συνδέεται με την ιεράρχηση πληροφοριών· η ανάλυση εικόνων αποτελεί πολυτροπική εφαρμογή με συμπληρωματική στήριξη στην κειμενογλωσσολογία.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+          "section": "Κειμενογλωσσολογία",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Ποιο καρέ του σκίτσου συνδέεται κυρίως με τη βασική επιφύλαξη του Β;",
+      "answerSnapshot": "Το τρίτο, όπου διατυπώνεται ένα όριο και ο συνομιλητής το αποδέχεται λεκτικά.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-17",
+      "group": "AD",
+      "section": "Μορφές πειθούς · Α. Η πειθώ στη διαφήμιση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexb_00.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τον επικοινωνιακό σκοπό, τη γλώσσα και τις τεχνικές πειθούς της διαφήμισης, καθώς και την επάρκεια πληροφοριών.",
+      "additional": [],
+      "promptSnapshot": "Ποιο στοιχείο της αφίσας Β δημιουργεί αίσθηση χρονικής πίεσης;",
+      "answerSnapshot": "Η φράση «μόνο το Σαββατοκύριακο»",
+      "independentReview": false
+    },
+    {
+      "id": "crit-21",
+      "group": "AD",
+      "section": "Μορφές πειθούς · Α. Η πειθώ στη διαφήμιση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexb_00.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τον επικοινωνιακό σκοπό, τη γλώσσα και τις τεχνικές πειθούς της διαφήμισης, καθώς και την επάρκεια πληροφοριών.",
+      "additional": [],
+      "promptSnapshot": "Μια αφίσα γράφει «Η καλύτερη λέσχη της πόλης» χωρίς να δίνει κριτήρια. Ποια παρατήρηση είναι δικαιολογημένη;",
+      "answerSnapshot": "Ο υπερθετικός χαρακτηρισμός αποτελεί αξιολόγηση που χρειάζεται τεκμηρίωση.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-69",
+      "group": "AD",
+      "section": "Μορφές πειθούς · Α. Η πειθώ στη διαφήμιση",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexb_00.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα εξετάζει τον επικοινωνιακό σκοπό, τη γλώσσα και τις τεχνικές πειθούς της διαφήμισης, καθώς και την επάρκεια πληροφοριών.",
+      "additional": [],
+      "promptSnapshot": "Ο διάλογος για το ύφος μιας διαφήμισης — Ποια αναδιατύπωση διατηρεί την πληροφορία για το ένδυμα χωρίς να υιοθετεί τον καθολικό αξιολογικό ισχυρισμό της αφίσας;",
+      "answerSnapshot": "Η αφίσα παρουσιάζει ένα ένδυμα ως απαραίτητο για κάθε έφηβο.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-2",
+      "group": "RELEVANCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 1. Επιχειρήματα και τεκμήρια",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα συνδέει επιχειρήματα και τεκμήρια με τη στήριξη μιας θέσης· η συνεκτίμηση πρακτικών και δεοντολογικών κριτηρίων αποτελεί εφαρμογή, όχι αυτοτελή θεωρία.",
+      "additional": [],
+      "promptSnapshot": "Ποιο επιχείρημα είναι πιο συναφές με την πρόταση να αυξηθεί ο χρόνος λειτουργίας της σχολικής βιβλιοθήκης;",
+      "answerSnapshot": "Έτσι, περισσότεροι μαθητές θα μπορούν να δανείζονται βιβλία όταν έχουν χρόνο.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-5",
+      "group": "RELEVANCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 1. Επιχειρήματα και τεκμήρια",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_03.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα συνδέει επιχειρήματα και τεκμήρια με τη στήριξη μιας θέσης· η συνεκτίμηση πρακτικών και δεοντολογικών κριτηρίων αποτελεί εφαρμογή, όχι αυτοτελή θεωρία.",
+      "additional": [],
+      "promptSnapshot": "Ποιο επιχείρημα είναι συναφές με την πρόταση για περισσότερα παγκάκια στην αυλή;",
+      "answerSnapshot": "Οι μαθητές θα έχουν περισσότερες θέσεις ανάπαυσης στο διάλειμμα.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-37",
+      "group": "RELEVANCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 1. Επιχειρήματα και τεκμήρια",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_03.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα συνδέει επιχειρήματα και τεκμήρια με τη στήριξη μιας θέσης· η συνεκτίμηση πρακτικών και δεοντολογικών κριτηρίων αποτελεί εφαρμογή, όχι αυτοτελή θεωρία.",
+      "additional": [],
+      "promptSnapshot": "Η ενδυμασία στην παράσταση — Τι θα χρειαζόταν για να υποστηριχθεί ότι η κάπα δηλώνει κοινωνική θέση;",
+      "answerSnapshot": "εξέταση του λόγου, της δράσης και της συνολικής σκηνής",
+      "independentReview": false
+    },
+    {
+      "id": "crit-40",
+      "group": "RELEVANCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 1. Επιχειρήματα και τεκμήρια",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_03.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα συνδέει επιχειρήματα και τεκμήρια με τη στήριξη μιας θέσης· η συνεκτίμηση πρακτικών και δεοντολογικών κριτηρίων αποτελεί εφαρμογή, όχι αυτοτελή θεωρία.",
+      "additional": [],
+      "promptSnapshot": "Οι δύο χρήσεις της αυλής — Αν η ήσυχη γωνιά συγκεντρώσει τις περισσότερες προτιμήσεις στο Γ, ποια εισήγηση συνδυάζει ορθά τα Α, Β και Γ;",
+      "answerSnapshot": "Να εξεταστεί η προτίμηση μαζί με τις διαθέσιμες επιφάνειες και την ασφάλεια των διαδρομών.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-52",
+      "group": "RELEVANCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 1. Επιχειρήματα και τεκμήρια",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_03.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα συνδέει επιχειρήματα και τεκμήρια με τη στήριξη μιας θέσης· η συνεκτίμηση πρακτικών και δεοντολογικών κριτηρίων αποτελεί εφαρμογή, όχι αυτοτελή θεωρία.",
+      "additional": [],
+      "promptSnapshot": "Η αξιολόγηση της αθλητικής συμμετοχής — Ποια διατύπωση αποδίδει τη διαφορά ανάμεσα στην αναγνώριση των εθελοντών και στην αγωνιστική κατάταξη;",
+      "answerSnapshot": "Η ανακοίνωση μπορεί να αναγνωρίζει και τις δύο συμβολές με χωριστά, σαφή κριτήρια.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-54",
+      "group": "RELEVANCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 1. Επιχειρήματα και τεκμήρια",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_03.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα συνδέει επιχειρήματα και τεκμήρια με τη στήριξη μιας θέσης· η συνεκτίμηση πρακτικών και δεοντολογικών κριτηρίων αποτελεί εφαρμογή, όχι αυτοτελή θεωρία.",
+      "additional": [],
+      "promptSnapshot": "Ο σχεδιασμός μιας διαδρομής — Αν η ομάδα επιλέξει το μονοπάτι Β για τη θέα του, ποια επισήμανση αξιοποιεί καλύτερα το Β;",
+      "answerSnapshot": "Η θέα είναι ένα κριτήριο· πρέπει επίσης να εξεταστούν η κλίση, το μήκος και οι ανάγκες της ομάδας.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-62",
+      "group": "RELEVANCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 1. Επιχειρήματα και τεκμήρια",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_03.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα συνδέει επιχειρήματα και τεκμήρια με τη στήριξη μιας θέσης· η συνεκτίμηση πρακτικών και δεοντολογικών κριτηρίων αποτελεί εφαρμογή, όχι αυτοτελή θεωρία.",
+      "additional": [],
+      "promptSnapshot": "Το χιούμορ μιας σχολικής στήλης — Ποια ερώτηση αξιολόγησης εξετάζει την επιτυχία της αναθεώρησης με βάση και τους δύο στόχους του Β;",
+      "answerSnapshot": "Γίνεται κατανοητό το σχόλιο για τη σχολική συνήθεια χωρίς να στοχοποιείται αναγνωρίσιμο πρόσωπο;",
+      "independentReview": false
+    },
+    {
+      "id": "crit-66",
+      "group": "RELEVANCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 1. Επιχειρήματα και τεκμήρια",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_03.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα συνδέει επιχειρήματα και τεκμήρια με τη στήριξη μιας θέσης· η συνεκτίμηση πρακτικών και δεοντολογικών κριτηρίων αποτελεί εφαρμογή, όχι αυτοτελή θεωρία.",
+      "additional": [],
+      "promptSnapshot": "Το κοινό της κινηματογραφικής λέσχης — Η ομάδα διαπιστώνει ότι η δημοφιλέστερη ταινία δεν πληροί ένα τεκμηριωμένο κριτήριο καταλληλότητας για το σχολικό κοινό. Ποια απόφαση συνάδει με το Β;",
+      "answerSnapshot": "Να εξηγήσει το κριτήριο στους μαθητές και να συζητήσει τις υπόλοιπες κατάλληλες επιλογές.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-1",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "Μια ανάρτηση ισχυρίζεται ότι «όλοι οι νέοι αποφεύγουν την ανάγνωση». Ποια είναι η καταλληλότερη πρώτη αντίδραση;",
+      "answerSnapshot": "Ζητώ τεκμηρίωση και εξετάζω αν ο ισχυρισμός γενικεύει αυθαίρετα.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-6",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "«Δύο μαθητές της ομάδας δεν διάβασαν, άρα όλοι οι νέοι αποφεύγουν τα βιβλία». Ποιο πρόβλημα υπάρχει;",
+      "answerSnapshot": "Αδικαιολόγητη γενίκευση από ανεπαρκή παραδείγματα.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-10",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "Έρευνα σε μία σχολική τάξη δείχνει προτίμηση στη μουσική. Ποιο συμπέρασμα είναι δικαιολογημένο;",
+      "answerSnapshot": "Το εύρημα αφορά τους συμμετέχοντες της συγκεκριμένης τάξης.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-24",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "«Η νέα βιβλιοθήκη άνοιξε και την ίδια περίοδο αυξήθηκαν οι δανεισμοί». Ποια διατύπωση αποφεύγει ατεκμηρίωτη αιτιότητα;",
+      "answerSnapshot": "Τα δύο γεγονότα συνέπεσαν χρονικά· χρειάζονται στοιχεία για τη μεταξύ τους σχέση.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-27",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "Η λέσχη ανάγνωσης και το παιχνίδι — Τι δεν μπορεί να συναχθεί από την προσωπική αφήγηση;",
+      "answerSnapshot": "ότι όλοι οι μαθητές προτιμούν τον ίδιο συνδυασμό δραστηριοτήτων",
+      "independentReview": false
+    },
+    {
+      "id": "crit-33",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "Η συνταγή και οι οδηγίες — Ποια υπόθεση δεν στηρίζεται στα κείμενα;",
+      "answerSnapshot": "ότι η συνταγή έχει την ίδια εκτέλεση σε όλες τις οικογένειες",
+      "independentReview": false
+    },
+    {
+      "id": "crit-39",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "Το δίγλωσσο φυλλάδιο — Τι δεν αποδεικνύεται από δοκιμή με δύο αναγνώστες;",
+      "answerSnapshot": "ότι όλοι οι μελλοντικοί επισκέπτες θα κατανοήσουν πλήρως το φυλλάδιο",
+      "independentReview": false
+    },
+    {
+      "id": "crit-42",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "Η επιλογή της προσφώνησης — Ένας συντάκτης γράφει ότι η καλεσμένη συμφώνησε με την έναρξη στο β΄ πληθυντικό και, άρα, το ακροατήριο έμεινε ικανοποιημένο. Πού εντοπίζεται το άλμα του συλλογισμού;",
+      "answerSnapshot": "Η προτίμηση της καλεσμένης μετατρέπεται σε συμπέρασμα για την αντίδραση του ακροατηρίου.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-46",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "Η οικογενειακή αλληλογραφία — Αν βρεθεί επιστολή άλλης οικογένειας της ίδιας περιόδου με οικεία προσφώνηση, πώς επηρεάζεται ο ισχυρισμός ότι όλοι χρησιμοποιούσαν επίσημες προσφωνήσεις;",
+      "answerSnapshot": "Η επιστολή αποτελεί αντιπαράδειγμα στον καθολικό ισχυρισμό, εφόσον η χρονολόγησή της επιβεβαιωθεί.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-48",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "Η επιλογή ελεύθερης δραστηριότητας — Υπόθεσε ότι μετά τη δοκιμή ενός μήνα καταγράφονται 25 συμμετέχοντες, ενώ πριν καταγράφονταν 20 με τον ίδιο τρόπο. Τι μπορεί να αναφερθεί με ασφάλεια;",
+      "answerSnapshot": "Οι καταγεγραμμένοι συμμετέχοντες αυξήθηκαν κατά πέντε· η αιτία της αύξησης χρειάζεται διερεύνηση.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-63",
+      "group": "INFERENCE",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 4. Αξιολόγηση του επιχειρήματος",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_06.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα θεμελιώνει την αξιολόγηση προκειμένων, εγκυρότητας και επαγωγικών γενικεύσεων. Οι αιτιακές ερμηνείες δεν αποδεικνύονται από απλή χρονική συνύπαρξη.",
+      "additional": [],
+      "promptSnapshot": "Το χρονογράφημα και η υπερβολή — Σε υποθετική δοκιμή με δύο ομάδες, η πρώτη προτιμά την ουδέτερη εκδοχή και η δεύτερη τη χιουμοριστική. Ποιο συμπέρασμα είναι δικαιολογημένο;",
+      "answerSnapshot": "Η πρόσληψη των εκδοχών διαφέρει μεταξύ των δύο ομάδων· δεν προκύπτει καθολική υπεροχή της μίας.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-4",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Ποια περίπτωση απαιτεί κυρίως έλεγχο της προέλευσης και της αξιοπιστίας μιας πληροφορίας πριν από αναδημοσίευση;",
+      "answerSnapshot": "Ένας ισχυρισμός χωρίς αναφορά στην πηγή του.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-8",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Ποιο στοιχείο θα βοηθούσε περισσότερο στην αξιολόγηση της δήλωσης «Η νέα δράση αύξησε τη συμμετοχή»;",
+      "answerSnapshot": "Συγκρίσιμα στοιχεία συμμετοχής πριν και μετά τη δράση.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-22",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Δύο ανακοινώσεις δίνουν διαφορετικές ώρες για την ίδια εκδήλωση. Τι πρέπει να ελέγξεις πρώτα;",
+      "answerSnapshot": "την ημερομηνία έκδοσης και την αρμόδια πηγή των ανακοινώσεων",
+      "independentReview": false
+    },
+    {
+      "id": "crit-25",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Σχολική συζήτηση για την αυλή — Ποιος ισχυρισμός χρειάζεται επιπλέον τεκμήρια;",
+      "answerSnapshot": "Η πλειοψηφία των μαθητών προτιμά την ανάγνωση.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-26",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Η παλιά φωτογραφία — Ποια ενέργεια θα ενίσχυε περισσότερο την αξιοπιστία της χρονολόγησης;",
+      "answerSnapshot": "σύγκριση της σημείωσης με άλλα χρονολογημένα τεκμήρια",
+      "independentReview": false
+    },
+    {
+      "id": "crit-28",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Ο αγώνας και οι εθελοντές — Ποιο δεδομένο θα χρειαζόταν για να υποστηριχθεί ότι αυξήθηκε η συμμετοχή σε σχέση με πέρυσι;",
+      "answerSnapshot": "συγκρίσιμος αριθμός συμμετεχόντων και στις δύο χρονιές",
+      "independentReview": false
+    },
+    {
+      "id": "crit-29",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Το ενημερωτικό σημείωμα του κυλικείου — Ποια πληροφορία απαιτεί επαλήθευση πριν από δημοσίευση σε καρτέλα προϊόντος;",
+      "answerSnapshot": "τα συστατικά που παρέχει ο προμηθευτής",
+      "independentReview": false
+    },
+    {
+      "id": "crit-30",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Το ανταλλακτήριο ρούχων — Ποιο τεκμήριο χρειάζεται για να εκτιμηθεί αν μειώθηκε πράγματι η σπατάλη;",
+      "answerSnapshot": "συγκρίσιμες μετρήσεις των απορριφθέντων ενδυμάτων πριν και μετά, μαζί με στοιχεία επαναχρησιμοποίησης",
+      "independentReview": false
+    },
+    {
+      "id": "crit-31",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Το σκίτσο της σχολικής εφημερίδας — Ποια διαπίστωση δεν τεκμηριώνεται από το Α;",
+      "answerSnapshot": "ότι ο μαθητής διάβασε το σκίτσο και προσβλήθηκε",
+      "independentReview": false
+    },
+    {
+      "id": "crit-32",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Η ξενάγηση και οι ειδικοί όροι — Ποιος ισχυρισμός θα απαιτούσε επιπλέον έρευνα για το έργο;",
+      "answerSnapshot": "ότι ο ζωγράφος επέλεξε το σκοτεινό δέντρο για να εκφράσει προσωπικό πένθος",
+      "independentReview": false
+    },
+    {
+      "id": "crit-34",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Η σχολική θεατρική παράσταση — Ποιος ισχυρισμός θα χρειαζόταν έλεγχο με θεατές;",
+      "answerSnapshot": "ότι η νέα εισαγωγή βελτιώνει πράγματι την κατανόηση της τελευταίας σκηνής",
+      "independentReview": false
+    },
+    {
+      "id": "crit-35",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Διαδρομή για όλους — Ποιος ισχυρισμός δεν επιβεβαιώνεται από το Α;",
+      "answerSnapshot": "ότι όλοι οι μαθητές επέλεξαν την επίπεδη διαδρομή",
+      "independentReview": false
+    },
+    {
+      "id": "crit-36",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Το νερό στη σχολική εκδρομή — Ποια πρόταση απαιτεί επιπλέον επιβεβαίωση;",
+      "answerSnapshot": "Κάθε στάση διαθέτει πράγματι πόσιμο νερό.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-38",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "direct_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Η ατάκα που παρεξηγήθηκε — Ποια πληροφορία δεν παρέχει το Α;",
+      "answerSnapshot": "τι ακριβώς συνέβη στην οικογένεια της φίλης",
+      "independentReview": false
+    },
+    {
+      "id": "crit-44",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Η προφορική μαρτυρία του τεχνίτη — Ποια λεζάντα θα ήταν επιστημονικά συνεπέστερη για έκθεση που αξιοποιεί τη συγκεκριμένη συνέντευξη;",
+      "answerSnapshot": "Μαρτυρία ενός τεχνίτη για τη μαθητεία του· προς σύγκριση με άλλες πηγές της εποχής.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-50",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Το πρόγραμμα της μουσικής λέσχης — Ποιο σχέδιο αξιολόγησης θα επέτρεπε να συγκριθεί η ικανοποίηση από ένα μικτό και ένα μονοθεματικό πρόγραμμα;",
+      "answerSnapshot": "Ίδιες ερωτήσεις ικανοποίησης μετά από δύο συγκρίσιμες εκδηλώσεις, με καταγραφή των συνθηκών.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-56",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Η ετικέτα και το διαφημιστικό μήνυμα — Σε υποθετική σύγκριση, η μία συσκευασία αναγράφει 8 g ανά 100 g και η άλλη 4 g ανά μερίδα άγνωστου βάρους. Ποιο είναι το πρόβλημα;",
+      "answerSnapshot": "Οι δύο τιμές έχουν διαφορετική βάση αναφοράς και χρειάζεται κοινή βάση σύγκρισης.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-58",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Η ενημέρωση για τη σχολική δράση υγείας — Ποια διαδικασία διακρίνει τον έλεγχο της αξιοπιστίας από τον έλεγχο της κατανόησης του φυλλαδίου;",
+      "answerSnapshot": "Διασταύρωση των πληροφοριών με την αρχική πηγή και χωριστή δοκιμή κατανόησης με αναγνώστες.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-60",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Το ένδυμα και η έκθεση — Ποια διατύπωση είναι καταλληλότερη για μουσειακή λεζάντα, αν δεν έχει εξακριβωθεί η σχέση της φωτογραφίας με το συγκεκριμένο γιλέκο;",
+      "answerSnapshot": "Σκούρο γιλέκο με μεταλλικά κουμπιά· η πιθανή χρήση του σε γιορτές χρειάζεται τεκμηρίωση.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-61",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Το εργαστήριο επαναχρησιμοποίησης υφασμάτων — Αν χρησιμοποιηθούν 10 κιλά υφάσματος σε νέες κατασκευές, ποια επιπλέον πληροφορία είναι ουσιώδης για να εκτιμηθεί η μείωση των απορριμμάτων;",
+      "answerSnapshot": "Η ποσότητα των απορριπτόμενων υφασμάτων σε συγκρίσιμες περιόδους πριν και μετά τη δράση.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-64",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Η περιγραφή του δημόσιου χώρου — Ποια σειρά ενεργειών θα ήταν καταλληλότερη για τεκμηριωμένη ιστορική περιγραφή του κτηρίου;",
+      "answerSnapshot": "Καταγραφή της όψης, αναζήτηση χρονολογικών πηγών και διατύπωση συμπεράσματος με βάση τα τεκμήρια.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-65",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Το αρχείο της γειτονιάς — Στο σχηματικό τεκμήριο Δ οι δύο εκδοχές του δρόμου αποκλίνουν. Αν προέρχονταν από διαφορετικές ιστορικές πηγές, πώς θα έπρεπε να παρουσιαστούν;",
+      "answerSnapshot": "Να σημειωθούν χωριστά οι δύο εκδοχές και να αναζητηθούν πηγές που θα βοηθήσουν στη διασταύρωση.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-67",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Η ερμηνεία των αποτελεσμάτων ενός αγώνα — Αν ο φετινός χρόνος είναι μικρότερος αλλά η φετινή διαδρομή συντομότερη, ποια διαπίστωση είναι ακριβέστερη;",
+      "answerSnapshot": "Ο χρόνος μειώθηκε, αλλά η μεταβολή της διαδρομής εμποδίζει την άμεση σύγκριση της επίδοσης.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-68",
+      "group": "EVID",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "complementary_topic",
+      "note": "Η ενότητα απαιτεί εξακριβωμένα και επεξεργασμένα στοιχεία. Η εξειδικευμένη διασταύρωση ιστορικών πηγών, η μέτρηση και οι λεζάντες αποτελούν εφαρμογές, όχι πλήρη αντίστοιχη μεθοδολογία.",
+      "additional": [],
+      "promptSnapshot": "Η έντυπη και η ψηφιακή ενημέρωση — Αν η ψηφιακή έκδοση έχει 200 προβολές και μοιράστηκαν 100 έντυπα, τι χρειάζεται για δίκαιη σύγκριση του αναγνωστικού κοινού;",
+      "answerSnapshot": "Κοινός δείκτης για τους διαφορετικούς πραγματικούς αναγνώστες σε αντίστοιχη περίοδο.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-15",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Σύμφωνα με το διάγραμμα, ποια δραστηριότητα έχει τη μεγαλύτερη ενδεικτική διάρκεια;",
+      "answerSnapshot": "Ο περίπατος",
+      "independentReview": false
+    },
+    {
+      "id": "crit-16",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Τι επιτρέπει να συμπεράνουμε το προσομοιωμένο γράφημα;",
+      "answerSnapshot": "Στο παράδειγμα, το ομαδικό παιχνίδι συγκεντρώνει τις περισσότερες δηλώσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-18",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Ποια πρόταση στηρίζεται αποκλειστικά στο υποθετικό γράφημα;",
+      "answerSnapshot": "Η ποικιλία συγκεντρώνει 11 από τις 30 υποθετικές απαντήσεις.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-20",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Σε ερωτηματολόγιο 12 μελών μιας λέσχης, 9 προτιμούν την πεζοπορία. Ποιος τίτλος είναι ακριβής;",
+      "answerSnapshot": "Εννέα από τα δώδεκα μέλη προτιμούν την πεζοπορία",
+      "independentReview": false
+    },
+    {
+      "id": "crit-23",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Σε υποθετικό διάγραμμα 20 μαθητών, 8 προτιμούν θέατρο, 7 μουσική και 5 ζωγραφική. Ποιο συμπέρασμα στηρίζεται στα δεδομένα;",
+      "answerSnapshot": "Το θέατρο έχει τις περισσότερες δηλωμένες προτιμήσεις στο δείγμα.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-41",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Οι δύο χρήσεις της αυλής — Ποια ποσοστιαία απόδοση της επιλογής «Ήσυχη γωνιά» είναι ακριβής σύμφωνα με το Γ;",
+      "answerSnapshot": "Ήσυχη γωνιά: 12 από τα 30 άτομα, δηλαδή 40%.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-43",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η επιλογή της προσφώνησης — Ποια σύγκριση της επιλογής «Επίσημη εισαγωγή» με την οικεία εισαγωγή αποδίδει ορθά το Γ;",
+      "answerSnapshot": "Την επίσημη εισαγωγή επέλεξαν 9 από τα 30 άτομα, δύο περισσότερα από την οικεία.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-45",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η προφορική μαρτυρία του τεχνίτη — Ποια πρόταση διακρίνει ορθά την επιλογή «Αυτούσια απομαγνητοφώνηση» από τις υπόλοιπες επιλογές στο Γ;",
+      "answerSnapshot": "Την απομαγνητοφώνηση επέλεξαν 8 από τα 30 άτομα και τις άλλες μορφές συνολικά 22.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-47",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η οικογενειακή αλληλογραφία — Ποια διατύπωση συγκρίνει με ακρίβεια την επιλογή «Πρωτότυπο» και την παράλληλη παρουσίαση στο Γ;",
+      "answerSnapshot": "Το πρωτότυπο επέλεξαν 6 από τα 30 άτομα και την παράλληλη παρουσίαση 19.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-49",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η επιλογή ελεύθερης δραστηριότητας — Ποια λεζάντα του Γ αποδίδει σωστά την κατάταξη για την επιλογή «Επιτραπέζια παιχνίδια»;",
+      "answerSnapshot": "Τα επιτραπέζια επέλεξαν 11 από τα 30 άτομα· ισοβάθμησαν με την εναλλαγή.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-51",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Το πρόγραμμα της μουσικής λέσχης — Ποια σύγκριση της επιλογής «Ένα είδος» και του θεματικού αφιερώματος υποστηρίζεται από το Γ;",
+      "answerSnapshot": "Το ένα είδος επέλεξαν 7 από τα 30 άτομα· μαζί με το αφιέρωμα συγκεντρώνει 15 επιλογές.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-53",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η αξιολόγηση της αθλητικής συμμετοχής — Ποια διατύπωση αποδίδει σωστά αν η επιλογή «Αθλητές» συγκεντρώνει απόλυτη πλειοψηφία στο Γ;",
+      "answerSnapshot": "Τον ρόλο των αθλητών επέλεξαν 14 από τα 30 άτομα· δεν υπερβαίνουν το ήμισυ.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-55",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Ο σχεδιασμός μιας διαδρομής — Ποια διατύπωση διακρίνει την προτίμηση για την επιλογή «Διαδρομή Α» από την τεκμηρίωση της ασφάλειάς της;",
+      "answerSnapshot": "Τη διαδρομή Α επέλεξαν 13 από τα 30 άτομα· χρειάζονται χωριστά στοιχεία για την ασφάλεια.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-57",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η ετικέτα και το διαφημιστικό μήνυμα — Ποια διατύπωση αποδίδει σωστά την επιλογή «Σύνθημα» και την επιλογή εξέτασης και των δύο στοιχείων στο Γ;",
+      "answerSnapshot": "Μόνο το σύνθημα επέλεξαν 5 από τα 30 άτομα· και τα δύο στοιχεία επέλεξαν 9.",
+      "independentReview": false
+    },
+    {
+      "id": "crit-59",
+      "group": "DATA",
+      "section": "Τρόποι πειθούς · Α. Επίκληση στη λογική · 5. Σημασία και αξιολόγηση των τεκμηρίων",
+      "primaryUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexa_07.html",
+      "status": "supplementary_anchor_added",
+      "note": "Η αξιολόγηση τεκμηρίων στηρίζει τον περιορισμό των συμπερασμάτων στα δεδομένα· η ενότητα πινάκων και σχεδιαγραμμάτων προσθέτει ειδικότερη στήριξη, όχι πηγή των υποθετικών αριθμών.",
+      "additional": [
+        {
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexi_06.html",
+          "section": "Πίνακες και σχεδιαγράμματα",
+          "evidence": "official HTML text retrieved in 6E4e"
+        }
+      ],
+      "promptSnapshot": "Η ενημέρωση για τη σχολική δράση υγείας — Ποιος σχολιασμός των δεδομένων του Γ είναι κατάλληλος για την επιλογή «Αναζήτηση αρχικής πηγής»;",
+      "answerSnapshot": "Την αναζήτηση της αρχικής πηγής επέλεξαν 12 από τα 30 άτομα· μετρήθηκε προτίμηση, όχι επίδοση.",
+      "independentReview": false
+    }
+  ]
+}
