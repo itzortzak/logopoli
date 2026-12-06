@@ -155,7 +155,22 @@ assert.deepEqual([1,2,3].map(l=>[...map5c.entries()].filter(([id,q])=>(previousL
 assert.deepEqual([1,2,3].map(l=>[...map5c.values()].filter(q=>q.level===l).length),difficulty5st2.distribution.after);
 assert.equal(difficulty5st2.distractors.length,20);
 assert.equal(new Set(difficulty5st2.distractors.map(e=>e.replacement)).size,20);
-for(const e of difficulty5st2.distractors){const q=map5c.get(e.id);assert(q.options.includes(e.replacement));assert(!q.options.includes(e.previous));assert.notEqual(q.answer,e.replacement);assert(revised.review095.reasons[e.id].some(x=>x.startsWith('v1.0-rc.1 / Παραπλανητές 5ΣΤ2:')));}
+const supersessions6g1=JSON.parse(readFileSync(new URL('../docs/review-stage6g1-supersessions.json',import.meta.url),'utf8')).rows;
+const supersessionById=new Map(supersessions6g1.map(e=>[e.id,e]));
+assert.equal(supersessions6g1.length,10);
+assert.equal(supersessionById.size,10);
+for(const e of difficulty5st2.distractors){
+ const q=map5c.get(e.id),s=supersessionById.get(e.id);
+ assert(!q.options.includes(e.previous),e.id);
+ assert(revised.review095.reasons[e.id].some(x=>x.startsWith('v1.0-rc.1 / Παραπλανητές 5ΣΤ2:')),e.id);
+ if(s){
+  assert.equal(s.previousReplacement,e.replacement,e.id);
+  assert(!q.options.includes(e.replacement),e.id);
+  assert(revised.review095.reasons[e.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 6: 6Γ1:')),e.id);
+  assert.equal(JSON.stringify(q.options.filter(x=>x!==q.answer)),JSON.stringify(s.currentDistractors),e.id);
+ }else{assert(q.options.includes(e.replacement),e.id);assert.notEqual(q.answer,e.replacement,e.id);}
+}
+assert(supersessions6g1.every(s=>difficulty5st2.distractors.some(e=>e.id===s.id)));
 assert.equal(new Set([...map5c.values()].map(q=>q.prompt.normalize('NFC').toLowerCase().trim())).size,1500);
 assert.equal(new Set([...map5c.values()].map(q=>q.why.normalize('NFC').toLowerCase().trim())).size,1500);
 assert.equal([...map5c.values()].filter(flagged5c).length,0);
