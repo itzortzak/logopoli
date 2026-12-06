@@ -4567,4 +4567,48 @@ const stage8A3Reasons={
 };
 for(const [id,patch] of Object.entries(stage8A3Patches)){review095.patches[id]={...review095.patches[id],...patch};review095.reasons[id]=[...(review095.reasons[id]||[]),'v1.0-rc.1 / Στάδιο 8Α3: '+stage8A3Reasons[id]];}
 
+
+/* Stage 8B1: calibrated provisional cognitive demand; historical levels remain in the ledgers. */
+const stage8B1Patches={
+  "com-12": {
+    "level": 2
+  },
+  "com-75": {
+    "level": 1
+  },
+  "desc-94": {
+    "level": 2
+  },
+  "par-43": {
+    "level": 2
+  },
+  "par-35": {
+    "level": 2
+  },
+  "news-14": {
+    "level": 2
+  },
+  "news-15": {
+    "level": 2
+  },
+  "crit-13": {
+    "level": 2
+  },
+  "read-12": {
+    "level": 2
+  }
+};
+const stage8B1Reasons={
+  "com-12": "Συσχέτιση ρητής προτροπής με συγκεκριμένη οπτική πράξη. Απαιτεί τοπική ερμηνεία, όχι σύνθεση ανεξάρτητων τεκμηρίων.",
+  "com-75": "Η τελική απόφαση αναφέρεται ρητά στο Α· δεν απαιτείται συναγωγή κοινού επικοινωνιακού σκοπού.",
+  "desc-94": "Εφαρμογή της διάκρισης παρατήρησης και αξιολόγησης σε ένα σαφώς δηλωμένο γνώρισμα.",
+  "par-43": "Αναγνώριση δύο τρόπων ανάπτυξης βάσει των ρητών δεικτών «επειδή» και «Για παράδειγμα», όχι σύνθεση νέας παραγράφου.",
+  "par-35": "Εφαρμογή κριτηρίου συνοχής μέσω της αναφοράς «τα οφέλη αυτά» και της εισαγωγής νέου θέματος.",
+  "news-14": "Εντοπισμός ελλείποντος σκέλους και επιλογή τοπικής αναθεώρησης, όχι αυτοτελής αξιολόγηση της τεκμηρίωσης άρθρου.",
+  "news-15": "Εφαρμογή του κριτηρίου κάλυψης δύο ρητών ζητουμένων σε δοσμένα διαγράμματα, όχι παραγωγή σχεδίου.",
+  "crit-13": "Διάκριση ατομικής θέσης από την ανακοίνωση μέσω ρητού γλωσσικού δείκτη· δεν αξιολογείται η επάρκεια αποδείξεων.",
+  "read-12": "Τοπική ερμηνεία της εναντιωματικής σχέσης σε μία περίοδο, με σαφώς δηλωμένη αποδοχή και επιφύλαξη."
+};
+for(const [id,patch] of Object.entries(stage8B1Patches)){review095.patches[id]={...review095.patches[id],...patch};review095.reasons[id]=[...(review095.reasons[id]||[]),'v1.0-rc.1 / Στάδιο 8Β1: '+stage8B1Reasons[id]];}
+
 for(const [id,changes] of Object.entries(review095.patches)){const [station,i]=id.split('-');const q=modules.find(m=>m.id===station)?.items[Number(i)];if(!q)throw Error('Missing reviewed activity '+id);Object.assign(q,changes);}
