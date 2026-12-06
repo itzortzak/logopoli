@@ -237,6 +237,10 @@ const stage8aById=new Map(stage8a.changes.map(r=>[r.id,r]));
 const stage8a2ById=new Map(stage8a2.rows.map(r=>[r.id,r]));
 const stage8a3ById=new Map(stage8a3.rows.map(r=>[r.id,r]));
 const stage8b2=JSON.parse(read('docs/review-stage8b2.json'));
+const stage8b3=JSON.parse(read('docs/review-stage8b3.json'));
+const stage8b3ById=new Map(stage8b3.rows.map(r=>[r.id,r]));
+assert.equal(stage8b3ById.size,52);
+const snapshot8b=q=>({type:q.type,prompt:q.prompt,options:q.options,answer:q.answer,why:q.why,level:q.level});
 const stage8b2ById=new Map(stage8b2.rows.map(r=>[r.id,r]));
 assert.equal(stage8b2ById.size,20);
 assert.deepEqual([...stage8b2ById.keys()],stage8b1.flags.narrativeMiddleWithOptionInPrompt);
@@ -291,12 +295,22 @@ for(const [id,t] of stage7ById){
  }
  const s8b2=stage8b2ById.get(id);
  if(s8b2){
-  assert.equal(JSON.stringify(expected),JSON.stringify(s8b2.before),id);
+  assert.equal(JSON.stringify(snapshot8b(expected)),JSON.stringify(s8b2.before),id);
   assert.equal(s8b2.after.type,expected.type,id);
   assert.equal(s8b2.after.level,expected.level,id);
   assert.equal(s8b2.after.options.filter(o=>o===s8b2.after.answer).length,1,id);
   assert(s8b2.note.trim()&&!s8b2.independentReview,id);
-  expected=s8b2.after;
+  expected={...expected,...s8b2.after};
+ }
+ const s8b3=stage8b3ById.get(id);
+ if(s8b3){
+  assert.equal(JSON.stringify(snapshot8b(expected)),JSON.stringify(s8b3.before),id);
+  assert.equal(s8b3.after.type,'order',id);
+  assert.equal(s8b3.after.level,expected.level,id);
+  assert.equal(s8b3.after.options.length,expected.options.length,id);
+  assert.equal(JSON.stringify([...s8b3.after.options].sort()),JSON.stringify([...s8b3.after.answer].sort()),id);
+  assert(s8b3.note.trim()&&!s8b3.independentReview,id);
+  expected={...expected,...s8b3.after};
  }
  assert.equal(JSON.stringify(activeById7.get(id)),JSON.stringify(expected),id);
  assert.equal(JSON.stringify(t.before.answer),JSON.stringify(t.after.answer),id);
@@ -308,7 +322,7 @@ for(const [id,t] of stage7ById){
 for(const r of rows){
  const a=align6e4.get(r.id);
  const edit7=stage7ById.get(r.id);
- if(a){assert(r.prompt===(stage8b2ById.get(r.id)?.after.prompt??(edit7?edit7.after.prompt:a.promptSnapshot))&&r.specificSection===a.section&&r.specificSourceUrl===a.primaryUrl,r.id);assert.equal(JSON.stringify(activeAnswerById.get(r.id)),JSON.stringify(stage8b2ById.get(r.id)?.after.answer??(edit7?edit7.after.answer:a.answerSnapshot)),r.id);assert(!a.independentReview&&a.note.trim(),r.id);}
+ if(a){assert(r.prompt===(stage8b3ById.get(r.id)?.after.prompt??stage8b2ById.get(r.id)?.after.prompt??(edit7?edit7.after.prompt:a.promptSnapshot))&&r.specificSection===a.section&&r.specificSourceUrl===a.primaryUrl,r.id);assert.equal(JSON.stringify(activeAnswerById.get(r.id)),JSON.stringify(stage8b3ById.get(r.id)?.after.answer??stage8b2ById.get(r.id)?.after.answer??(edit7?edit7.after.answer:a.answerSnapshot)),r.id);assert(!a.independentReview&&a.note.trim(),r.id);}
  r.stage7Status=edit7?.status||'pending';r.stage7Note=edit7?.note||'';
  assert(a,r.id);
  r.alignment6e4=a?.status||'pending';r.alignment6e4Note=a?.note||'';r.alignment6e4Additional=a?.additional.map(e=>e.section+' — '+e.url)||[];

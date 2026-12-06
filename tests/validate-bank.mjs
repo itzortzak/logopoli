@@ -285,3 +285,10 @@ const snap8b2=q=>({type:q.type,prompt:q.prompt,options:q.options,answer:q.answer
 for(const r of narrative8b2.rows){const q=map5c.get(r.id);assert(q&&q.caseId===r.caseId&&q.context.includes(bank094.cases[r.caseId].context),r.id);assert.equal(JSON.stringify(snap8b2(q)),JSON.stringify(r.after),r.id);assert.equal(q.level,r.before.level,r.id);assert.equal(q.type,'choice',r.id);assert.equal(q.options.length,3,r.id);assert.equal(q.options.filter(x=>x===q.answer).length,1,r.id);assert(!q.options.some(o=>norm8b2(q.prompt).includes(norm8b2(o))),r.id);assert(!flagged5c(q),r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Β2:')),r.id);}
 assert.equal(new Set(narrative8b2.rows.map(r=>r.caseId)).size,20);
 console.log('Stage 8B2: 20 narrative questions redesigned; all case links and levels retained.');
+
+/* Stage 8B3: exact coverage of the order activities and stable metadata. */
+const order8b3=JSON.parse(readFileSync(new URL('../docs/review-stage8b3.json',import.meta.url),'utf8'));
+assert.equal(order8b3.rows.length,52);
+assert.deepEqual(order8b3.rows.map(r=>r.id),[...map5c].filter(([,q])=>q.type==='order').map(([id])=>id));
+for(const r of order8b3.rows){const q=map5c.get(r.id);assert.equal(JSON.stringify(snap8b2(q)),JSON.stringify(r.after),r.id);assert.equal(q.caseId??null,r.caseId,r.id);assert.equal(q.level,r.before.level,r.id);assert.equal(q.options.length,r.before.options.length,r.id);assert.equal(new Set(q.options.map(norm8b2)).size,q.options.length,r.id);assert.equal(JSON.stringify([...q.options].sort()),JSON.stringify([...q.answer].sort()),r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Β3:')),r.id);}
+console.log('Stage 8B3: all 52 order activities redesigned; identifiers, levels and option counts retained.');
