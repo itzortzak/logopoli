@@ -136,11 +136,37 @@ assert.equal(new Set([...map5c.values()].map(q=>q.why.normalize('NFC').toLowerCa
 assert.equal([...map5c.values()].filter(flagged5c).length,0);
 console.log('Terminology 5E: 32 documented revisions.');
 
+/* Stage 8B1 is a subsequent provisional calibration, not a rewrite of the 5ST history. */
+const difficulty8b1=JSON.parse(readFileSync(new URL('../docs/review-stage8b1.json',import.meta.url),'utf8'));
+const difficulty8b1ById=new Map(difficulty8b1.rows.map(e=>[e.id,e]));
+assert.equal(difficulty8b1ById.size,difficulty8b1.rows.length);
+assert.equal(difficulty8b1.coverage.length,1500);
+assert.equal(new Set(difficulty8b1.coverage.map(e=>e.id)).size,1500);
+const levelBefore8b1=(id,q)=>difficulty8b1ById.get(id)?.beforeLevel??q.level;
+for(const e of difficulty8b1.rows){
+ const q=map5c.get(e.id);
+ assert(q&&e.beforeLevel!==e.afterLevel&&[1,2,3].includes(e.afterLevel),e.id);
+ assert.equal(q.level,e.afterLevel,e.id);
+ assert.equal(q.prompt,e.prompt,e.id);
+ assert.equal(JSON.stringify(q.answer),JSON.stringify(e.answer),e.id);
+ assert(e.note.trim(),e.id);
+ assert(revised.review095.reasons[e.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Β1:')),e.id);
+}
+for(const e of difficulty8b1.coverage){
+ const q=map5c.get(e.id);
+ assert(q&&q.level===e.level&&levelBefore8b1(e.id,q)===e.previousLevel,e.id);
+ assert.equal(q.type,e.type,e.id);
+ assert.equal(!!(q.context||q.packet),e.context,e.id);
+}
+assert.deepEqual([1,2,3].map(l=>[...map5c.entries()].filter(([id,q])=>levelBefore8b1(id,q)===l).length),difficulty8b1.distribution.before);
+assert.deepEqual([1,2,3].map(l=>[...map5c.values()].filter(q=>q.level===l).length),difficulty8b1.distribution.after);
+console.log('Stage 8B1: historical level reconciliation and active calibration verified.');
+
 const difficulty5st1=JSON.parse(readFileSync(new URL('../docs/review-horizontal-5st1.json',import.meta.url),'utf8'));
 assert.equal(difficulty5st1.rows.length,875);
 assert.equal(new Set([...difficulty5st1.rows.map(x=>x.id),...difficulty5st1.notReviewed]).size,1500);
 assert.equal(difficulty5st1.changes.length,479);
-for(const entry of difficulty5st1.rows){assert(oldIds.has(entry.id));assert([1,2,3].includes(entry.level));assert.equal(map5c.get(entry.id).level,entry.level);if(entry.previous!==entry.level)assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Διαβάθμιση 5ΣΤ1:')));}
+for(const entry of difficulty5st1.rows){assert(oldIds.has(entry.id));assert([1,2,3].includes(entry.level));assert.equal(levelBefore8b1(entry.id,map5c.get(entry.id)),entry.level);if(entry.previous!==entry.level)assert(revised.review095.reasons[entry.id].some(x=>x.startsWith('v1.0-rc.1 / Διαβάθμιση 5ΣΤ1:')));}
 // The intermediate distribution is reconstructed in the 5ST2 validation below.
 console.log('Difficulty 5ST1: 875 provisional reviews; 479 level revisions.');
 
@@ -149,10 +175,10 @@ assert.equal(difficulty5st2.rows.length,625);
 assert.deepEqual(difficulty5st2.rows.map(x=>x.id).sort(),difficulty5st1.notReviewed.slice().sort());
 assert.equal(new Set([...difficulty5st1.rows,...difficulty5st2.rows].map(x=>x.id)).size,1500);
 assert.equal(difficulty5st2.changes.length,197);
-for(const e of difficulty5st2.rows){assert.equal(map5c.get(e.id).level,e.level);if(e.previous!==e.level)assert(revised.review095.reasons[e.id].some(x=>x.startsWith('v1.0-rc.1 / Διαβάθμιση 5ΣΤ2:')));}
+for(const e of difficulty5st2.rows){assert.equal(levelBefore8b1(e.id,map5c.get(e.id)),e.level);if(e.previous!==e.level)assert(revised.review095.reasons[e.id].some(x=>x.startsWith('v1.0-rc.1 / Διαβάθμιση 5ΣΤ2:')));}
 const previousLevels5st2=new Map(difficulty5st2.rows.map(e=>[e.id,e.previous]));
-assert.deepEqual([1,2,3].map(l=>[...map5c.entries()].filter(([id,q])=>(previousLevels5st2.get(id)??q.level)===l).length),difficulty5st1.distribution.after);
-assert.deepEqual([1,2,3].map(l=>[...map5c.values()].filter(q=>q.level===l).length),difficulty5st2.distribution.after);
+assert.deepEqual([1,2,3].map(l=>[...map5c.entries()].filter(([id,q])=>(previousLevels5st2.get(id)??levelBefore8b1(id,q))===l).length),difficulty5st1.distribution.after);
+assert.deepEqual([1,2,3].map(l=>[...map5c.entries()].filter(([id,q])=>levelBefore8b1(id,q)===l).length),difficulty5st2.distribution.after);
 assert.equal(difficulty5st2.distractors.length,20);
 assert.equal(new Set(difficulty5st2.distractors.map(e=>e.replacement)).size,20);
 const supersessions6g1=JSON.parse(readFileSync(new URL('../docs/review-stage6g1-supersessions.json',import.meta.url),'utf8')).rows;
