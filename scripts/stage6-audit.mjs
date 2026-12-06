@@ -104,5 +104,23 @@ for(const entry of review6g3){
 }
 const review6g3ById=new Map(review6g3.map(r=>[r.id,r.status]));
 for(const row of output)row.review6g3=review6g3ById.get(row.id)||null;
-const report={scope:'Automated checks and targeted AI-assisted editorial interventions; flags are review leads, not proof of errors; no independent expert validation.',summary:{total:rows.length,stations:modules.length,folders:Object.keys(packetById).length,choice:rows.filter(r=>r.q.type==='choice').length,order:rows.filter(r=>r.q.type==='order').length,levels,patchedIds:Object.keys(review095.patches).length,failures:failures.length,repeatedGroups:repeated.length,repeatedRows:repeatedIds.size,flags,stage6TargetedIds:output.filter(r=>r.stage6Change).length,numericRegressionChecks:tests.length,review6g1Coverage:review6g1.length,review6g1Revisions:review6g1.filter(r=>r.status==='revised').length,review6g2Coverage:review6g2.length,review6g2Revisions:review6g2.filter(r=>r.status==='revised').length,review6g3Coverage:review6g3.length,review6g3Revisions:review6g3.filter(r=>r.status==='revised').length,review6gCoverage:review6g1.length+review6g2.length+review6g3.length,independentlyVerified:0},stationSummary,repeated,rows:output};
+const review6g4=JSON.parse(read('docs/review-stage6g4.json')).rows;
+assert.equal(review6g4.length,75);
+assert.equal(new Set(review6g4.map(r=>r.id)).size,75);
+assert.equal(review6g4.filter(r=>r.status==='revised').length,32);
+for(const [group,count] of Object.entries({var:10,par:10,coh:35,sum:18,the:2}))assert.equal(review6g4.filter(r=>r.group===group).length,count);
+for(const entry of review6g4){
+ assert(byId.has(entry.id)&&entry.reason.trim(),entry.id);
+ assert(['revised','retained_preliminary'].includes(entry.status),entry.id);
+ assert(!review6g1ById.has(entry.id)&&!review6g2ById.has(entry.id)&&!review6g3ById.has(entry.id),entry.id);
+ if(entry.status==='revised')assert(review095.reasons[entry.id]?.some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 6: 6Γ4:')),entry.id);
+ const q=byId.get(entry.id);
+ if(entry.group==='var')assert(q.type==='choice'&&q.options.length===2,entry.id);
+ if(entry.group==='the')assert(q.prompt.includes('διατηρεί πιστά')&&q.options.length===4,entry.id);
+}
+const review6g4ById=new Map(review6g4.map(r=>[r.id,r.status]));
+const cumulative6g=[...review6g1,...review6g2,...review6g3,...review6g4];
+assert.equal(new Set(cumulative6g.map(r=>r.id)).size,258);
+for(const row of output)row.review6g4=review6g4ById.get(row.id)||null;
+const report={scope:'Automated checks and targeted AI-assisted editorial interventions; flags are review leads, not proof of errors; no independent expert validation.',summary:{total:rows.length,stations:modules.length,folders:Object.keys(packetById).length,choice:rows.filter(r=>r.q.type==='choice').length,order:rows.filter(r=>r.q.type==='order').length,levels,patchedIds:Object.keys(review095.patches).length,failures:failures.length,repeatedGroups:repeated.length,repeatedRows:repeatedIds.size,flags,stage6TargetedIds:output.filter(r=>r.stage6Change).length,numericRegressionChecks:tests.length,review6g1Coverage:review6g1.length,review6g1Revisions:review6g1.filter(r=>r.status==='revised').length,review6g2Coverage:review6g2.length,review6g2Revisions:review6g2.filter(r=>r.status==='revised').length,review6g3Coverage:review6g3.length,review6g3Revisions:review6g3.filter(r=>r.status==='revised').length,review6g4Coverage:review6g4.length,review6g4Revisions:review6g4.filter(r=>r.status==='revised').length,review6gCoverage:cumulative6g.length,review6gRevisions:cumulative6g.filter(r=>r.status==='revised').length,independentlyVerified:0},stationSummary,repeated,rows:output};
 mkdirSync(new URL('dist/',root),{recursive:true});writeFileSync(new URL('dist/Logopoli_v1.0-rc.1_stage6-audit.json',root),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report.summary,null,2));
