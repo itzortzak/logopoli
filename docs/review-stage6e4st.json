@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-06",
+  "summary": {
+    "rows": 40,
+    "lexicalAnchorConfirmed": 37,
+    "orthographyAttestedIndirect": 1,
+    "ethicsAnchorConfirmed": 2,
+    "independentlyVerified": 0,
+    "editorialFlags": [
+      "edit-175",
+      "edit-184"
+    ],
+    "method": "Lexicographic evidence in indexed dictionary excerpts; direct URL opens were blocked for many older dictionary pages. ESIEA official text opened in full. No new printed pages established."
+  },
+  "rows": [
+    {
+      "id": "edit-0",
+      "lemma": "συμμετέχω",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CF%83%CF%85%CE%BC%CE%BC%CE%B5%CF%84%CE%AD%CF%87%CF%89",
+      "note": "ΛΚΝ: παρατίθεται ακριβώς ο τύπος συμμετείχαν σε παράδειγμα.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια πρόταση έχει σωστή ορθογραφία;",
+      "answerSnapshot": "Οι μαθητές συμμετείχαν στη συζήτηση.",
+      "independentReview": false
+    },
+    {
+      "id": "edit-4",
+      "lemma": "συμμετοχή",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CF%83%CF%85%CE%BC%CE%BC%CE%B5%CF%84%CE%BF%CF%87%CE%AE",
+      "note": "ΛΚΝ: λήμμα με διπλό μ.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια λέξη είναι ορθογραφικά σωστή;",
+      "answerSnapshot": "συμμετοχή",
+      "independentReview": false
+    },
+    {
+      "id": "edit-28",
+      "lemma": "υπευθυνότητα",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%25%CF%8C%CF%84%CE%B7%CF%84%CE%B1&page=53",
+      "note": "ΛΚΝ: λήμμα και ορισμός της ιδιότητας του υπεύθυνου.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια φράση έχει ορθή γραφή του ουσιαστικού;",
+      "answerSnapshot": "η υπευθυνότητα",
+      "independentReview": false
+    },
+    {
+      "id": "edit-29",
+      "lemma": "συνείδηση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%83%CF%85%CE%BD%CE%B5%CE%AF%CE%B4%CE%B7%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα και ηθική σημασία.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια είναι η καθιερωμένη γραφή του ουσιαστικού που δηλώνει, μεταξύ άλλων, την επίγνωση και την ηθική αποτίμηση των πράξεών μας;",
+      "answerSnapshot": "η συνείδηση",
+      "independentReview": false
+    },
+    {
+      "id": "edit-30",
+      "lemma": "επιρροή",
+      "url": "https://christikolexiko.academyofathens.gr/index.php?catid=2&id=2&option=com_content&pageS=8&simas_pedio=3f9492c1bec41470bee25e9423e19cb192983033c1ab9ed23f8f2e856905cca2&view=article",
+      "note": "Χρηστικό Λεξικό: λήμμα, σημασία επίδρασης, διπλό ρ.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια είναι η ορθή γραφή της λέξης που σημαίνει επίδραση;",
+      "answerSnapshot": "η επιρροή",
+      "independentReview": false
+    },
+    {
+      "id": "edit-31",
+      "lemma": "συγγνώμη",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%83%CF%85%CE%B3%CE%B3%CE%BD%CF%8E%CE%BC%CE%B7",
+      "note": "ΛΚΝ: κύριος τύπος συγγνώμη, καταγράφεται επίσης ο προφορικός τύπος συγνώμη· ο τελευταίος δεν εμφανίζεται ως παραπλανητής.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια είναι η ορθή γραφή της λέξης που δηλώνει αίτημα συγχώρησης;",
+      "answerSnapshot": "η συγγνώμη",
+      "independentReview": false
+    },
+    {
+      "id": "edit-32",
+      "lemma": "συνεννοούμαι",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2354/Orthografiko-Lexiko_D-E-ST-Dimotikou_html-apli/index_18.html",
+      "note": "Σχολικό Ορθογραφικό Λεξικό: καταγράφεται ο αόριστος συνεννοήθηκα· το γ΄ πληθυντικό σχηματίζεται κανονικά. ΛΚΝ: επιβεβαιώνει το λήμμα.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια πρόταση έχει ορθή γραφή του ρήματος;",
+      "answerSnapshot": "Οι μαθητές συνεννοήθηκαν για την εργασία.",
+      "independentReview": false
+    },
+    {
+      "id": "edit-33",
+      "lemma": "αλληλεγγύη",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CE%B1%CE%BB%CE%BB%CE%B7%CE%BB%CE%B5%CE%B3%CE%B3%CF%8D%CE%B7",
+      "note": "ΛΚΝ: λήμμα με διπλό λ και γ.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια φράση έχει ορθή γραφή;",
+      "answerSnapshot": "η αλληλεγγύη των μελών",
+      "independentReview": false
+    },
+    {
+      "id": "edit-34",
+      "lemma": "ανεξάρτητος",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%22%CE%B1%CE%BD%CE%B5%CE%BE%CE%AC%CF%81%CF%84%CE%B7%CF%84%CE%BF%CF%82+-%CE%B7+-%CE%BF%22",
+      "note": "ΛΚΝ: λήμμα και σημασία μη εξάρτησης.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια είναι η ορθή γραφή του επιθέτου που δηλώνει ότι κάποιος δεν εξαρτάται από άλλον;",
+      "answerSnapshot": "ανεξάρτητος",
+      "independentReview": false
+    },
+    {
+      "id": "edit-35",
+      "lemma": "αναβάλλω",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B1%CE%BD%CE%B1%CE%B2%CE%AC%CE%BB%CE%BB%CF%89",
+      "note": "ΛΚΝ: παθητικός αόριστος αναβλήθηκα· αναβλήθηκε είναι ο κανονικός τύπος γ΄ ενικού.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια διατύπωση έχει ορθή γραφή της λέξης;",
+      "answerSnapshot": "Η επίσκεψη αναβλήθηκε.",
+      "independentReview": false
+    },
+    {
+      "id": "edit-36",
+      "lemma": "παρεξήγηση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%80%CE%B1%CF%81%CE%B5%CE%BE%CE%AE%CE%B3%CE%B7%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα και σημασία παρανόησης.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή είναι ορθή για το ουσιαστικό που δηλώνει εσφαλμένη κατανόηση του μηνύματος;",
+      "answerSnapshot": "παρεξήγηση του μηνύματος",
+      "independentReview": false
+    },
+    {
+      "id": "edit-37",
+      "lemma": "επικοινωνία",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%AF%CE%B1",
+      "note": "ΛΚΝ: λήμμα και σημασία ανταλλαγής μηνυμάτων.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια είναι η καθιερωμένη γραφή του ουσιαστικού που δηλώνει την ανταλλαγή μηνυμάτων;",
+      "answerSnapshot": "επικοινωνία",
+      "independentReview": false
+    },
+    {
+      "id": "edit-62",
+      "lemma": "κατ’ ιδίαν",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%22%CE%AF%CE%B4%CE%B9%CE%BF%CF%82+%CE%B9%CE%B4%CE%AF%CE%B1+%CE%AF%CE%B4%CE%B9%CE%BF%22",
+      "note": "ΛΚΝ, λήμμα ίδιος: καταγράφεται η στερεότυπη φράση. Η απόστροφος και το διάστημα διακρίνουν τις επιλογές· ισοδύναμα τυπογραφικά σημεία δεν αντιμετωπίζονται ως διαφορετική ορθογραφία.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια πρόταση γράφει ορθά τη στερεότυπη έκφραση που σημαίνει «ιδιαιτέρως, χωρίς άλλους παρόντες»;",
+      "answerSnapshot": "Η συνάντηση θα γίνει κατ’ ιδίαν.",
+      "independentReview": false
+    },
+    {
+      "id": "edit-73",
+      "lemma": "εύρημα",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B5%CF%8D%CF%81%CE%B7%CE%BC%CE%B1",
+      "note": "ΛΚΝ: λήμμα και παράδειγμα ευρήματα σε έρευνα.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Τα … της έρευνας παρουσιάστηκαν στην τάξη». Ποια γραφή είναι ορθή;",
+      "answerSnapshot": "ευρήματα",
+      "independentReview": false
+    },
+    {
+      "id": "edit-74",
+      "lemma": "συντήρηση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%83%CF%85%CE%BD%CF%84%CE%AE%CF%81%CE%B7%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα, μεταξύ άλλων συντήρηση μνημείων.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η … του κτηρίου απαιτεί προσοχή». Ποια γραφή είναι ορθή;",
+      "answerSnapshot": "συντήρηση",
+      "independentReview": false
+    },
+    {
+      "id": "edit-75",
+      "lemma": "διασταύρωση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B4%CE%B9%CE%B1%CF%83%CF%84%CE%B1%CF%8D%CF%81%CF%89%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα και σημασία επαλήθευσης πληροφοριών.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η … των πηγών είναι απαραίτητη». Ποια γραφή είναι ορθή;",
+      "answerSnapshot": "διασταύρωση",
+      "independentReview": false
+    },
+    {
+      "id": "edit-76",
+      "lemma": "ανακριβής",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B1%CE%BD%CE%B1%CE%BA%CF%81%CE%B9%CE%B2%CE%AE%CF%82",
+      "note": "ΛΚΝ: λήμμα ανακριβής -ής -ές.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η … πληροφορία προκαλεί σύγχυση». Ποια γραφή είναι ορθή;",
+      "answerSnapshot": "ανακριβής",
+      "independentReview": false
+    },
+    {
+      "id": "edit-77",
+      "lemma": "ευαισθησία",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B5%CF%85%CE%B1%CE%B9%CF%83%CE%B8%CE%B7%CF%83%CE%AF%CE%B1",
+      "note": "ΛΚΝ: λήμμα και μεταφορικές σημασίες.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η ομάδα έδειξε … απέναντι στους νέους επισκέπτες». Ποια γραφή είναι ορθή;",
+      "answerSnapshot": "ευαισθησία",
+      "independentReview": false
+    },
+    {
+      "id": "edit-78",
+      "lemma": "σύνθεση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%83%CF%8D%CE%BD%CE%B8%CE%B5%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα· συνδυασμός απόψεων.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η … των διαφορετικών απόψεων απαιτεί χρόνο». Ποια γραφή είναι ορθή;",
+      "answerSnapshot": "σύνθεση",
+      "independentReview": false
+    },
+    {
+      "id": "edit-79",
+      "lemma": "αναφορά",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B1%CE%BD%CE%B1%CF%86%CE%BF%CF%81%CE%B1",
+      "note": "ΛΚΝ: λήμμα· παράθεση ή μνεία.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η ομιλία περιείχε μια σύντομη … στο ιστορικό του έργου». Ποια γραφή είναι ορθή;",
+      "answerSnapshot": "αναφορά",
+      "independentReview": false
+    },
+    {
+      "id": "edit-109",
+      "lemma": "εγκαίρως",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%95&start=100",
+      "note": "ΛΚΝ: εγκαίρως και έγκαιρα. Το έγκαιρα δεν αποτελεί παραπλανητή.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η συνάντηση έγινε …». Ποια γραφή του επιρρήματος είναι ορθή;",
+      "answerSnapshot": "εγκαίρως",
+      "independentReview": false
+    },
+    {
+      "id": "edit-110",
+      "lemma": "διεξοδικός, διεξοδικά",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/search.html?lq=%CE%B4%CE%B9&page=150&sin=all&start=1050",
+      "note": "ΛΚΝ: λήμμα διεξοδικός και υπόλημμα διεξοδικά.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η ομιλήτρια μίλησε … για την πρόταση». Ποια γραφή δηλώνει πλήρη και αναλυτική ανάπτυξη;",
+      "answerSnapshot": "διεξοδικά",
+      "independentReview": false
+    },
+    {
+      "id": "edit-113",
+      "lemma": "συνεισφορά",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/search.html?dl=%CE%9F24&start=660",
+      "note": "ΛΚΝ: λήμμα συνεισφορά.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η … των μαθητών ενίσχυσε τη δράση». Ποια γραφή είναι ορθή;",
+      "answerSnapshot": "συνεισφορά",
+      "independentReview": false
+    },
+    {
+      "id": "edit-115",
+      "lemma": "ταξινόμηση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%84%CE%B1%CE%BE%CE%B9%CE%BD%CF%8C%CE%BC%CE%B7%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα και κατάταξη σε κατηγορίες.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η … των λέξεων με βάση τη σημασία τους βοηθά τη μελέτη». Ποια γραφή είναι ορθή;",
+      "answerSnapshot": "ταξινόμηση",
+      "independentReview": false
+    },
+    {
+      "id": "edit-116",
+      "lemma": "εκδοχή",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B5%CE%BA%CE%B4%CE%BF%CF%87%CE%AE",
+      "note": "ΛΚΝ: λήμμα, διαφορετική παρουσίαση ή ερμηνεία.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "«Η νέα … του κειμένου είναι πιο σαφής». Ποια γραφή είναι ορθή;",
+      "answerSnapshot": "εκδοχή",
+      "independentReview": false
+    },
+    {
+      "id": "edit-133",
+      "lemma": "επικοινωνιακός",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CE%B5%CF%80%CE%AF&page=13&start=180",
+      "note": "ΛΚΝ: λήμμα επικοινωνιακός -ή -ό, από το οποίο προκύπτει το θηλυκό.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή δηλώνει την ικανότητα συνεννόησης μεταξύ ανθρώπων;",
+      "answerSnapshot": "επικοινωνιακή ικανότητα",
+      "independentReview": false
+    },
+    {
+      "id": "edit-173",
+      "lemma": "εναλλακτικός",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B5%CE%BD%CE%B1%CE%BB%CE%BB%CE%B1%CE%BA%CF%84%CE%B9%CE%BA%CF%8C%CF%82",
+      "note": "ΛΚΝ: λήμμα και θηλυκός τύπος σε παράδειγμα.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια είναι η ορθή γραφή του θηλυκού επιθέτου στη φράση «… λύση»;",
+      "answerSnapshot": "εναλλακτική",
+      "independentReview": false
+    },
+    {
+      "id": "edit-174",
+      "lemma": "διαφωνία",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/search.html?dq=&lq=%CE%B4%CE%B9%CE%B1%CF%86%CF%89%CE%BD%CE%AF%CE%B1",
+      "note": "ΛΚΝ: λήμμα και σημασία διαφοράς απόψεων.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή είναι ορθή για το ουσιαστικό που δηλώνει διαφορά απόψεων;",
+      "answerSnapshot": "διαφωνία",
+      "independentReview": false
+    },
+    {
+      "id": "edit-175",
+      "lemma": "επεξεργασία",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&loptall=true&lq=%CE%B4%CE%B5%CE%B4%CE%BF%CE%BC%CE%B5%CE%BD%CF%89%CE%BD",
+      "note": "ΛΚΝ: λήμμα· διαπιστώθηκε κυκλική εκφώνηση, η οποία περιέχει ήδη την εξεταζόμενη λέξη. Απαιτείται αναδιατύπωση σε επόμενο κύκλο.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή δηλώνει την επεξεργασία ενός σχεδίου;",
+      "answerSnapshot": "επεξεργασία",
+      "independentReview": false
+    },
+    {
+      "id": "edit-176",
+      "lemma": "τεκμηρίωση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%84%CE%B5%CE%BA%CE%BC%CE%B7%CF%81%CE%AF%CF%89%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα, συγκέντρωση και χρήση τεκμηρίων.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή δηλώνει αναφορά σε αποδεικτικά στοιχεία;",
+      "answerSnapshot": "τεκμηρίωση",
+      "independentReview": false
+    },
+    {
+      "id": "edit-177",
+      "lemma": "επίτευξη",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B5%CF%80%CE%B9%CF%84%CE%B5%CF%85%CE%BE%CE%B7",
+      "note": "ΛΚΝ: λήμμα και πραγματοποίηση στόχων.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή είναι ορθή για το ουσιαστικό που δηλώνει την πραγματοποίηση ενός στόχου;",
+      "answerSnapshot": "επίτευξη",
+      "independentReview": false
+    },
+    {
+      "id": "edit-178",
+      "lemma": "αξιολόγηση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/search.html?lq=%CE%B1%CE%BE%CE%B9%CE%BF%CE%BB%CF%8C%CE%B3%CE%B7%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα και εκτίμηση βάσει κριτηρίων.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή αποδίδει το ουσιαστικό που δηλώνει εκτίμηση της αξίας;",
+      "answerSnapshot": "αξιολόγηση",
+      "independentReview": false
+    },
+    {
+      "id": "edit-179",
+      "lemma": "προσβασιμότητα",
+      "url": "https://christikolexiko.academyofathens.gr/index.php?catid=2&id=2&option=com_content&pageS=836&view=article",
+      "note": "Χρηστικό Λεξικό: λήμμα και δυνατότητα πρόσβασης.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή δηλώνει τη δυνατότητα πρόσβασης;",
+      "answerSnapshot": "προσβασιμότητα",
+      "independentReview": false
+    },
+    {
+      "id": "edit-180",
+      "lemma": "κατανόηση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%BA%CE%B1%CF%84%CE%B1%CE%BD%CF%8C%CE%B7%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα και κατανόηση εννοιών.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή είναι ορθή για το ουσιαστικό που δηλώνει την ενέργεια του «κατανοώ»;",
+      "answerSnapshot": "κατανόηση",
+      "independentReview": false
+    },
+    {
+      "id": "edit-181",
+      "lemma": "διερεύνηση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B4%CE%B9%CE%B5%CF%81%CE%B5%CF%8D%CE%BD%CE%B7%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα και λεπτομερής εξέταση ζητήματος.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή δηλώνει τη μελέτη ενός ζητήματος;",
+      "answerSnapshot": "διερεύνηση",
+      "independentReview": false
+    },
+    {
+      "id": "edit-182",
+      "lemma": "δημοσίευση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%AF%CE%B5%CF%85%CF%83%CE%B7",
+      "note": "ΛΚΝ: λήμμα και δημόσια γνωστοποίηση.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή δηλώνει τη δημοσίευση κειμένου;",
+      "answerSnapshot": "δημοσίευση",
+      "independentReview": false
+    },
+    {
+      "id": "edit-183",
+      "lemma": "αποκλεισμός",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?dq=&lq=%CE%91%CF%80%CF%8C&page=22",
+      "note": "ΛΚΝ: λήμμα και σχέση με αποκλείω.",
+      "status": "lexical_anchor_confirmed",
+      "promptSnapshot": "Ποια γραφή δηλώνει την ενέργεια του «αποκλείω»;",
+      "answerSnapshot": "αποκλεισμός",
+      "independentReview": false
+    },
+    {
+      "id": "edit-184",
+      "lemma": "διαπίστωση",
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CE%B1%CE%BD%CE%B1%CE%B3%CE%BD%CF%8E%CF%81%CE%B9%CF%83%CE%B7",
+      "note": "ΛΚΝ: ο τύπος διαπίστωση απαντά στο λήμμα αναγνώριση· ορθογραφική μαρτυρία, όχι άμεσο λήμμα. Το Χρηστικό Λεξικό στο λήμμα διαπιστώνω επιβεβαιώνει τη σημασία εξακρίβωσης ύστερα από έλεγχο. Η εκφώνηση χρειάζεται ειδικότερη διατύπωση.",
+      "status": "orthography_attested_indirect",
+      "promptSnapshot": "Ποια γραφή δηλώνει την αναγνώριση ενός γεγονότος;",
+      "answerSnapshot": "διαπίστωση",
+      "independentReview": false
+    },
+    {
+      "id": "news-26",
+      "lemma": null,
+      "url": "https://www.esiea.gr/kodikas-deontologias/arxes-deontologias-dimosiografikoy/",
+      "note": "Άρθρο 2β/δ και 7β: σεβασμός προσωπικότητας και προστασία ανηλίκων· η σάτιρα υπόκειται σε αρχές δεοντολογίας. Η μετατόπιση σε γενική σχολική συνήθεια είναι παιδαγωγική εφαρμογή.",
+      "status": "ethics_anchor_confirmed",
+      "promptSnapshot": "Το σκίτσο της σχολικής εφημερίδας — Ποια αναθεώρηση υπηρετεί τον στόχο της ομάδας;",
+      "answerSnapshot": "να μεταφερθεί το αστείο από συγκεκριμένο μαθητή σε γενική σχολική κατάσταση",
+      "independentReview": false
+    },
+    {
+      "id": "news-33",
+      "lemma": null,
+      "url": "https://www.esiea.gr/kodikas-deontologias/arxes-deontologias-dimosiografikoy/",
+      "note": "Άρθρο 2β/δ: προστασία ιδιωτικής ζωής και ανηλίκων· η γενικευμένη αναφορά στο περιστατικό χωρίς ιδιωτικές λεπτομέρειες αποτελεί παιδαγωγική εφαρμογή.",
+      "status": "ethics_anchor_confirmed",
+      "promptSnapshot": "Η ατάκα που παρεξηγήθηκε — Ποια διατύπωση είναι καταλληλότερη σε σχολικό άρθρο που αξιοποιεί το περιστατικό χωρίς να εκθέτει τη φίλη;",
+      "answerSnapshot": "Ένα αστείο για καθυστέρηση μπορεί να παρεξηγηθεί όταν δεν γνωρίζουμε την περίσταση.",
+      "independentReview": false
+    }
+  ]
+}
