@@ -1573,4 +1573,27 @@ const stage6G4Reasons={
 };
 for(const [id,patch] of Object.entries(stage6G4Patches)){review095.patches[id]={...review095.patches[id],...patch};review095.reasons[id]=[...(review095.reasons[id]||[]),'v1.0-rc.1 / Στάδιο 6: '+stage6G4Reasons[id]];}
 
+/* Stage 6D: visual evidence accuracy */
+const stage6DPatches={
+  "crit-19": {
+    "answer": "Το τρίτο, όπου διατυπώνεται ένα όριο και ο συνομιλητής το αποδέχεται λεκτικά.",
+    "options": [
+      "Το τρίτο, όπου διατυπώνεται ένα όριο και ο συνομιλητής το αποδέχεται λεκτικά.",
+      "Το πρώτο, όπου η φράση εισάγει το πλαίσιο της σχολικής πρόβας.",
+      "Το δεύτερο, όπου η απρόσμενη αναφορά στο φεγγάρι προκαλεί την κωμική ανατροπή.",
+      "Και τα τρία εξίσου, επειδή κάθε καρέ αποδεικνύει τη διακοπή του αστείου."
+    ],
+    "why": "Στο τρίτο καρέ οι φράσεις «Ας σταματήσουμε εδώ» και «Εντάξει» αποδίδουν το αίτημα και τη λεκτική αποδοχή του. Το σκίτσο δεν δείχνει μεταγενέστερη συμπεριφορά. Η σύνδεση με το Β αφορά την αναγνώριση και τον σεβασμό των ορίων."
+  },
+  "desc-13": {
+    "prompt": "Στη δεύτερη υποθετική αφίσα του οπτικού τεκμηρίου Γ, ποιο στοιχείο προβάλλεται εντονότερα;",
+    "why": "Στη δεξιά αφίσα του Γ, το «20%» έχει μεγαλύτερο μέγεθος γραμμάτων από τα υπόλοιπα λεκτικά στοιχεία. Η οπτική έμφαση δεν τεκμηριώνει την ποιότητα ή την αναγκαιότητα του προϊόντος."
+  }
+};
+const stage6DReasons={
+  "crit-19": "6Δ2: διάκριση λεκτικής αποδοχής ορίου από μη απεικονιζόμενη μεταγενέστερη συμπεριφορά.",
+  "desc-13": "6Δ2: σαφής αναφορά στη δεύτερη αφίσα του Γ αντί του χωριστού κειμένου Β."
+};
+for(const [id,patch] of Object.entries(stage6DPatches)){review095.patches[id]={...review095.patches[id],...patch};review095.reasons[id]=[...(review095.reasons[id]||[]),'v1.0-rc.1 / Στάδιο 6: '+stage6DReasons[id]];}
+
 for(const [id,changes] of Object.entries(review095.patches)){const [station,i]=id.split('-');const q=modules.find(m=>m.id===station)?.items[Number(i)];if(!q)throw Error('Missing reviewed activity '+id);Object.assign(q,changes);}
