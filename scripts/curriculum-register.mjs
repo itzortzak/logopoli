@@ -227,13 +227,42 @@ assert(modules.find(m=>m.id==='lex').items.every((q,i)=>stage7ById.has('lex-'+i)
 assert(modules.find(m=>m.id==='edit').items.every((q,i)=>stage7ById.has('edit-'+i)));
 
 const activeById7=new Map(modules.flatMap(m=>m.items.map((q,i)=>[m.id+'-'+i,q])));
+
+/* Preserve Stage 7 historical snapshots; apply documented Stage 8 changes in sequence. */
+const stage8a=JSON.parse(read('docs/review-stage8a.json'));
+const stage8a2=JSON.parse(read('docs/review-stage8a2.json'));
+const stage8aById=new Map(stage8a.changes.map(r=>[r.id,r]));
+const stage8a2ById=new Map(stage8a2.rows.map(r=>[r.id,r]));
+assert.equal(stage8aById.size,stage8a.changes.length);
+assert.equal(stage8a2ById.size,stage8a2.rows.length);
+for(const id of [...stage8aById.keys(),...stage8a2ById.keys()])assert(stage7ById.has(id),id);
+
 assert.equal(stage7aById.size,82);
 assert.equal(stage7a.rows.filter(r=>r.status==='revised').length,14);
 assert.equal(stage7a.rows.filter(r=>r.status==='retained_after_internal_read').length,68);
 for(const [id,t] of stage7ById){
  const historical=align6e4.get(id);
  assert(historical&&historical.promptSnapshot===t.before.prompt&&JSON.stringify(historical.answerSnapshot)===JSON.stringify(t.before.answer),id);
- assert.equal(JSON.stringify(activeById7.get(id)),JSON.stringify(t.after),id);
+ let expected=t.after;
+ const s8a=stage8aById.get(id);
+ if(s8a){
+  assert.equal(JSON.stringify(expected.options),JSON.stringify(s8a.previous),id);
+  assert.equal(expected.answer,s8a.answer,id);
+  assert.equal(s8a.current.length,expected.options.length,id);
+  assert.equal(s8a.current.filter(o=>o===expected.answer).length,1,id);
+  assert(s8a.reason.trim(),id);
+  expected={...expected,options:s8a.current};
+ }
+ const s8a2=stage8a2ById.get(id);
+ if(s8a2){
+  assert.equal(JSON.stringify(expected),JSON.stringify(s8a2.before),id);
+  assert.equal(JSON.stringify({...expected,options:s8a2.after.options,why:s8a2.after.why}),JSON.stringify(s8a2.after),id);
+  assert.equal(s8a2.after.options.length,expected.options.length,id);
+  assert.equal(s8a2.after.options.filter(o=>o===expected.answer).length,1,id);
+  assert(s8a2.note.trim(),id);
+  expected=s8a2.after;
+ }
+ assert.equal(JSON.stringify(activeById7.get(id)),JSON.stringify(expected),id);
  assert.equal(JSON.stringify(t.before.answer),JSON.stringify(t.after.answer),id);
  assert.equal(t.before.level,t.after.level,id);
  assert.equal(t.status==='revised',JSON.stringify(t.before)!==JSON.stringify(t.after),id);
