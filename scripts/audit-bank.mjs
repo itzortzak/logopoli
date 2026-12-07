@@ -6,7 +6,7 @@ const {modules,review095}=runInNewContext(data+'\n;({modules,review095})');
 const rows=modules.flatMap(m=>m.items.map((q,i)=>({id:m.id+'-'+i,m,q})));
 const norm=t=>t.normalize('NFC').toLowerCase().replace(/[\p{P}\p{S}]/gu,' ').replace(/\s+/g,' ').trim();
 const groups=new Map();
-for(const {q,id} of rows){const key=norm(q.caseId?q.prompt.split(' — ').slice(1).join(' — '):q.prompt);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(id)}
+for(const {q,id} of rows){const key=norm(q.caseId&&q.prompt.includes(' — ')?q.prompt.split(' — ').slice(1).join(' — '):q.prompt);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(id)}
 const repeated=new Set([...groups.values()].filter(x=>x.length>1).flat());
 const csv=v=>'"'+String(v??'').replaceAll('"','""')+'"';
 const columns=['Κωδικός','Σταθμός','Επίπεδο (ενδεικτικό)','Τύπος','Κατάσταση ελέγχου','Ενδείξεις προς αξιολόγηση','Εκφώνηση','Καταχωρισμένη λύση','Επιλογές','Αιτιολόγηση','Θεματική αντιστοίχιση','Καταγεγραμμένες αλλαγές'];
