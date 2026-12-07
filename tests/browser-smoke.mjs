@@ -191,12 +191,31 @@ try{
  assert.equal(exhibits,36);
  await p.setViewportSize({width:390,height:844});
  results.push('6D5: 36 folder exhibits at 320px, semantic tables and SVG text bounds');
+ // 8D5b: inspect actual text bounds relative to adjacent chart bars, not just the viewBox.
+ const checkChartLabels=async(svg,id)=>{if(!['nutrition','leisure','sport'].includes(id))return;const gaps=await svg.evaluate(el=>[...el.querySelectorAll('text[x="18"]')].map(e=>260-e.getBBox().x-e.getBBox().width));assert(gaps.length>=3,id);assert(gaps.every(g=>g>=6),id+' label overlaps bar: '+gaps);};
+ for(const {id} of [...visualPackets,...visualCases]){
+  await p.evaluate(id=>openPacket(id),id);
+  const fig=p.locator('.packetfigure'),svg=fig.locator('svg'),fit=fig.locator('.visual-fit input');
+  await checkChartLabels(svg,id);await fit.check();
+  assert(await svg.evaluate(el=>el.getBoundingClientRect().width<=el.parentElement.clientWidth+2),id+' complete mobile overview');
+  await svg.screenshot({path:resolve(root,'dist/browser/'+engine+'-'+id+'-8d5-overview.png')});
+  await fit.uncheck();await checkReadableSvg(svg,id);await close();
+ }
+ results.push('8D5b: mobile full-graphic overview toggle and chart label clearance');
+ // Capture both mission illustrations using their actual render functions.
+ for(const id of ['mission-desc-art','route-museum-art']){
+  await p.evaluate(id=>show('Έλεγχος οπτικού τεκμηρίου',id==='mission-desc-art'?missionVisual({def:missions.desc,r:0,passed:false},missions.desc.rounds[0]):routeArtwork()),id);
+  const fig=p.locator(id==='mission-desc-art'?'.artframe':'.route-art'),svg=fig.locator('svg');
+  await checkSvgText(svg,id);assert(await svg.evaluate(el=>el.getBoundingClientRect().width>0&&el.getBoundingClientRect().width<=el.parentElement.clientWidth+2),id);
+  await fig.screenshot({path:resolve(root,'dist/browser/'+engine+'-'+id+'-8d5-mobile.png')});await close();
+ }
+ results.push('8D5b: two supplemental mission illustrations rendered');
  // 8D5: capture the complete graphics at desktop size and verify the keyboard-scroll region.
  await p.setViewportSize({width:1024,height:900});
  for(const {id} of [...visualPackets,...visualCases]){
   await p.evaluate(id=>openPacket(id),id);
   const fig=p.locator('.packetfigure'),svg=fig.locator('svg');
-  await checkSvgText(svg,id);await checkReadableSvg(svg,id);
+  await checkSvgText(svg,id);await checkReadableSvg(svg,id);await checkChartLabels(svg,id);
   assert(await svg.evaluate(el=>el.parentElement.scrollWidth<=el.parentElement.clientWidth+2),id+' full desktop graphic');
   await fig.screenshot({path:resolve(root,'dist/browser/'+engine+'-'+id+'-8d5-desktop.png')});
   await close();
