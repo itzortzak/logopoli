@@ -245,6 +245,9 @@ const stage8g2b=JSON.parse(read('docs/review-stage8g2b.json'));
 const stage8g2c=JSON.parse(read('docs/review-stage8g2c.json'));
 const stage8g2d=JSON.parse(read('docs/review-stage8g2d.json'));
 const stage8g2e=JSON.parse(read('docs/review-stage8g2e.json'));
+const stage8g2f=JSON.parse(read('docs/review-stage8g2f.json'));
+const stage8g2fById=new Map(stage8g2f.rows.map(r=>[r.id,r]));
+assert.equal(stage8g2fById.size,280);
 const stage8g2eById=new Map(stage8g2e.rows.map(r=>[r.id,r]));
 assert.equal(stage8g2eById.size,250);
 const stage8g2dById=new Map(stage8g2d.rows.map(r=>[r.id,r]));
@@ -389,6 +392,15 @@ for(const [id,t] of stage7ById){
   assert.equal(s8g2e.status==='revised',s8g2e.before!==s8g2e.after,id);
   assert(s8g2e.note.trim()&&!s8g2e.independentReview,id);
   expected={...expected,why:s8g2e.after};
+ }
+ const s8g2f=stage8g2fById.get(id);
+ if(s8g2f){
+  assert.equal(expected.why,s8g2f.before,id);
+  assert.equal(expected.prompt,s8g2f.prompt,id);
+  assert.equal(JSON.stringify(expected.answer),JSON.stringify(s8g2f.answer),id);
+  assert.equal(s8g2f.status==='revised',s8g2f.before!==s8g2f.after,id);
+  assert(s8g2f.note.trim()&&!s8g2f.independentReview,id);
+  expected={...expected,why:s8g2f.after};
  }
  assert.equal(JSON.stringify(activeById7.get(id)),JSON.stringify(expected),id);
  assert.equal(JSON.stringify(t.before.answer),JSON.stringify(t.after.answer),id);
