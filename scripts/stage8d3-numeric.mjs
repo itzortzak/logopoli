@@ -94,7 +94,7 @@ for(const [id,n] of Object.entries(originals)){
  const cells=n.labels.map((label,i)=>{const val=n.values[i],y=id==='nutrition'?56+i*60:53+i*(id==='leisure'?47:60);
   assert(svg.includes('>'+esc(label)+'</text>'),id);
   assert(svg.includes('>'+val+(id==='leisure'?'΄':'')+'</text>'),id);
-  const widths=[...svg.matchAll(new RegExp('<rect x="218" y="'+y+'" width="([0-9.]+)" height="32"','g'))].map(m=>Number(m[1]));
+  const widths=[...svg.matchAll(new RegExp('<rect x="260" y="'+y+'" width="([0-9.]+)" height="32"','g'))].map(m=>Number(m[1]));
   assert.equal(widths.length,2,id);assert.equal(widths[0],290,id);assert(Math.abs(widths[1]-val/stat.maximum*290)<1e-9,id);
   return {label,value:val,barWidth:widths[1],relativeToMaximum:val/stat.maximum};
  });
