@@ -299,6 +299,8 @@ const feedback8g2a=JSON.parse(readFileSync(new URL('../docs/review-stage8g2a.jso
 const feedback8g2aById=new Map(feedback8g2a.rows.map(r=>[r.id,r]));
 const feedback8g2b=JSON.parse(readFileSync(new URL('../docs/review-stage8g2b.json',import.meta.url),'utf8'));
 const feedback8g2bById=new Map(feedback8g2b.rows.map(r=>[r.id,r]));
+const feedback8g2c=JSON.parse(readFileSync(new URL('../docs/review-stage8g2c.json',import.meta.url),'utf8'));
+const feedback8g2cById=new Map(feedback8g2c.rows.map(r=>[r.id,r]));
 const words8g1a=s=>s.trim().split(/\s+/).length;
 assert.equal(feedback8g1a.rows.length,134);
 assert.deepEqual(feedback8g1a.rows.map(r=>r.id),difficulty8b1.flags.shortFeedbackAtMostSixWords.filter(id=>/^(lex|edit)-/.test(id)));
@@ -311,7 +313,7 @@ console.log('Stage 8G1a: 134 contextual explanations; historical remainder 104.'
 const feedback8g1b=JSON.parse(readFileSync(new URL('../docs/review-stage8g1b.json',import.meta.url),'utf8'));
 assert.equal(feedback8g1b.rows.length,104);
 assert.deepEqual(feedback8g1b.rows.map(r=>r.id),feedback8g1a.remaining);
-for(const r of feedback8g1b.rows){assert.equal(feedback8g2bById.get(r.id)?.before??map5c.get(r.id).why,r.after,r.id);assert(words8g1a(r.before)<=6&&words8g1a(r.after)>6,r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Γ1β:')),r.id);}
+for(const r of feedback8g1b.rows){assert.equal(feedback8g2bById.get(r.id)?.before??feedback8g2cById.get(r.id)?.before??map5c.get(r.id).why,r.after,r.id);assert(words8g1a(r.before)<=6&&words8g1a(r.after)>6,r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Γ1β:')),r.id);}
 assert.equal(new Set([...feedback8g1a.rows,...feedback8g1b.rows].map(r=>r.id)).size,238);
 assert.deepEqual([...map5c].filter(([,q])=>words8g1a(q.why)<=6).map(([id])=>id),feedback8g1b.remaining);
 assert.equal(feedback8g1b.remaining.length,0);
@@ -331,3 +333,11 @@ assert.equal(feedback8g2b.rows.filter(r=>r.status==='revised').length,82);
 for(const r of feedback8g2b.rows){const q=map5c.get(r.id);assert.equal(q.why,r.after,r.id);assert.equal(q.prompt,r.prompt,r.id);assert.equal(JSON.stringify(q.answer),JSON.stringify(r.answer),r.id);assert.equal(r.status==='revised',r.before!==r.after,r.id);if(r.status==='revised')assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Γ2β:')),r.id);}
 assert.equal(new Set([...feedback8g2a.rows,...feedback8g2b.rows].map(r=>r.id)).size,400);
 console.log('Stage 8G2b: 200 variation and communication activities internally reviewed; 82 feedback revisions.');
+
+/* Stage 8G2c: dialogue and description feedback. */
+assert.equal(feedback8g2cById.size,180);
+assert.deepEqual(feedback8g2c.rows.map(r=>r.id),[...map5c.keys()].filter(id=>/^(dia|desc)-/.test(id)));
+assert.equal(feedback8g2c.rows.filter(r=>r.status==='revised').length,58);
+for(const r of feedback8g2c.rows){const q=map5c.get(r.id);assert.equal(q.why,r.after,r.id);assert.equal(q.prompt,r.prompt,r.id);assert.equal(JSON.stringify(q.answer),JSON.stringify(r.answer),r.id);assert.equal(r.status==='revised',r.before!==r.after,r.id);if(r.status==='revised')assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Γ2γ:')),r.id);}
+assert.equal(new Set([...feedback8g2a.rows,...feedback8g2b.rows,...feedback8g2c.rows].map(r=>r.id)).size,580);
+console.log('Stage 8G2c: 180 dialogue and description activities internally reviewed; 58 feedback revisions.');
