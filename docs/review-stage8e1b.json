@@ -1,0 +1,1819 @@
+{
+  "date": "2026-12-07",
+  "scope": "Internal semantic recheck of changed prompt/answer pairs; prior source mapping, not independent review.",
+  "summary": {
+    "total": 127,
+    "retained": 122,
+    "refined": 5,
+    "orderTasks": 52,
+    "wordingFlags": 19,
+    "independentReview": 0,
+    "stationCounts": {
+      "lex": 9,
+      "var": 8,
+      "com": 12,
+      "dia": 8,
+      "desc": 8,
+      "nar": 20,
+      "par": 34,
+      "coh": 0,
+      "edit": 20,
+      "read": 1,
+      "sum": 0,
+      "the": 1,
+      "news": 5,
+      "crit": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "lex-1",
+      "status": "mapping_retained_internal",
+      "prompt": "«Η ανακοίνωση ήταν σαφής». Ποιο επίθετο δηλώνει την αντίθετη ιδιότητα ως προς την κατανόηση του νοήματος;",
+      "answer": "ασαφής",
+      "section": "Α΄.2 Αντώνυμα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αντίθεση σαφούς και ασαφούς ως προς την κατανόηση.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "lex-6",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια λέξη συμπληρώνει τη φράση «Το σατιρικό κείμενο είναι ιδιαίτερα … απέναντι στην υποκρισία», όταν εννοείται ότι ασκεί οξεία και καυστική κριτική;",
+      "answer": "δηκτικό",
+      "section": "Α΄.6 Ορισμός",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Συμπλήρωση βάσει σημασιολογικού ορισμού του δηκτικού.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "lex-25",
+      "status": "mapping_retained_internal",
+      "prompt": "«Η μαθήτρια επέδειξε επιμονή κατά την εργασία της». Ποια φράση περιγράφει πλησιέστερα τη συμπεριφορά της;",
+      "answer": "συνέχισε παρά τις δυσκολίες",
+      "section": "Α΄.1 Συνώνυμα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Συμφραστική παράφραση της επιμονής, όχι απαραίτητα μονολεκτική συνωνυμία.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "lex-43",
+      "status": "mapping_retained_internal",
+      "prompt": "«Ο φυσικός πόρος είναι άφθονος στην περιοχή». Ποιο επίθετο δηλώνει την αντίθετη ιδιότητα ως προς τη διαθέσιμη ποσότητα;",
+      "answer": "σπάνιος",
+      "section": "Α΄.2 Αντώνυμα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αντίθεση επάρκειας και σπανιότητας φυσικού πόρου.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "lex-89",
+      "status": "mapping_retained_internal",
+      "prompt": "«Η εφαρμογή της απόφασης ήταν σταδιακή». Ποια φράση δηλώνει εφαρμογή χωρίς διαδοχικά στάδια;",
+      "answer": "άμεση και ολοκληρωμένη",
+      "section": "Α΄.2 Αντώνυμα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αντίθεση σταδιακής και άμεσης ολοκληρωμένης εφαρμογής.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "lex-107",
+      "status": "mapping_retained_internal",
+      "prompt": "«Η έκθεση απέκτησε … χαρακτήρα»: οι επισκέπτες μπορούσαν να αλληλεπιδρούν με τα εκθέματα. Ποιο επίθετο ταιριάζει;",
+      "answer": "διαδραστικό",
+      "section": "Α΄.6 Ορισμός",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναγνώριση επιθέτου από τον ορισμό της αλληλεπίδρασης.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "lex-123",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια λέξη ταιριάζει στο «Η … του κτηρίου πραγματοποιήθηκε με σεβασμό στα παλαιά στοιχεία», όταν εννοείται η επαναφορά του όσο γίνεται πλησιέστερα στην αρχική μορφή του;",
+      "answer": "αποκατάσταση",
+      "section": "Α΄.6 Ορισμός",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναγνώριση του όρου αποκατάσταση από τη σημασία του.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "lex-157",
+      "status": "mapping_retained_internal",
+      "prompt": "«Η πληροφορία δημοσιοποιήθηκε». Ποια επιλογή περιγράφει την αντίθετη κατάσταση ως προς τη δημόσια γνωστοποίηση της πληροφορίας;",
+      "answer": "κρατήθηκε μυστική",
+      "section": "Α΄.2 Αντώνυμα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αντίθετη κατάσταση προς τη δημόσια γνωστοποίηση.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "lex-180",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια λέξη δηλώνει έργο αναφοράς που καταγράφει λέξεις και παρέχει πληροφορίες για τις σημασίες τους;",
+      "answer": "λεξικό",
+      "section": "Α΄.6 Ορισμός",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναγνώριση του λεξικού από τον λειτουργικό ορισμό του.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "var-0",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια διατύπωση περιλαμβάνει ειδικό λεξιλόγιο της ιατρικής;",
+      "answer": "Η διάγνωση επιβεβαιώθηκε με ακτινογραφία.",
+      "section": "VI. Ειδικές γλώσσες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_6.html",
+      "note": "Εντοπισμός ιατρικής ορολογίας.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "var-12",
+      "status": "mapping_retained_internal",
+      "prompt": "Τα μέλη μιας ομάδας νέων χρησιμοποιούν μεταξύ τους εκφράσεις που δεν συνηθίζουν άλλες ηλικιακές ομάδες. Τι αναδεικνύεται;",
+      "answer": "Η κοινωνική διάσταση της γλωσσικής ποικιλίας.",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "note": "Ηλικιακή διαφοροποίηση ως κοινωνική ποικιλία.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "var-39",
+      "status": "mapping_retained_internal",
+      "prompt": "Το ενημερωτικό σημείωμα του κυλικείου — Ποια ονοματική φράση του Β δηλώνει με αφηρημένο, τυπικό τρόπο ότι οι πληροφορίες είναι διαθέσιμες;",
+      "answer": "η διαθεσιμότητα πληροφοριών",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "note": "Αφηρημένη ονοματική διατύπωση σε τυπικό σημείωμα.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "var-45",
+      "status": "mapping_retained_internal",
+      "prompt": "Διαδρομή για όλους — Ποιος όρος δηλώνει το τεχνικό χαρακτηριστικό που αφορά την ανωφέρεια ή την κατωφέρεια του μονοπατιού;",
+      "answer": "κλίση διαδρομής",
+      "section": "VI. Ειδικές γλώσσες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_6.html",
+      "note": "Ειδική σημασία της κλίσης στο πλαίσιο περιγραφής μονοπατιού.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "var-51",
+      "status": "goal_refined_internal",
+      "prompt": "Η ατάκα που παρεξηγήθηκε — Ποιο αφηρημένο ουσιαστικό του Β δηλώνει τον τρόπο με τον οποίο αντιλαμβάνεται κανείς ένα μήνυμα;",
+      "answer": "πρόσληψη",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "note": "Σημασία αφηρημένου ουσιαστικού σε συγκεκριμένο κείμενο· το ύφος λειτουργεί ως συμφραζόμενο.",
+      "topic": "Συμφραστική σημασία αφηρημένου λεξιλογίου σε τυπικό ύφος",
+      "goal": "Να εντοπίζει το αφηρημένο ουσιαστικό που αποδίδει τη σημασία της πρόσληψης μηνύματος.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "var-52",
+      "status": "goal_refined_internal",
+      "prompt": "Η ατάκα που παρεξηγήθηκε — Ποια διατύπωση μεταφέρει την ερώτηση του Μάνου σε πλάγιο λόγο με ουδέτερο αφηγηματικό ύφος;",
+      "answer": "Ο Μάνος ζήτησε να μάθει αν το σχόλιό του είχε ενοχλήσει τη φίλη του.",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "note": "Μετατροπή ευθείας ερώτησης σε πλάγια με διατήρηση του νοήματος και ουδέτερο ύφος.",
+      "topic": "Μετασχηματισμός ευθέος λόγου και ύφους",
+      "goal": "Να επιλέγει πλάγια ερώτηση που διατηρεί το περιεχόμενο της αρχικής ερώτησης σε ουδέτερο αφηγηματικό ύφος.",
+      "additional": [
+        {
+          "section": "Αφήγηση · I.6. Αφηγηματικοί τρόποι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html"
+        }
+      ],
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "var-57",
+      "status": "mapping_retained_internal",
+      "prompt": "Η αφίσα του σχολικού πρωταθλήματος — Ποια λέξη χρησιμοποιείται στο Α για την οργάνωση και τη χωροθέτηση των στοιχείων της αφίσας;",
+      "answer": "διάταξη",
+      "section": "VI. Ειδικές γλώσσες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_6.html",
+      "note": "Ειδική χρήση της λέξης διάταξη στον σχεδιασμό αφίσας.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "var-67",
+      "status": "mapping_retained_internal",
+      "prompt": "Το αίτημα για το αναγνωστήριο — Ποια διατύπωση ζητεί ευγενικά από τη διεύθυνση να εξετάσει το αίτημα, με τυπικό διοικητικό ύφος;",
+      "answer": "Παρακαλούμε να εξετάσετε τη διεύρυνση του ωραρίου του αναγνωστηρίου.",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "note": "Επιλογή ευγενικής διατύπωσης διοικητικού αιτήματος.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-7",
+      "status": "mapping_retained_internal",
+      "prompt": "Στο μήνυμα «Η συνάντηση μεταφέρεται στην Τρίτη» λείπει η ώρα και ο δέκτης δεν τη γνωρίζει ήδη. Τι χρειάζεται;",
+      "answer": "Συμπληρωματική πληροφορία για τον χρόνο.",
+      "section": "Ο λόγος · I.2α Ο προφορικός και ο γραπτός λόγος ως μέσα επικοινωνίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "note": "Εντοπισμός ελλείπουσας ώρας με βάση όσα γνωρίζει ο δέκτης.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-17",
+      "status": "mapping_retained_internal",
+      "prompt": "Με βάση το ζήτημα της αναγραφής τιμών και συστατικών, ποια διατύπωση ταιριάζει περισσότερο σε επίσημο αίτημα προς τη διεύθυνση;",
+      "answer": "Παρακαλούμε να εξετάσετε τη δυνατότητα σαφούς αναγραφής των τιμών και των συστατικών.",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "note": "Καταλληλότητα ύφους επίσημου αιτήματος.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-22",
+      "status": "mapping_retained_internal",
+      "prompt": "Η δημόσια πρόσκληση αναφέρει «την επόμενη εβδομάδα» χωρίς να προσδιορίζει την ημέρα της εκδήλωσης. Ποια αλλαγή βελτιώνει την ακρίβεια;",
+      "answer": "συγκεκριμένη ημερομηνία",
+      "section": "Ο λόγος · I.2α Ο προφορικός και ο γραπτός λόγος ως μέσα επικοινωνίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "note": "Αντικατάσταση αόριστης χρονικής αναφοράς με ημερομηνία.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-25",
+      "status": "mapping_retained_internal",
+      "prompt": "Σε αφίσα για έκθεση βιβλίου ποια επιλογή συνδέει άμεσα την εικόνα με το θέμα και τις πρακτικές πληροφορίες της πρόσκλησης;",
+      "answer": "Εικόνα ανοιχτού βιβλίου δίπλα στον τίτλο και τα στοιχεία της έκθεσης",
+      "section": "2. Κειμενογλωσσολογία",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "note": "Λειτουργική συνάφεια εικόνας, τίτλου και πρακτικών πληροφοριών.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-38",
+      "status": "goal_refined_internal",
+      "prompt": "Ο αγώνας και οι εθελοντές — Σε ποιους αναθέτει κυρίως το Β την ευθύνη να προβλέπουν διαφορετικούς τρόπους συμμετοχής;",
+      "answer": "στους διοργανωτές σχολικών αθλητικών δράσεων",
+      "section": "Ο λόγος · I.2α Ο προφορικός και ο γραπτός λόγος ως μέσα επικοινωνίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "note": "Εντοπισμός προσώπων στα οποία αποδίδεται ευθύνη, όχι αναγκαστικά του πραγματικού αποδέκτη.",
+      "topic": "Αποδέκτης προτροπής και φορέας ευθύνης",
+      "goal": "Να εντοπίζει τα πρόσωπα στα οποία το κείμενο αποδίδει την ευθύνη για συγκεκριμένη ενέργεια, χωρίς να ταυτίζει κατ’ ανάγκην τον φορέα ευθύνης με τον αποδέκτη.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-50",
+      "status": "mapping_retained_internal",
+      "prompt": "Η καταγραφή ενός τοπικού ιδιώματος — Πώς εξυπηρετεί τον σκοπό του δελτίου Α η χωριστή καταγραφή των πεδίων «Αφορμή», «Ερώτηση» και «Καταγραφή»;",
+      "answer": "Επιτρέπει να διακρίνεται η διαδικασία διερεύνησης από τις πληροφορίες που καταγράφηκαν.",
+      "section": "2. Κειμενογλωσσολογία · Είδη κειμένων",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "note": "Σύνδεση διάρθρωσης δελτίου με λειτουργία τεκμηρίωσης.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-65",
+      "status": "mapping_retained_internal",
+      "prompt": "Οι δύο χρήσεις της αυλής — Ποιος στόχος της συλλογικής διερεύνησης συνδέει την ακρόαση των δύο απόψεων με την εξέταση του σχεδιαγράμματος;",
+      "answer": "να διαμορφωθούν τεκμηριωμένες εναλλακτικές χρήσεις πριν από την τελική επιλογή",
+      "section": "2. Κειμενογλωσσολογία",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "note": "Συναγωγή κοινού σκοπού από ακρόαση και σχεδιάγραμμα.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-73",
+      "status": "mapping_retained_internal",
+      "prompt": "Η επιλογή ελεύθερης δραστηριότητας — Ποιον στόχο της συλλογικής διαδικασίας υπηρετούν η καταγραφή των προτιμήσεων και η εξέταση του εξοπλισμού στο Α;",
+      "answer": "να δοκιμαστούν εναλλακτικές δραστηριότητες πριν από μόνιμη οργάνωση",
+      "section": "2. Κειμενογλωσσολογία",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "note": "Συναγωγή δοκιμαστικού χαρακτήρα από προτιμήσεις και εξοπλισμό.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-75",
+      "status": "goal_refined_internal",
+      "prompt": "Το πρόγραμμα της μουσικής λέσχης — Ποια απόφαση προέκυψε από τη συνεννόηση και την εξέταση των δυνατοτήτων των μουσικών στο Α;",
+      "answer": "να δοκιμαστεί μικτό μουσικό πρόγραμμα με βάση τις δυνατότητες των μουσικών",
+      "section": "2. Κειμενογλωσσολογία",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "note": "Εντοπισμός έκβασης συνεννόησης, όχι απλώς αρχικού στόχου.",
+      "topic": "Έκβαση συλλογικής διαδικασίας επικοινωνίας",
+      "goal": "Να εντοπίζει την απόφαση που προκύπτει από τη συνεννόηση και την εξέταση των διαθέσιμων δυνατοτήτων.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-81",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ετικέτα και το διαφημιστικό μήνυμα — Ποιον στόχο υπηρετούν η καταγραφή των μονάδων και η σύνταξη του κοινού πίνακα στο Α;",
+      "answer": "να συγκριθούν πληροφορίες με κοινά κριτήρια",
+      "section": "2. Κειμενογλωσσολογία",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "note": "Σύνδεση κοινής μονάδας και πίνακα με συγκρισιμότητα.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-87",
+      "status": "mapping_retained_internal",
+      "prompt": "Το εργαστήριο επαναχρησιμοποίησης υφασμάτων — Ποιον πρακτικό στόχο υπηρετούν η εξέταση των φθορών και η διαλογή στο Α;",
+      "answer": "να επιλεγούν κατάλληλα υλικά ύστερα από έλεγχο",
+      "section": "2. Κειμενογλωσσολογία",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "note": "Συναγωγή πρακτικού στόχου από έλεγχο και διαλογή.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "com-97",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ερμηνεία των αποτελεσμάτων ενός αγώνα — Ποιον στόχο της διερεύνησης υπηρετεί η σύγκριση των διαδρομών και των συνθηκών των δύο διοργανώσεων στο Α;",
+      "answer": "να εξεταστεί η συγκρισιμότητα των χρόνων",
+      "section": "2. Κειμενογλωσσολογία",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_F_02.html",
+      "note": "Συναγωγή σκοπού αξιολόγησης συγκρισιμότητας των χρόνων.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "dia-2",
+      "status": "mapping_retained_internal",
+      "prompt": "Ανασύνθεσε τη συζήτηση ώστε η τελευταία παρέμβαση να ανταποκρίνεται στο εμπόδιο που προέκυψε.",
+      "answer": [
+        "Α: Προτείνω να κάνουμε τη δράση την Παρασκευή.",
+        "Β: Εκείνη την ημέρα αρκετοί συμμαθητές μας απουσιάζουν.",
+        "Α: Ας αναζητήσουμε μια ημέρα που να εξυπηρετεί και τους συμμαθητές που θα λείπουν."
+      ],
+      "section": "Ο λόγος · II. Διάλογος · 2. Προϋποθέσεις για την επιτυχία ενός διαλόγου / μιας συνομιλίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_2.html",
+      "note": "Αναδιάταξη έτοιμων παρεμβάσεων βάσει πρότασης, εμποδίου και ανταπόκρισης.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "dia-6",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια παρέμβαση ασκεί κριτική στην τεκμηρίωση της πρότασης, αντί να σχολιάζει το πρόσωπο που την υποστηρίζει;",
+      "answer": "Η πρόταση χρειάζεται στοιχεία για τον αριθμό των συμμετεχόντων.",
+      "section": "Ο λόγος · II. Διάλογος · 2. Προϋποθέσεις για την επιτυχία ενός διαλόγου / μιας συνομιλίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_2.html",
+      "note": "Διάκριση κριτικής τεκμηρίωσης από προσωπική επίθεση.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "dia-8",
+      "status": "mapping_retained_internal",
+      "prompt": "Α: «Να μη χρησιμοποιούμε κινητά στην ώρα του μαθήματος, για να μην αποσπάται η προσοχή μας». Β: «Να τα χρησιμοποιούμε μόνο όταν χρειάζονται για μια σχολική δραστηριότητα, ώστε να μην αποσπάται η προσοχή μας». Ποια φράση αποδίδει τον κοινό στόχο των δύο απόψεων;",
+      "answer": "Και οι δύο θέλουμε να περιοριστούν οι περισπασμοί στο μάθημα.",
+      "section": "Ο λόγος · II. Διάλογος · 2. Προϋποθέσεις για την επιτυχία ενός διαλόγου / μιας συνομιλίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_2.html",
+      "note": "Αναγνώριση κοινού στόχου πίσω από διαφορετικές προτάσεις.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "dia-15",
+      "status": "mapping_retained_internal",
+      "prompt": "Στον διάλογο του κειμένου Β, ποια επιφύλαξη διατυπώνει ο Μάριος;",
+      "answer": "Θέλει να γνωρίζει και το κόστος των επιλογών.",
+      "section": "Ο λόγος · II. Διάλογος · 2. Προϋποθέσεις για την επιτυχία ενός διαλόγου / μιας συνομιλίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_2.html",
+      "note": "Εντοπισμός της επιφύλαξης για το κόστος.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "dia-24",
+      "status": "mapping_retained_internal",
+      "prompt": "Μια αρκετά μεγάλη αίθουσα επιτρέπει τη δημιουργία δύο ζωνών με κατάλληλη ηχομόνωση. Ποια φράση διατυπώνει πρόταση συμβιβασμού ανάμεσα στην ανάγκη ησυχίας και στη συζήτηση;",
+      "answer": "Ας χωρίσουμε την αίθουσα σε χώρο μελέτης και χώρο συζήτησης.",
+      "section": "Ο λόγος · II. Διάλογος · 2. Προϋποθέσεις για την επιτυχία ενός διαλόγου / μιας συνομιλίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_2.html",
+      "note": "Επιλογή συμβιβασμού υπό τις ρητές χωρικές προϋποθέσεις.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "dia-46",
+      "status": "mapping_retained_internal",
+      "prompt": "Η παλιά επιστολή — Ποια μέθοδο προτείνει η μητέρα για να κατανοήσουν την επίσημη προσφώνηση προς συγγενή;",
+      "answer": "σύγκριση με άλλα κείμενα της ίδιας εποχής",
+      "section": "Ο λόγος · II. Διάλογος · 2. Προϋποθέσεις για την επιτυχία ενός διαλόγου / μιας συνομιλίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_2.html",
+      "note": "Εντοπισμός μεθόδου σύγκρισης που προτείνεται στον διάλογο.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "dia-66",
+      "status": "mapping_retained_internal",
+      "prompt": "Η αξιολόγηση της αθλητικής συμμετοχής — Ποια απόδοση διατηρεί τον συμπληρωματικό χαρακτήρα της πρότασης της Αριάδνης;",
+      "answer": "Ο Λεωνίδας προτείνει μόνο χρόνους νικητών· η Αριάδνη ζητά αναφορά και στους εθελοντές.",
+      "section": "Ο λόγος · II. Διάλογος · 2. Προϋποθέσεις για την επιτυχία ενός διαλόγου / μιας συνομιλίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_2.html",
+      "note": "Διάκριση συμπληρωματικής εισήγησης από αντικρουόμενη θέση.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "dia-70",
+      "status": "mapping_retained_internal",
+      "prompt": "Το ένδυμα και η έκθεση — Ποια διατύπωση διακρίνει την ερμηνευτική υπόθεση της Δάφνης από την πρόταση του Ηλία για πρόσθετη τεκμηρίωση;",
+      "answer": "Η Δάφνη προτείνει χαρακτηρισμό βάσει φωτογραφίας· ο Ηλίας ζητά συνεξέταση της λεζάντας.",
+      "section": "Ο λόγος · II. Διάλογος · 2. Προϋποθέσεις για την επιτυχία ενός διαλόγου / μιας συνομιλίας",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_2.html",
+      "note": "Διάκριση ερμηνευτικής υπόθεσης και πρότασης πρόσθετου ελέγχου.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "desc-2",
+      "status": "mapping_retained_internal",
+      "prompt": "Σύνθεσε την περιγραφή της πλατείας με πορεία από το σύνολο στο συγκεκριμένο σημείο και την εντύπωση του παρατηρητή.",
+      "answer": [
+        "Η πλατεία ανοίγεται ανάμεσα στα χαμηλά κτήρια της γειτονιάς.",
+        "Ένα μικρό συντριβάνι καταλαμβάνει το κέντρο της.",
+        "Πέτρινα καθίσματα σχηματίζουν κύκλο γύρω από τη λεκάνη του νερού.",
+        "Η εικόνα του νερού και των καθισμάτων μού μεταδίδει αίσθημα ηρεμίας."
+      ],
+      "section": "Περιγραφή · I.1α. Η επιλογή και η παράθεση / οργάνωση των λεπτομερειών",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_1.html",
+      "note": "Αναδιάταξη προτάσεων από γενική θέαση σε λεπτομέρεια και εντύπωση.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "desc-11",
+      "status": "mapping_retained_internal",
+      "prompt": "Σε κείμενο για κατάλογο έκθεσης, ποια διατύπωση δηλώνει χωριστά το ορατό γνώρισμα του πίνακα και την προσωπική εντύπωση του συντάκτη;",
+      "answer": "Στο βάθος φαίνεται σκοτεινός ουρανός, που μου δημιουργεί την εντύπωση απειλής.",
+      "section": "Περιγραφή · II.3. Περιγραφή ζωγραφικού πίνακα ή άλλου έργου τέχνης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_2.html",
+      "note": "Διάκριση παρατηρήσιμου γνωρίσματος και προσωπικού σχολίου στο έργο τέχνης.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "desc-13",
+      "status": "mapping_retained_internal",
+      "prompt": "Στη δεύτερη (δεξιά) υποθετική αφίσα του οπτικού τεκμηρίου Γ, ποιο στοιχείο προβάλλεται εντονότερα με το μέγεθος των γραμμάτων;",
+      "answer": "Το ποσοστό της έκπτωσης",
+      "section": "Περιγραφή · I.1α. Η επιλογή και η παράθεση / οργάνωση των λεπτομερειών",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_1.html",
+      "note": "Εντοπισμός οπτικής έμφασης από το μέγεθος της γραφής.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "desc-43",
+      "status": "mapping_retained_internal",
+      "prompt": "Η συνταγή και οι οδηγίες — Ποια δύο ονοματικά σύνολα του Α δηλώνουν, μέσω των επιθέτων τους, υλικό κατασκευής;",
+      "answer": "ξύλινο τραπέζι και μεταλλικό μπολ",
+      "section": "Περιγραφή · I.2α. Η επιλογή των κατάλληλων λέξεων/φράσεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_1.html",
+      "note": "Εντοπισμός επιθέτων που δηλώνουν υλικό.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "desc-54",
+      "status": "mapping_retained_internal",
+      "prompt": "Το χρονογράφημα της τάξης — Ποιο αντικείμενο βρίσκεται στην άκρη του θρανίου της γελοιογραφίας, σύμφωνα με το Α;",
+      "answer": "μια γόμα",
+      "section": "Περιγραφή · II.1. Περιγραφή ενός χώρου/κτιρίου",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_2.html",
+      "note": "Εντοπισμός αντικειμένου βάσει χωρικής σχέσης σε λεκτική περιγραφή γελοιογραφίας.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "desc-72",
+      "status": "mapping_retained_internal",
+      "prompt": "Η οικογενειακή αλληλογραφία — Ποια διατύπωση συνδυάζει το δηλωμένο χρώμα του φακέλου και την κατακόρυφη θέση του, χωρίς να προσθέτει υπόθεση για τη φθορά του;",
+      "answer": "Ο μπλε φάκελος βρισκόταν στο κάτω ράφι.",
+      "section": "Περιγραφή · I.2α. Η επιλογή των κατάλληλων λέξεων/φράσεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_1.html",
+      "note": "Συνδυασμός χρώματος και θέσης χωρίς ατεκμηρίωτη υπόθεση.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "desc-81",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ετικέτα και το διαφημιστικό μήνυμα — Ποια περιγραφή αποδίδει τη διάταξη των στοιχείων στη μία από τις δύο υποθετικές συσκευασίες που περιγράφεται αναλυτικά στο Α;",
+      "answer": "μεγάλο σύνθημα στην πρόσοψη και μικρός πίνακας στην πίσω όψη",
+      "section": "Περιγραφή · I.1α. Η επιλογή και η παράθεση / οργάνωση των λεπτομερειών",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_1.html",
+      "note": "Ακριβής απόδοση της χωροθέτησης στοιχείων συσκευασίας.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "desc-82",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ετικέτα και το διαφημιστικό μήνυμα — Ποιο ζεύγος επιθέτων του Α δηλώνει τη διαφορά μεγέθους του συνθήματος και του πίνακα πληροφοριών;",
+      "answer": "«μεγάλο» — «μικρό»",
+      "section": "Περιγραφή · I.1α. Η επιλογή και η παράθεση / οργάνωση των λεπτομερειών",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexc_1.html",
+      "note": "Αναγνώριση επιθέτων που δηλώνουν συγκριτική κλίμακα.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-1",
+      "status": "mapping_retained_internal",
+      "prompt": "Ανασύνθεσε το περιστατικό μιας σχολικής επίσκεψης με βάση τις προϋποθέσεις και τα αποτελέσματα των ενεργειών.",
+      "answer": [
+        "Επιβιβαστήκαμε στο λεωφορείο έξω από το σχολείο.",
+        "Ο οδηγός μάς αποβίβασε στην είσοδο του μουσείου, όπου μας περίμενε η ξεναγός.",
+        "Η ξεναγός μάς οδήγησε στις αίθουσες και μας παρουσίασε τα εκθέματα.",
+        "Έχοντας ολοκληρώσει την ξενάγηση, επιβιβαστήκαμε στο λεωφορείο της επιστροφής."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Αναδιάταξη γεγονότων μέσω προϋποθέσεων και αποτελεσμάτων.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-13",
+      "status": "mapping_retained_internal",
+      "prompt": "Αποκατάστησε τη σειρά του περιστατικού, με βάση όσα γνωρίζει και κάνει ο αφηγητής σε κάθε στιγμή.",
+      "answer": [
+        "Φτάνοντας στην είσοδο του μουσείου, διαπίστωσα ότι έλειπε το εισιτήριό μου.",
+        "Η υπάλληλος βρήκε την κράτησή μου στον κατάλογο και μου έδωσε νέο εισιτήριο.",
+        "Με το νέο εισιτήριο πέρασα τον έλεγχο και συνάντησα την ομάδα μέσα στο μουσείο."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Αναδιάταξη με βάση τη γνώση και τις διαδοχικές ενέργειες του αφηγητή.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-16",
+      "status": "mapping_retained_internal",
+      "prompt": "Στο Α, ποιο περιστατικό και ποια αντίδραση του Νίκου οδηγούν στο αρχικό γέλιο της ομάδας;",
+      "answer": "Ο Νίκος μπερδεύει δύο ατάκες και κάνει αστείο.",
+      "section": "Αφήγηση · I.1. Ορισμός της αφήγησης / I.2. Αφηγηματικό περιεχόμενο και αφηγηματική πράξη",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σύνδεση περιστατικού και αντίδρασης με την έκβαση.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-27",
+      "status": "mapping_retained_internal",
+      "prompt": "«Ο Γιώργος ανησύχησε: είχε ξεχάσει τα κλειδιά». Ποια νοηματική λειτουργία έχει η πρόταση μετά την άνω και κάτω τελεία;",
+      "answer": "αιτιολόγηση της αντίδρασης του προσώπου",
+      "section": "Αφήγηση · I.1. Ορισμός της αφήγησης / I.2. Αφηγηματικό περιεχόμενο και αφηγηματική πράξη",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Εντοπισμός αιτιολόγησης της αντίδρασης· συναφής και με νοηματικές σχέσεις.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-43",
+      "status": "mapping_retained_internal",
+      "prompt": "Η συνταγή και οι οδηγίες — Ποια είναι η τελευταία πραγματοποιημένη ενέργεια της Ιωάννας που αφηγείται στην επιστολή;",
+      "answer": "διάβασε στον παππού το κείμενο",
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Διάκριση τελευταίας πραγματοποιημένης πράξης από σχεδιαζόμενες.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-66",
+      "status": "mapping_retained_internal",
+      "prompt": "Οι δύο χρήσεις της αυλής — Αποκατάστησε τη σειρά παρουσίασης των αντιδράσεων και της απόφασης στο Α.",
+      "answer": [
+        "Οι εκπρόσωποι άκουσαν το αίτημα για ήσυχη γωνιά και την ανησυχία για τον χώρο παιχνιδιού.",
+        "Η συζήτηση συνδέθηκε με την εξέταση της αποτύπωσης του προαυλίου.",
+        "Η ομάδα συμφώνησε να καταθέσει δύο δυνατότητες κατανομής, αφήνοντας ανοικτή την επιλογή."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά παρουσίασης αντιδράσεων και απόφασης.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-68",
+      "status": "mapping_retained_internal",
+      "prompt": "Η επιλογή της προσφώνησης — Ανασύνθεσε τη συνεννόηση στο Α, από τις αντικρουόμενες εισηγήσεις έως την τοποθέτηση της καλεσμένης.",
+      "answer": [
+        "Η γνωριμία της Εύης με την καλεσμένη και ο δημόσιος χαρακτήρας της εκπομπής οδήγησαν σε διαφορετικές εισηγήσεις.",
+        "Η ομάδα συμφώνησε να αναζητήσει τη γνώμη του προσώπου στο οποίο θα απευθυνόταν.",
+        "Η καλεσμένη επέλεξε επίσημη εισαγωγή και οικειότερη συνέχεια."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Αλληλουχία εισηγήσεων, διαβούλευσης και τοποθέτησης καλεσμένης.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-70",
+      "status": "mapping_retained_internal",
+      "prompt": "Η προφορική μαρτυρία του τεχνίτη — Ανασύνθεσε την πορεία της μαρτυρίας από την ακρόαση έως το υλικό για τους νεότερους αναγνώστες.",
+      "answer": [
+        "Οι μαθητές άκουσαν τον τεχνίτη να αφηγείται πώς έμαθε την τέχνη του.",
+        "Οι άγνωστοι όροι της αφήγησης καταγράφηκαν και συζητήθηκαν ως προς τη σημασία τους.",
+        "Η επεξεργασία των όρων απέκτησε τη μορφή γλωσσαρίου με τη συγκατάθεση του αφηγητή."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά επεξεργασίας της μαρτυρίας μέχρι το γλωσσάρι.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-72",
+      "status": "mapping_retained_internal",
+      "prompt": "Η οικογενειακή αλληλογραφία — Αποκατάστησε την πορεία διατήρησης και επεξεργασίας των επιστολών στο Α.",
+      "answer": [
+        "Ο Νικόλας και η θεία του φωτογράφισαν τις επιστολές.",
+        "Οι παλαιές διατυπώσεις των δύο κειμένων αποτέλεσαν αντικείμενο σύγκρισης.",
+        "Η εργασία κατέληξε σε σχολιασμένη απόδοση δίπλα στο πρωτότυπο."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά διατήρησης και επεξεργασίας επιστολών.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-74",
+      "status": "mapping_retained_internal",
+      "prompt": "Η επιλογή ελεύθερης δραστηριότητας — Διάταξε τις παραφράσεις σύμφωνα με τη σειρά αναφοράς των ενεργειών στο Α, χωρίς να υποθέσεις ότι δεν επικαλύπτονται χρονικά.",
+      "answer": [
+        "Ο όμιλος κατέγραψε τι θα ήθελαν να κάνουν οι συμμετέχοντες.",
+        "Οι διαθέσιμες υλικές δυνατότητες της αίθουσας εξετάστηκαν.",
+        "Συμφωνήθηκε προσωρινό πρόγραμμα με δύο δραστηριότητες για έναν μήνα."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά αναφοράς ενεργειών χωρίς υπόθεση χρονικής αποκλειστικότητας.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-76",
+      "status": "mapping_retained_internal",
+      "prompt": "Το πρόγραμμα της μουσικής λέσχης — Ανασύνθεσε τη διαδικασία επιλογής ρεπερτορίου στο Α, διακρίνοντας τη συλλογή στοιχείων από την απόφαση.",
+      "answer": [
+        "Η λέσχη κατέγραψε τις προτιμήσεις για τα μουσικά είδη.",
+        "Η ομάδα εξέτασε τι μπορούσαν να υποστηρίξουν οι μουσικοί.",
+        "Αποφασίστηκε να δοκιμαστεί σε μία εκδήλωση συνδυασμός ειδών."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά συλλογής πληροφοριών και λήψης απόφασης.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-78",
+      "status": "mapping_retained_internal",
+      "prompt": "Η αξιολόγηση της αθλητικής συμμετοχής — Τοποθέτησε τις παραφράσεις στη σειρά με την οποία το Α παρουσιάζει την προετοιμασία της ανακοίνωσης.",
+      "answer": [
+        "Οι υπεύθυνοι επαλήθευσαν τις καταγραφές των αθλητικών επιδόσεων.",
+        "Συγκέντρωσαν τα στοιχεία όσων πρόσφεραν εθελοντική εργασία.",
+        "Η σύνταξη του κειμένου διαχώρισε τις δύο κατηγορίες σε ενότητες."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά παρουσίασης ενεργειών προετοιμασίας ανακοίνωσης.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-80",
+      "status": "mapping_retained_internal",
+      "prompt": "Ο σχεδιασμός μιας διαδρομής — Ανασύνθεσε την εξέταση των διαδρομών στο Α από τα επιμέρους χαρακτηριστικά έως το παραδοτέο.",
+      "answer": [
+        "Η ομάδα σημείωσε πόσο απότομα ανηφορίζει ή κατηφορίζει κάθε μονοπάτι.",
+        "Εξέτασε την απόσταση που θα έπρεπε να διανύσουν οι συμμετέχοντες.",
+        "Παρουσίασε δύο δυνατές πορείες, χωρίς να δηλώνεται τελική επιλογή."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά εξέτασης χαρακτηριστικών και δημιουργίας παραδοτέου.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-82",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ετικέτα και το διαφημιστικό μήνυμα — Ανασύνθεσε τις ενέργειες της ομάδας στο Α από την παρατήρηση έως την οργάνωση της σύγκρισης.",
+      "answer": [
+        "Η ομάδα αποτύπωσε τι υπόσχονταν τα συνθήματα στις συσκευασίες.",
+        "Κατέγραψε σε ποιες μονάδες εκφράζονταν οι αριθμητικές τιμές των ετικετών.",
+        "Συγκέντρωσε τις πληροφορίες των προϊόντων σε έναν πίνακα."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά παρατήρησης και οργάνωσης σύγκρισης.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-84",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ενημέρωση για τη σχολική δράση υγείας — Ανασύνθεσε την πορεία από τον εντοπισμό του τεκμηρίου έως τη διόρθωση του φυλλαδίου στο Α.",
+      "answer": [
+        "Η ομάδα αναζήτησε την αρχική προέλευση της δημοφιλούς ανάρτησης.",
+        "Εξέτασε αν η πληροφορία αποδιδόταν με ακρίβεια.",
+        "Ετοίμασε αναθεωρημένο φυλλάδιο στο οποίο δήλωσε την πηγή."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά εντοπισμού τεκμηρίου και διόρθωσης.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-86",
+      "status": "mapping_retained_internal",
+      "prompt": "Το ένδυμα και η έκθεση — Διάταξε τις εργασίες στη σειρά αναφοράς τους στο Α, από την εξέταση του εκθέματος έως τη συγγραφή.",
+      "answer": [
+        "Η ομάδα κατέγραψε τα γνωρίσματα που μπορούσε να διακρίνει στο έκθεμα.",
+        "Συμβουλεύτηκε το επεξηγηματικό κείμενο της προθήκης.",
+        "Συνέταξε περιγραφή χωρίζοντας όσα παρατήρησε από όσα ερμήνευσε."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά εξέτασης εκθέματος και συγγραφής.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-88",
+      "status": "mapping_retained_internal",
+      "prompt": "Το εργαστήριο επαναχρησιμοποίησης υφασμάτων — Αποκατάστησε την εξέλιξη της εργασίας στο Α, διακρίνοντας την επεξεργασία υλικών από τις μελλοντικές κατασκευές.",
+      "answer": [
+        "Η ομάδα διαπίστωσε σε ποια κατάσταση βρίσκονταν τα υφάσματα.",
+        "Ταξινόμησε τα υλικά σε χωριστές κατηγορίες.",
+        "Κατέγραψε τι θα μπορούσε να κατασκευαστεί από τα διαθέσιμα υλικά."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά πραγματικών εργασιών με διάκριση μελλοντικών κατασκευών.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-90",
+      "status": "mapping_retained_internal",
+      "prompt": "Το χιούμορ μιας σχολικής στήλης — Ανασύνθεσε τη συντακτική επεξεργασία του αστείου όπως αφηγείται το Α.",
+      "answer": [
+        "Η ομάδα συνεξέτασε την εικόνα και το κείμενο που τη συνόδευε.",
+        "Συζήτησε τι θα μπορούσε να προκαλέσει η στοχοποίηση του συμμαθητή.",
+        "Έγραψε εκδοχή που έστρεφε τη σάτιρα σε κοινή σχολική συνήθεια."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά συντακτικής επεξεργασίας του αστείου.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-92",
+      "status": "mapping_retained_internal",
+      "prompt": "Το χρονογράφημα και η υπερβολή — Ανασύνθεσε την επεξεργασία του χρονογραφήματος στο Α, από την πρόσληψη των κειμένων έως τη μεταβολή τους.",
+      "answer": [
+        "Οι μαθητές διάβασαν την ουδέτερη και τη χιουμοριστική απόδοση της ουράς.",
+        "Εντόπισαν τι διαφοροποιούσε τις δύο αποδόσεις.",
+        "Αναμόρφωσαν τη δεύτερη ώστε η υπερβολή να συμβάλλει στον σχολιασμό."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά πρόσληψης και αναθεώρησης του χρονογραφήματος.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "nar-94",
+      "status": "mapping_retained_internal",
+      "prompt": "Η περιγραφή του δημόσιου χώρου — Διάταξε τις παραφράσεις σύμφωνα με τη σειρά αναφοράς των παρατηρήσεων και της συγγραφής στο Α.",
+      "answer": [
+        "Οι μαθητές παρατήρησαν τις σχέσεις των διαστάσεων στην όψη του κτηρίου.",
+        "Κατέγραψαν πού βρίσκονταν τα ανοίγματα της πρόσοψης.",
+        "Συνέθεσαν την περιγραφή, διαχωρίζοντας το αξιολογικό σχόλιο."
+      ],
+      "section": "Αφήγηση · I.7. Αφηγηματικός χρόνος",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexd_1.html",
+      "note": "Σειρά αναφοράς παρατηρήσεων και συγγραφής.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-1",
+      "status": "mapping_retained_internal",
+      "prompt": "Σύνθεσε μια παράγραφο που εξηγεί πώς ο δανεισμός βιβλίων μπορεί να οδηγήσει σε αναγνωστική κοινότητα.",
+      "answer": [
+        "Η σχολική βιβλιοθήκη μπορεί να ενισχύσει τη φιλαναγνωσία.",
+        "Ο δανεισμός βιβλίων δίνει στους μαθητές τη δυνατότητα να διαβάζουν έργα της επιλογής τους.",
+        "Οι αναγνωστικές εμπειρίες από αυτά τα έργα μπορούν να αποτελέσουν αντικείμενο κοινών συζητήσεων.",
+        "Η ανταλλαγή τέτοιων εμπειριών συμβάλλει στη διαμόρφωση αναγνωστικής κοινότητας."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: δανεισμός και αναγνωστική κοινότητα.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-11",
+      "status": "mapping_retained_internal",
+      "prompt": "Σχημάτισε μια παράγραφο που συνδέει την καλλιτεχνική δοκιμή με την ανάπτυξη της δημιουργικότητας.",
+      "answer": [
+        "Η τέχνη παρέχει στους νέους ευκαιρίες για δημιουργική έκφραση.",
+        "Στη ζωγραφική, οι νέοι μπορούν να δοκιμάζουν διαφορετικές μορφές και να αναζητούν δικούς τους τρόπους απόδοσης.",
+        "Η δυνατότητα τέτοιου πειραματισμού δικαιολογεί τη θέση των καλλιτεχνικών δραστηριοτήτων στη σχολική ζωή."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: καλλιτεχνική δοκιμή και δημιουργικότητα.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-45",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια πρόταση επεξηγεί τη γενική διατύπωση «Η ανακοίνωση μιας εκδήλωσης πρέπει να είναι πλήρης»;",
+      "answer": "Πρέπει δηλαδή να αναφέρει τον σκοπό, την ημερομηνία, την ώρα και τον τόπο της εκδήλωσης.",
+      "section": "Η΄ Παράγραφος — δομή και νοηματική ενότητα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Επιλογή συγκεκριμένης επεξήγησης γενικής θεματικής πρότασης.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-47",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια πρόταση χρησιμοποιεί πιστά τα αριθμητικά στοιχεία και την πηγή τους, αν τα πρακτικά της ομάδας αναφέρουν ότι 12 από τα 15 μέλη ολοκλήρωσαν την εργασία τους;",
+      "answer": "Σύμφωνα με τα πρακτικά, 12 από τα 15 μέλη ολοκλήρωσαν την εργασία τους.",
+      "section": "Η΄ Παράγραφος — θεματική ενότητα και συμπληρωματικά τεκμηρίωση",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Πιστή ενσωμάτωση αριθμητικού τεκμηρίου και πηγής στην ανάπτυξη.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-71",
+      "status": "mapping_retained_internal",
+      "prompt": "Διαδρομή για όλους — Σύνθεσε παράγραφο που εξηγεί πώς η πληροφόρηση για ένα μονοπάτι βοηθά τη συμμετοχή.",
+      "answer": [
+        "Η ενημέρωση για τις διαδρομές διευκολύνει τη συμμετοχή μαθητών με διαφορετικές δυνατότητες.",
+        "Οι διαφορές αυτές επηρεάζουν το είδος της διαδρομής που μπορεί να ακολουθήσει κάθε μαθητής.",
+        "Η πληροφορία για την κλίση του μονοπατιού αποτελεί ένα κριτήριο εκτίμησης της καταλληλότητάς του.",
+        "Η παροχή τέτοιων στοιχείων από τους διοργανωτές διευκολύνει την τεκμηριωμένη επιλογή."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: πληροφόρηση και συμμετοχή στη διαδρομή.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-73",
+      "status": "mapping_retained_internal",
+      "prompt": "Το νερό στη σχολική εκδρομή — Οργάνωσε την παράγραφο γύρω από τη χρησιμότητα των πληροφοριών για τις στάσεις μιας εκδρομής.",
+      "answer": [
+        "Η έγκαιρη ενημέρωση συμβάλλει στην οργάνωση μιας σχολικής εκδρομής.",
+        "Μέρος αυτής της ενημέρωσης είναι ο προσδιορισμός των στάσεων κατά τη διαδρομή.",
+        "Τα σημεία ανεφοδιασμού με νερό μπορούν να σημειώνονται σε χάρτη των στάσεων.",
+        "Η γνώση αυτών των σημείων επιτρέπει στους συμμετέχοντες να προετοιμαστούν καλύτερα."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: χρησιμότητα πληροφοριών για στάσεις.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-75",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ενδυμασία στην παράσταση — Σύνδεσε το συγκεκριμένο σκηνικό ένδυμα με το όριο της ερμηνείας του και το γενικό συμπέρασμα.",
+      "answer": [
+        "Τα σκηνικά ενδύματα συμβάλλουν στην παρουσίαση των δραματικών προσώπων.",
+        "Μια κάπα μπορεί να υποδηλώνει χαρακτηριστικά του ήρωα.",
+        "Η σημασία της συγκεκριμένης κάπας εξαρτάται από τη δράση και τη συνολική εικόνα της σκηνής.",
+        "Η ερμηνεία της ενδυμασίας απαιτεί συνεξέταση των υπόλοιπων εκφραστικών μέσων της παράστασης."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: ένδυμα, παρατήρηση και όρια ερμηνείας.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-77",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ατάκα που παρεξηγήθηκε — Σύνθεσε παράγραφο που εξηγεί πώς ένα αστείο μπορεί να παρεξηγηθεί και πώς αντιμετωπίζεται η παρεξήγηση.",
+      "answer": [
+        "Η πρόσληψη ενός αστείου εξαρτάται από την περίσταση επικοινωνίας.",
+        "Ο αποδέκτης μπορεί να διαθέτει διαφορετικές πληροφορίες από εκείνες που γνωρίζει ο ομιλητής.",
+        "Ένα αστείο για καθυστέρηση μπορεί να τον ενοχλήσει, αν η καθυστέρηση συνδέεται με προσωπική δυσκολία.",
+        "Η ακρόαση και η διευκρίνιση μπορούν να περιορίσουν την παρεξήγηση που προκύπτει από αυτή τη διαφορά γνώσεων."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: παρεξήγηση και αντιμετώπισή της.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-79",
+      "status": "mapping_retained_internal",
+      "prompt": "Το δίγλωσσο φυλλάδιο — Οργάνωσε τις προτάσεις ώστε το παράδειγμα της μετάφρασης να τεκμηριώνει τη χρησιμότητα της γλωσσικής προσαρμογής.",
+      "answer": [
+        "Η προσαρμογή της γλώσσας ενός φυλλαδίου διευκολύνει την πρόσβαση στην πληροφορία.",
+        "Η προσαρμογή αφορά το λεξιλόγιο και τη διατύπωση των οδηγιών σύμφωνα με τις ανάγκες του κοινού.",
+        "Για επισκέπτες που μιλούν άλλη γλώσσα, οι σύντομες οδηγίες μπορούν να συνοδεύονται από ελεγμένη μετάφραση.",
+        "Ο συνδυασμός σαφών οδηγιών και αξιόπιστης μετάφρασης καθιστά το φυλλάδιο λειτουργικότερο."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: παράδειγμα μετάφρασης και γλωσσική προσαρμογή.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-81",
+      "status": "mapping_retained_internal",
+      "prompt": "Η καταγραφή ενός τοπικού ιδιώματος — Σύνθεσε παράγραφο που αιτιολογεί γιατί η καταγραφή ενός ιδιώματος χρειάζεται συμφραζόμενα.",
+      "answer": [
+        "Η καταγραφή των ιδιωμάτων συμβάλλει στη γνώση της γλωσσικής ποικιλίας.",
+        "Οι τοπικές λέξεις συνδέονται με τις εμπειρίες και τις περιστάσεις επικοινωνίας των ομιλητών.",
+        "Ένας ομιλητής μπορεί να εξηγήσει σε ποια περίσταση χρησιμοποιεί μια τέτοια λέξη.",
+        "Η πληροφορία για την περίσταση συμπληρώνει τη λεξιλογική καταγραφή και βοηθά στην κατανόηση της χρήσης."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: συμφραζόμενα καταγραφής ιδιώματος.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-83",
+      "status": "mapping_retained_internal",
+      "prompt": "Η μικρή υπαίθρια συναυλία — Οργάνωσε την παράγραφο ώστε το παράδειγμα της απογευματινής συναυλίας να οδηγεί σε κριτήριο επιλογής ώρας.",
+      "answer": [
+        "Η ώρα μιας εκδήλωσης επηρεάζει τη δυνατότητα συμμετοχής.",
+        "Η συμμετοχή εξαρτάται από τις υποχρεώσεις και τις δυνατότητες μετακίνησης των μαθητών.",
+        "Για όσους μένουν μακριά, μια απογευματινή συναυλία μπορεί να δημιουργήσει πρόβλημα μετακίνησης.",
+        "Η διερεύνηση τέτοιων περιορισμών βοηθά τους διοργανωτές να επιλέξουν κατάλληλη ώρα."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: παράδειγμα συναυλίας και κριτήριο ώρας.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-85",
+      "status": "mapping_retained_internal",
+      "prompt": "Η αφίσα του σχολικού πρωταθλήματος — Σύνθεσε παράγραφο που συνδέει την οπτική ιεράρχηση της αφίσας με την ενημέρωση του κοινού.",
+      "answer": [
+        "Η οπτική οργάνωση μιας αφίσας υπηρετεί τον επικοινωνιακό της σκοπό.",
+        "Η ιεράρχηση των στοιχείων βοηθά τον αναγνώστη να διακρίνει τις σημαντικότερες πληροφορίες.",
+        "Σε μια αφίσα αγώνα, η ώρα διεξαγωγής αποτελεί πληροφορία που πρέπει να εντοπίζεται εύκολα.",
+        "Η ευδιάκριτη παρουσίαση τέτοιων πρακτικών πληροφοριών συνδυάζει την προσέλκυση ενδιαφέροντος με την ενημέρωση."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: οπτική ιεράρχηση και ενημέρωση.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-87",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ετικέτα του προϊόντος — Ανασύνθεσε την επιχειρηματολογία που συνδέει το σύνθημα της συσκευασίας με την ανάγκη συγκρίσιμων στοιχείων.",
+      "answer": [
+        "Η κριτική ανάγνωση της συσκευασίας απαιτεί έλεγχο των πληροφοριών της.",
+        "Ένα διαφημιστικό σύνθημα μπορεί να προβάλλει επιλεγμένα γνωρίσματα του προϊόντος χωρίς να αποδίδει όλα τα στοιχεία.",
+        "Για να συγκρίνει ποσότητες που αναγράφονται στις ετικέτες, ο αναγνώστης χρειάζεται αντίστοιχες μονάδες μέτρησης.",
+        "Η σύγκριση με βάση τέτοιες μονάδες επιτρέπει διάκριση ανάμεσα στην προβολή και στην τεκμηριωμένη ενημέρωση."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: διαφημιστικό σύνθημα και συγκρίσιμα στοιχεία.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-89",
+      "status": "mapping_retained_internal",
+      "prompt": "Το χρονογράφημα της τάξης — Σύνθεσε παράγραφο στην οποία μια εικόνα υπερβολής εξηγεί τη σχολιαστική λειτουργία του χρονογραφήματος.",
+      "answer": [
+        "Το χρονογράφημα μπορεί να σχολιάζει με χιούμορ καθημερινές καταστάσεις.",
+        "Η υπερβολική απόδοση ενός γνώριμου περιστατικού αποτελεί τρόπο δημιουργίας του κωμικού στοιχείου.",
+        "Ένα θρανίο που παρουσιάζεται σαν να χάνεται κάτω από τα βιβλία αξιοποιεί αυτή την υπερβολή.",
+        "Η κωμική εικόνα του θρανίου μπορεί να προσδώσει εκφραστικότητα στο σχόλιο για τη σχολική καθημερινότητα."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: υπερβολή και σχολιασμός.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-101",
+      "status": "mapping_retained_internal",
+      "prompt": "Οι δύο χρήσεις της αυλής — Σύνθεσε την παράγραφο που συνδέει την αποτύπωση της αυλής με τα κριτήρια μιας απόφασης για τις χρήσεις της.",
+      "answer": [
+        "Η συνεννόηση και η μέτρηση του χώρου υποστηρίζουν την επιλογή χρήσεων της αυλής.",
+        "Η αποτύπωση του δαπέδου επιτρέπει να εξεταστεί ο ασφαλής διαχωρισμός των δραστηριοτήτων.",
+        "Ο διαχωρισμός αυτός είναι εφαρμόσιμος εφόσον η αποτύπωση δείξει ότι επαρκεί ο χώρος.",
+        "Η αξιολόγηση της επάρκειας μαζί με τις διαφορετικές ανάγκες επιτρέπει τεκμηριωμένη κατανομή."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: αποτύπωση αυλής και κριτήρια απόφασης.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-104",
+      "status": "mapping_retained_internal",
+      "prompt": "Η επιλογή της προσφώνησης — Οργάνωσε την παράγραφο ώστε η προτίμηση της καλεσμένης να λειτουργεί ως τεκμήριο για την επιλογή ύφους.",
+      "answer": [
+        "Το ύφος μιας δημόσιας συνέντευξης προσαρμόζεται στους συνομιλητές και στο ακροατήριο.",
+        "Ένας γνώριμος συνομιλητής μπορεί να προτιμά πληθυντικό στην εισαγωγή της εκπομπής.",
+        "Η συγκεκριμένη προτίμηση δείχνει ότι η προσωπική γνωριμία αποτελεί ένα μόνο από τα κριτήρια προσφώνησης.",
+        "Η συνεκτίμηση της περίστασης και της προτίμησης του δέκτη επιτρέπει καταλληλότερη επιλογή ύφους."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: προτίμηση καλεσμένης ως τεκμήριο.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-107",
+      "status": "mapping_retained_internal",
+      "prompt": "Η προφορική μαρτυρία του τεχνίτη — Σύνδεσε τη λειτουργία του γλωσσαρίου με τα όρια της ιστορικής τεκμηρίωσης σε μία παράγραφο.",
+      "answer": [
+        "Η καταγραφή προφορικής μαρτυρίας χρειάζεται πιστότητα και κατανοητή παρουσίαση.",
+        "Η διατήρηση των τοπικών λέξεων με επεξηγήσεις σε γλωσσάρι υπηρετεί και τους δύο στόχους.",
+        "Οι επεξηγήσεις του γλωσσαρίου βοηθούν στην κατανόηση των λέξεων, ενώ οι ιστορικές πληροφορίες χρειάζονται χωριστή επαλήθευση.",
+        "Η διατήρηση της φωνής του αφηγητή μπορεί έτσι να συνδυάζεται με την κριτική εξέταση της μαρτυρίας."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: γλωσσάρι και όρια ιστορικής τεκμηρίωσης.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-110",
+      "status": "mapping_retained_internal",
+      "prompt": "Η οικογενειακή αλληλογραφία — Σύνθεσε παράγραφο που εξηγεί γιατί η σύγχρονη απόδοση μιας επιστολής χρειάζεται σαφή επισήμανση.",
+      "answer": [
+        "Η παράλληλη παρουσίαση πρωτοτύπου και σύγχρονης απόδοσης υπηρετεί την ιστορική γνώση και την κατανόηση.",
+        "Μια παλαιά προσφώνηση μπορεί να συνοδεύεται από σύγχρονη επεξήγηση.",
+        "Η επεξήγηση της προσφώνησης χρειάζεται σαφή επισήμανση, ώστε να διακρίνεται από τη διατύπωση της πηγής.",
+        "Με αυτή τη διάκριση ο αναγνώστης κατανοεί το νόημα και αναγνωρίζει τα γλωσσικά γνωρίσματα του πρωτοτύπου."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: επισήμανση σύγχρονης απόδοσης επιστολής.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-113",
+      "status": "mapping_retained_internal",
+      "prompt": "Η επιλογή ελεύθερης δραστηριότητας — Οργάνωσε το επιχείρημα για ένα δοκιμαστικό πρόγραμμα δραστηριοτήτων, λαμβάνοντας υπόψη προτιμήσεις και μέσα.",
+      "answer": [
+        "Η οργάνωση δραστηριοτήτων αναψυχής χρειάζεται να λαμβάνει υπόψη τα ενδιαφέροντα των συμμετεχόντων.",
+        "Η παροχή δύο επιλογών μπορεί να καλύψει διαφορετικές προτιμήσεις.",
+        "Η υλοποίηση των δύο επιλογών εξαρτάται από τον διαθέσιμο εξοπλισμό και χρόνο.",
+        "Μια δοκιμαστική περίοδος βοηθά να διαπιστωθεί αν το προτεινόμενο πρόγραμμα ανταποκρίνεται στους περιορισμούς αυτούς."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: προτιμήσεις, μέσα και δοκιμαστική εφαρμογή.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-116",
+      "status": "mapping_retained_internal",
+      "prompt": "Το πρόγραμμα της μουσικής λέσχης — Σύνθεσε παράγραφο που εξηγεί πώς η εναλλαγή μουσικών ειδών συνδέεται με τη συνοχή του προγράμματος.",
+      "answer": [
+        "Η μουσική ποικιλία αποκτά αξία μέσα σε συνεκτικά οργανωμένο πρόγραμμα.",
+        "Ένα πρόγραμμα με έργα διαφορετικών ειδών μπορεί να οργανώνεται γύρω από κοινή θεματική.",
+        "Η κοινή θεματική προσφέρει συνοχή στην εναλλαγή, αλλά η επιτυχία της εκδήλωσης εξαρτάται και από την εκτέλεση των έργων.",
+        "Η επιλογή ρεπερτορίου χρειάζεται να συνδυάζει ποικιλία, συνοχή και δυνατότητες εκτέλεσης."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: εναλλαγή ειδών και συνοχή προγράμματος.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-119",
+      "status": "mapping_retained_internal",
+      "prompt": "Η αξιολόγηση της αθλητικής συμμετοχής — Σχημάτισε παράγραφο που αιτιολογεί γιατί τα αποτελέσματα και οι εθελοντικές συνεισφορές παρουσιάζονται χωριστά.",
+      "answer": [
+        "Η αναγνώριση διαφορετικών μορφών συμμετοχής σε έναν αγώνα χρειάζεται σαφή κριτήρια.",
+        "Οι αγωνιστικοί χρόνοι και η εθελοντική συμβολή μπορούν να παρουσιάζονται σε χωριστές ενότητες.",
+        "Οι δύο ενότητες αφορούν διαφορετικά είδη συνεισφοράς και δεν συνιστούν ενιαία κατάταξη.",
+        "Η χωριστή αναγνώριση των συνεισφορών αποδίδει αξία τόσο στην αγωνιστική επίδοση όσο και στη συνεργασία."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: χωριστή παρουσίαση επιδόσεων και εθελοντισμού.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-122",
+      "status": "mapping_retained_internal",
+      "prompt": "Ο σχεδιασμός μιας διαδρομής — Σύνθεσε την παράγραφο που δείχνει γιατί η θέα ενός μονοπατιού δεν επαρκεί ως κριτήριο επιλογής.",
+      "answer": [
+        "Η επιλογή διαδρομής χρειάζεται εκτίμηση των χαρακτηριστικών της και των αναγκών της ομάδας.",
+        "Το μήκος και η κλίση αποτελούν στοιχεία για την εκτίμηση της δυσκολίας ενός μονοπατιού.",
+        "Η εκτίμηση της δυσκολίας παραμένει αναγκαία ακόμη και όταν το μονοπάτι προσφέρει ελκυστική θέα.",
+        "Η παρουσίαση εναλλακτικών με σαφή στοιχεία δυσκολίας επιτρέπει επιλογή κατάλληλη για την ομάδα."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: όρια της θέας ως κριτηρίου.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-125",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ετικέτα και το διαφημιστικό μήνυμα — Οργάνωσε το επιχείρημα που συνδέει την κοινή μονάδα μέτρησης με την εγκυρότητα της σύγκρισης.",
+      "answer": [
+        "Η κριτική ανάγνωση της συσκευασίας απαιτεί ομοειδή και συγκρίσιμα δεδομένα.",
+        "Οι ποσότητες των προϊόντων χρειάζεται να εκφράζονται σε κοινή βάση και μονάδα μέτρησης.",
+        "Η ελκυστική προβολή ενός συνθήματος δεν αναπληρώνει την απουσία τέτοιας βάσης σύγκρισης.",
+        "Τα συμπεράσματα για τις ποσότητες περιορίζονται στα δεδομένα που επιδέχονται έγκυρη σύγκριση."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: κοινή μονάδα και εγκυρότητα σύγκρισης.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-128",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ενημέρωση για τη σχολική δράση υγείας — Σύνθεσε μια παράγραφο που αιτιολογεί την αναζήτηση της αρχικής πηγής πριν από τη δημοσίευση.",
+      "answer": [
+        "Η υπεύθυνη ενημέρωση προϋποθέτει έλεγχο και σαφή αναφορά των πηγών.",
+        "Ο έλεγχος μιας αναδημοσιευμένης πληροφορίας περιλαμβάνει αναζήτηση του αρχικού κειμένου και της ημερομηνίας του.",
+        "Η δημοτικότητα της αναδημοσίευσης δεν υποκαθιστά την εξέταση του αρχικού κειμένου.",
+        "Η εξέταση της προέλευσης επιτρέπει στον συντάκτη να στηρίξει υπεύθυνα την τελική δημοσίευση."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: αναζήτηση αρχικής πηγής.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-131",
+      "status": "mapping_retained_internal",
+      "prompt": "Το ένδυμα και η έκθεση — Οργάνωσε τις προτάσεις ώστε η εξέταση φωτογραφίας και λεζάντας να οδηγεί σε προσεκτικό ιστορικό συμπέρασμα.",
+      "answer": [
+        "Η ιστορική ερμηνεία ενός ενδύματος στηρίζεται στη μορφή του, στη χρήση του και στο ιστορικό του πλαίσιο.",
+        "Μια φωτογραφία μπορεί να εξετάζεται σε συνδυασμό με τη λεζάντα του εκθέματος.",
+        "Αν η λεζάντα και η φωτογραφία δεν προσδιορίζουν με σαφήνεια τη χρήση, η ερμηνεία της παραμένει υπόθεση.",
+        "Η περιγραφή των παρατηρήσιμων γνωρισμάτων χρειάζεται να διακρίνεται από μια τέτοια ιστορική υπόθεση."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: φωτογραφία, λεζάντα και επιφυλακτικό συμπέρασμα.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-133",
+      "status": "mapping_retained_internal",
+      "prompt": "Το εργαστήριο επαναχρησιμοποίησης υφασμάτων — Σύνθεσε παράγραφο που δείχνει πώς η διαλογή υφασμάτων επιτρέπει υπεύθυνη επαναχρησιμοποίηση.",
+      "answer": [
+        "Η επαναχρησιμοποίηση υφασμάτων απαιτεί έλεγχο και κατάλληλη επιλογή υλικών.",
+        "Τα άθικτα τμήματα ενός φθαρμένου ενδύματος μπορούν να αποτελέσουν πρώτη ύλη για νέα κατασκευή.",
+        "Η καταλληλότητα των συγκεκριμένων τμημάτων πρέπει να εξεταστεί σε σχέση με τις απαιτήσεις της κατασκευής.",
+        "Η διαλογή με βάση αυτές τις απαιτήσεις επιτρέπει πιο υπεύθυνη αξιοποίηση των υλικών."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: διαλογή και υπεύθυνη επαναχρησιμοποίηση.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-135",
+      "status": "mapping_retained_internal",
+      "prompt": "Το χιούμορ μιας σχολικής στήλης — Οργάνωσε την παράγραφο που συνδέει τη μετατόπιση του αστείου με τη συνοχή σκίτσου και λεζάντας.",
+      "answer": [
+        "Η υπεύθυνη χρήση του χιούμορ διακρίνει την κριτική συμπεριφοράς από τη στοχοποίηση προσώπου.",
+        "Ένα αστείο μπορεί να μεταφερθεί σε φανταστικό περιστατικό που σατιρίζει κοινή συνήθεια.",
+        "Στη νέα εκδοχή του αστείου χρειάζεται να διατηρείται η συνάφεια του σκίτσου με τη λεζάντα.",
+        "Ο συνδυασμός της αλλαγής στόχου και της συνοχής της νέας εκδοχής επιτρέπει κωμική έκφραση με σεβασμό."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: στόχος χιούμορ και συνοχή σκίτσου–λεζάντας.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-137",
+      "status": "mapping_retained_internal",
+      "prompt": "Το χρονογράφημα και η υπερβολή — Σύνθεσε την παράγραφο που ερμηνεύει την εικόνα της ατελείωτης πομπής ως εκφραστικό μέσο.",
+      "answer": [
+        "Η υπερβολή στο χρονογράφημα μπορεί να υπηρετεί τον σχολιασμό της καθημερινότητας.",
+        "Μια ουρά στο κυλικείο μπορεί να παρουσιαστεί ως ατελείωτη πομπή.",
+        "Η εικόνα της πομπής λειτουργεί ως υπερβολική απόδοση του μήκους της ουράς και όχι ως κυριολεκτική μέτρησή της.",
+        "Η υπερβολική αυτή εικόνα μπορεί να ενισχύσει το κωμικό σχόλιο για την αναμονή."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: ερμηνεία υπερβολικής εικόνας.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-139",
+      "status": "mapping_retained_internal",
+      "prompt": "Η περιγραφή του δημόσιου χώρου — Σύνθεσε παράγραφο που διαχωρίζει τα παρατηρήσιμα γνωρίσματα μιας πρόσοψης από την αξιολογική εντύπωση.",
+      "answer": [
+        "Η περιγραφή ενός κτηρίου γίνεται ακριβέστερη όταν διακρίνονται παρατήρηση και αξιολόγηση.",
+        "Η καταγραφή του αριθμού και της συμμετρικής διάταξης των ανοιγμάτων αφορά παρατηρήσιμα γνωρίσματα.",
+        "Η εντύπωση ότι το κτήριο είναι επιβλητικό μπορεί να διατυπώνεται χωριστά από την καταγραφή αυτών των γνωρισμάτων.",
+        "Ο διαχωρισμός της εντύπωσης από τα καταγεγραμμένα στοιχεία επιτρέπει στον αναγνώστη να διακρίνει περιγραφή και προσωπική κρίση."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: παρατήρηση και αξιολογική εντύπωση.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-141",
+      "status": "mapping_retained_internal",
+      "prompt": "Το αρχείο της γειτονιάς — Οργάνωσε την παράγραφο που εξηγεί γιατί η αντιπαραβολή μαρτυρίας και χάρτη χρειάζεται καταγραφή αβεβαιότητας.",
+      "answer": [
+        "Η τοπική ιστορία αξιοποιεί μαρτυρίες και αρχειακά τεκμήρια με σαφή διάκριση του βαθμού βεβαιότητας.",
+        "Μια ανάμνηση για τον παλιό δρόμο μπορεί να αντιπαραβληθεί με χρονολογημένο χάρτη.",
+        "Οι πιθανές αποκλίσεις ανάμεσα στην ανάμνηση και τον χάρτη χρειάζεται να καταγράφονται.",
+        "Η επισήμανση των αποκλίσεων επιτρέπει να παρουσιαστούν αβέβαιες πληροφορίες με σαφή δήλωση του χαρακτήρα τους."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: μαρτυρία, χάρτης και αβεβαιότητα.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-143",
+      "status": "mapping_retained_internal",
+      "prompt": "Το κοινό της κινηματογραφικής λέσχης — Σύνθεσε παράγραφο που εξηγεί γιατί η δημοτικότητα μιας ταινίας πρέπει να συνεξετάζεται με την καταλληλότητά της.",
+      "answer": [
+        "Η επιλογή σχολικής προβολής απαιτεί συμμετοχή και αιτιολογημένα κριτήρια.",
+        "Οι μαθητικές προτιμήσεις μπορούν να εξετάζονται μαζί με τη θεματολογία των υποψήφιων ταινιών.",
+        "Η δημοτικότητα μιας ταινίας εκφράζει προτίμηση, ενώ η θεματολογία αποτελεί ένα από τα κριτήρια καταλληλότητας.",
+        "Η διάκριση και συνεξέταση των δύο κριτηρίων βοηθούν την ομάδα να κάνει τεκμηριωμένη επιλογή."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: δημοτικότητα και καταλληλότητα.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-145",
+      "status": "mapping_retained_internal",
+      "prompt": "Η ερμηνεία των αποτελεσμάτων ενός αγώνα — Οργάνωσε την επιχειρηματολογία που συνδέει τη διαφορά μήκους διαδρομής με την επιφύλαξη για τους χρόνους.",
+      "answer": [
+        "Η ερμηνεία των αθλητικών επιδόσεων εξαρτάται από τη συγκρισιμότητα των συνθηκών.",
+        "Δύο διαδρομές διαφορετικού μήκους μπορούν να οδηγήσουν σε διαφορετικούς χρόνους.",
+        "Η διαφορά χρόνου σε αυτές τις διαδρομές δεν αποδεικνύει από μόνη της αλλαγή της ικανότητας του αθλητή.",
+        "Ο έλεγχος του μήκους και των λοιπών συνθηκών είναι απαραίτητος για την ερμηνεία της διαφοράς επίδοσης."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: μήκος διαδρομής και όρια σύγκρισης χρόνων.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "par-147",
+      "status": "mapping_retained_internal",
+      "prompt": "Η έντυπη και η ψηφιακή ενημέρωση — Σύνθεσε παράγραφο που εξηγεί τη συμπληρωματική λειτουργία του εντύπου και των ψηφιακών ενημερώσεων.",
+      "answer": [
+        "Η επιλογή μέσου επικοινωνίας εξαρτάται από τα γνωρίσματα του μέσου, το κοινό και τον σκοπό.",
+        "Μια έντυπη έκδοση μπορεί να συνδυάζεται με ψηφιακές ενημερώσεις για νεότερες εξελίξεις.",
+        "Η ταχύτητα των ψηφιακών ενημερώσεων αποτελεί ένα από τα γνωρίσματα που συνεκτιμώνται με τις ανάγκες του κοινού.",
+        "Η συνεκτίμηση των γνωρισμάτων και των αναγκών επιτρέπει συμπληρωματική αξιοποίηση των δύο μέσων."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: συμπληρωματικότητα ενημερωτικών μέσων.",
+      "orderTask": true,
+      "wordingFlag": true,
+      "independentReview": false
+    },
+    {
+      "id": "par-149",
+      "status": "mapping_retained_internal",
+      "prompt": "Ο διάλογος για το ύφος μιας διαφήμισης — Οργάνωσε το επιχείρημα που εξετάζει την τεκμηρίωση του χαρακτηρισμού ενός ενδύματος ως απαραίτητου.",
+      "answer": [
+        "Η κριτική ανάγνωση διαφήμισης διακρίνει τα δεδομένα από τους αξιολογικούς ισχυρισμούς.",
+        "Ο χαρακτηρισμός ενός ενδύματος ως απαραίτητου για όλους εκφράζει αξιολογικό ισχυρισμό.",
+        "Η ελκυστική παρουσίαση του ενδύματος δεν αποτελεί τεκμήριο της αναγκαιότητας που υποστηρίζει ο συγκεκριμένος ισχυρισμός.",
+        "Η αξιολόγηση αυτού του ισχυρισμού απαιτεί πραγματικές πληροφορίες για το προϊόν και τις ανάγκες του κοινού."
+      ],
+      "section": "Η΄ Παράγραφος — δομή και συνοχή",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αναδιάταξη παρεχόμενων προτάσεων με νοηματικό άξονα: ισχυρισμός αναγκαιότητας και ανάγκη τεκμηρίου.",
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-10",
+      "status": "mapping_retained_internal",
+      "prompt": "Αν η ομάδα έχει ως μέλη πέντε μαθητές και δύο καθηγητές, ποια αναδιατύπωση αποκαθιστά τη σύνταξη του «Η ομάδα αποτελείται από πέντε μαθητές και συμμετοχή δύο καθηγητών»;",
+      "answer": "Η ομάδα αποτελείται από πέντε μαθητές και δύο καθηγητές.",
+      "section": "ΣΤ΄ Από τη σύνταξη των λέξεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αποκατάσταση συντακτικού παραλληλισμού στον κατάλογο μελών.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-17",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια πρόταση χρησιμοποιεί ορθά το επίρρημα που δηλώνει μεγάλο βαθμό ευγένειας;",
+      "answer": "Ήταν πολύ ευγενική.",
+      "section": "2.7 Επιρρήματα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/774/21-0058-02_V2_Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou/",
+      "note": "Διάκριση επιρρήματος πολύ από κλιτό επίθετο.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-27",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια πρόταση έχει ορθή συμφωνία του επιθέτου «ενδιαφέρων» με το ουσιαστικό «άρθρο»;",
+      "answer": "Διαβάσαμε ένα ενδιαφέρον άρθρο.",
+      "section": "Γ΄ Από τη μορφολογία των λέξεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Συμφωνία γένους, αριθμού και πτώσης του επιθέτου.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-35",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια πρόταση έχει ορθή γραφή του παθητικού αορίστου του ρήματος «αναβάλλω»;",
+      "answer": "Η επίσκεψη αναβλήθηκε.",
+      "section": "1.3.1 Τα γράμματα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/774/21-0058-02_V2_Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou/",
+      "note": "Ορθή γραφή συγκεκριμένου τύπου παθητικού αορίστου· δεν πιστοποιείται η ορθογραφία από γενικό κεφάλαιο μόνο.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-49",
+      "status": "mapping_retained_internal",
+      "prompt": "Αν στόχος είναι να ενημερωθούν και να συνεργαστούν οι μαθητές, ποια αναδιατύπωση του «Ο στόχος είναι η ενημέρωση και να συνεργαστούν οι μαθητές» αποδίδει και τα δύο ζητούμενα με παράλληλη σύνταξη;",
+      "answer": "Στόχος είναι να ενημερωθούν και να συνεργαστούν οι μαθητές.",
+      "section": "ΣΤ΄ Από τη σύνταξη των λέξεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Παράλληλη σύνταξη δύο σκοπών με κοινό υποκείμενο.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-53",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια πρόταση έχει ορθή στίξη, χωρίς αδικαιολόγητο κόμμα;",
+      "answer": "Η ομάδα των μαθητών παρουσίασε την εργασία.",
+      "section": "Ζ΄ Στίξη",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αποφυγή αδικαιολόγητου κόμματος μεταξύ υποκειμένου και ρήματος.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-72",
+      "status": "mapping_retained_internal",
+      "prompt": "«Στη συζήτηση συμμετείχαν … εκπαιδευτικοί». Αν αναφερόμαστε αποκλειστικά σε άνδρες, ποιος τύπος του «αρκετός» συμφωνεί με το ουσιαστικό;",
+      "answer": "αρκετοί",
+      "section": "Γ΄ Από τη μορφολογία των λέξεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Συμφωνία αρσενικού πληθυντικού με ρητή αναφορά.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-93",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια διατύπωση δηλώνει ρητά, με επανάληψη του ονόματος, ότι αποχώρησε ο Πέτρος μετά τη συζήτησή του με τον Μάριο;",
+      "answer": "Ο Πέτρος συζήτησε με τον Μάριο και στη συνέχεια ο Πέτρος αποχώρησε.",
+      "section": "ΣΤ΄ Από τη σύνταξη των λέξεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Ρητή επανάληψη ονόματος για άρση αμφισημίας αναφοράς.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-97",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια πρόταση δηλώνει ως περιεχόμενο της ενημέρωσης μόνο το γεγονός ότι λύθηκε το πρόβλημα;",
+      "answer": "Μάθαμε πως το πρόβλημα λύθηκε.",
+      "section": "1.3.2 Τα τονικά σημάδια",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/774/21-0058-02_V2_Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou/",
+      "note": "Διάκριση ειδικού συνδέσμου πως από ερωτηματικό πώς.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-120",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια φράση χρησιμοποιεί τη λόγια πρόθεση «υπέρ» για να δηλώσει υποστήριξη της αλλαγής;",
+      "answer": "υπέρ της αλλαγής",
+      "section": "ΣΤ΄ Από τη σύνταξη των λέξεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Σύνταξη της πρόθεσης υπέρ με γενική.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-155",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια διατύπωση χρησιμοποιεί τη συνήθη σύνταξη του «συμμετέχω» στη σύγχρονη ουδέτερη νεοελληνική;",
+      "answer": "Συμμετέχω στη συζήτηση.",
+      "section": "ΣΤ΄ Από τη σύνταξη των λέξεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Συνήθης προθετική σύνταξη του συμμετέχω σε ουδέτερο ύφος.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-168",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια αναδιατύπωση κατονομάζει ρητά την Ελένη ως κάτοχο της αίτησης; «Η Ελένη μίλησε στην Άννα για την αίτησή της».",
+      "answer": "Η Ελένη μίλησε στην Άννα για την αίτηση της Ελένης.",
+      "section": "ΣΤ΄ Από τη σύνταξη των λέξεων",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Άρση αμφισημίας κτητικής αναφοράς με ρητό όνομα.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-175",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια είναι η καθιερωμένη γραφή του ουσιαστικού που δηλώνει τη συστηματική κατεργασία ή βελτίωση ενός αρχικού σχεδίου;",
+      "answer": "επεξεργασία",
+      "section": "1.3.1 Τα γράμματα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/774/21-0058-02_V2_Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou/",
+      "note": "Ορθογραφική επιλογή του ουσιαστικού επεξεργασία με σημασιολογικό προσδιορισμό.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-176",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια γραφή είναι ορθή για το ουσιαστικό που δηλώνει τη στήριξη μιας θέσης με τεκμήρια;",
+      "answer": "τεκμηρίωση",
+      "section": "1.3.1 Τα γράμματα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/774/21-0058-02_V2_Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou/",
+      "note": "Ορθογραφική επιλογή του ουσιαστικού τεκμηρίωση.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-181",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια γραφή είναι ορθή για το ουσιαστικό που δηλώνει τη συστηματική εξέταση ενός ζητήματος;",
+      "answer": "διερεύνηση",
+      "section": "1.3.1 Τα γράμματα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/774/21-0058-02_V2_Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou/",
+      "note": "Ορθογραφική επιλογή του ουσιαστικού διερεύνηση.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-182",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια είναι η καθιερωμένη γραφή του ουσιαστικού που δηλώνει τη γνωστοποίηση ενός κειμένου στο κοινό;",
+      "answer": "δημοσίευση",
+      "section": "1.3.1 Τα γράμματα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/774/21-0058-02_V2_Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou/",
+      "note": "Ορθογραφική επιλογή του ουσιαστικού δημοσίευση.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-184",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια είναι η καθιερωμένη γραφή του ουσιαστικού που δηλώνει την εξακρίβωση ενός γεγονότος ύστερα από έλεγχο;",
+      "answer": "διαπίστωση",
+      "section": "1.3.1 Τα γράμματα",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/774/21-0058-02_V2_Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou/",
+      "note": "Ορθογραφική επιλογή του ουσιαστικού διαπίστωση· παραμένει η επιφύλαξη του ειδικού λεξικογραφικού ελέγχου.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-185",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια πρόταση οριοθετεί ορθά το παρενθετικό σχόλιο με δύο κόμματα;",
+      "answer": "Η έκθεση, όπως μας ενημέρωσαν, θα ανοίξει αύριο.",
+      "section": "Ζ΄ Στίξη",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Οριοθέτηση παρενθετικού σχολίου με κόμματα.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-189",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια πρόταση έχει ορθή στίξη, χωρίς αδικαιολόγητο κόμμα στο αντικείμενο ή ανάμεσα στο ρήμα και το αντικείμενό του;",
+      "answer": "Οι εκπρόσωποι υπέβαλαν την κοινή πρόταση.",
+      "section": "Ζ΄ Στίξη",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/2476/22-0011-02_V2_Glossikes-Askiseis_Lykeiou/",
+      "note": "Αποφυγή αδικαιολόγητου κόμματος στο αντικείμενο.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "edit-194",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια διατύπωση αποδίδει με ορθό τονισμό και στίξη την πλάγια ερώτηση για τον τόπο όπου άφησε κάποιος το σημείωμα;",
+      "answer": "Θυμάσαι πού άφησες το σημείωμα;",
+      "section": "1.3.2 Τα τονικά σημάδια",
+      "url": "https://ebooks.edu.gr/ebooks/v/pdf/8547/774/21-0058-02_V2_Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou/",
+      "note": "Τονισμός του ερωτηματικού πού και στίξη της κύριας ερώτησης.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "read-26",
+      "status": "mapping_retained_internal",
+      "prompt": "«Η αφίσα αναφέρει ότι οι συμμετέχοντες μπορούν να φέρουν δικά τους υλικά, ενώ ο διοργανωτής διαθέτει βασικό εξοπλισμό». Ποια διατύπωση αποδίδει πιστά τη δυνατότητα που δίνεται στους συμμετέχοντες;",
+      "answer": "Η προσκόμιση προσωπικών υλικών είναι προαιρετική.",
+      "section": "Διαβάζω και κατανοώ",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexg_02.html",
+      "note": "Πιστή ερμηνεία της προαιρετικής δυνατότητας χωρίς μετατροπή της σε υποχρέωση.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "the-10",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποια επιλογή διατηρεί το περιεχόμενο του «Μην ξεχάσετε να φέρετε τα βιβλία αύριο!» σε επίσημη ανακοίνωση που απευθύνεται στους μαθητές την ίδια ημέρα;",
+      "answer": "Παρακαλούνται οι μαθητές να προσκομίσουν τα βιβλία τους αύριο.",
+      "section": "Ι.2β. Διαφορές του προφορικού λόγου από το γραπτό",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexb_1.html",
+      "note": "Μεταφορά σε επίσημη ανακοίνωση με σταθερό χρονικό σημείο και περιεχόμενο.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "news-0",
+      "status": "mapping_retained_internal",
+      "prompt": "Ποιος τίτλος είναι καταλληλότερος για ενημερωτικό άρθρο σχετικά με μία μαθητική δράση ανακύκλωσης στο σχολείο;",
+      "answer": "Μαθητική δράση ανακύκλωσης στο σχολείο",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "note": "Επιλογή ακριβούς ενημερωτικού τίτλου χωρίς υπερβολή.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "news-1",
+      "status": "goal_refined_internal",
+      "prompt": "Ανασύνθεσε έναν ενδεικτικό κύκλο συγγραφής άρθρου, ώστε κάθε εργασία να αξιοποιεί το αποτέλεσμα της προηγούμενης.",
+      "answer": [
+        "Προσδιορίζω τι επιδιώκω με το άρθρο και σε ποιο κοινό απευθύνομαι.",
+        "Με βάση τον σκοπό και το κοινό, οργανώνω τις ιδέες σε σχέδιο.",
+        "Αξιοποιώ το σχέδιο για να συντάξω ένα πρώτο κείμενο.",
+        "Εξετάζω αν το κείμενο ανταποκρίνεται στον σκοπό και αναθεωρώ τις διατυπώσεις του.",
+        "Οριστικοποιώ την αναθεωρημένη εκδοχή για το κοινό στο οποίο προορίζεται."
+      ],
+      "section": "Γράφω · 2. Οργανώνω και συνθέτω το υλικό που συγκέντρωσα",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_01.html",
+      "note": "Αναδιάταξη σταδίων σχεδιασμού, σύνταξης, ελέγχου και οριστικοποίησης· όχι παραγωγή άρθρου.",
+      "topic": "Ανασύνθεση ενδεικτικής διαδικασίας συγγραφής και αναθεώρησης",
+      "goal": "Να διατάσσει τα παρεχόμενα στάδια του ενδεικτικού κύκλου συγγραφής με βάση την εξάρτηση κάθε σταδίου από το προηγούμενο, χωρίς να θεωρεί τη συγγραφή άκαμπτη γραμμική διαδικασία.",
+      "additional": [
+        {
+          "section": "Γράφω · 4. Ελέγχω το κείμενό μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexh_03.html"
+        }
+      ],
+      "orderTask": true,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "news-30",
+      "status": "mapping_retained_internal",
+      "prompt": "Διαδρομή για όλους — Ποια πρόσθετη πρακτική πληροφορία, εφόσον έχει ελεγχθεί, θα βοηθούσε στην προετοιμασία για τις δύο διαδρομές;",
+      "answer": "το ακριβές μήκος και η εκτιμώμενη διάρκεια καθεμιάς",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "note": "Επιλογή χρήσιμης και εξακριβωμένης πρακτικής πληροφορίας για τον αποδέκτη.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "news-31",
+      "status": "mapping_retained_internal",
+      "prompt": "Το νερό στη σχολική εκδρομή — Ποιες πληροφορίες χρειάζεται να αναφέρει ένα ενημερωτικό σημείωμα, αφού επιβεβαιωθούν;",
+      "answer": "τις θέσεις των στάσεων και τις διαθέσιμες παροχές",
+      "section": "II.2 Κοινωνικές γλωσσικές ποικιλίες",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2674/Ekfrasi-Ekthesi_A-Lykeiou_html-empl/indexa_2.html",
+      "note": "Επιλογή επιβεβαιωμένων πρακτικών πληροφοριών για τις στάσεις.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "news-58",
+      "status": "mapping_retained_internal",
+      "prompt": "Η έντυπη και η ψηφιακή ενημέρωση — Ποιος τίτλος αποδίδει το αντικείμενο του σχεδιασμού της ομάδας στο Α και τη συμπληρωματικότητα των μέσων στο Β;",
+      "answer": "Συμπληρωματική χρήση έντυπης και ψηφιακής σχολικής εφημερίδας",
+      "section": "Η είδηση · II.3 Ο τίτλος της είδησης",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2676/Ekfrasi-Ekthesi_B-Lykeiou_html-empl/indexd_03.htm",
+      "note": "Επιλογή τίτλου που αποδίδει τη συμπληρωματικότητα μέσων.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    },
+    {
+      "id": "crit-17",
+      "status": "mapping_retained_internal",
+      "prompt": "Στη δεξιά υποθετική αφίσα του οπτικού τεκμηρίου Γ, ποια φράση περιορίζει ρητά τη χρονική διάρκεια της προσφοράς και δημιουργεί αίσθηση χρονικής πίεσης;",
+      "answer": "Η φράση «μόνο το Σαββατοκύριακο»",
+      "section": "Μορφές πειθούς · Α. Η πειθώ στη διαφήμιση",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2678/Ekfrasi-Ekthesi_G-Lykeiou_html-empl/indexb_00.html",
+      "note": "Αναγνώριση ρητού χρονικού περιορισμού ως μέσου διαφημιστικής πίεσης.",
+      "orderTask": false,
+      "wordingFlag": false,
+      "independentReview": false
+    }
+  ]
+}
