@@ -229,6 +229,9 @@ assert(modules.find(m=>m.id==='edit').items.every((q,i)=>stage7ById.has('edit-'+
 const stage8e2a=JSON.parse(read('docs/review-stage8e2a.json'));
 const e8e2ById=new Map(stage8e2a.rows.map(r=>[r.id,r]));
 assert.equal(e8e2ById.size,19);
+const stage8e2b=JSON.parse(read('docs/review-stage8e2b.json'));
+const e8e2bById=new Map(stage8e2b.rows.map(r=>[r.id,r]));
+assert.equal(e8e2bById.size,116);
 const activeById7=new Map(modules.flatMap(m=>m.items.map((q,i)=>[m.id+'-'+i,q])));
 
 /* Preserve Stage 7 historical snapshots; apply documented Stage 8 changes in sequence. */
@@ -423,6 +426,7 @@ for(const [id,t] of stage7ById){
  const s8d2=stage8d2ById.get(id);
  if(s8d2){for(const k of ['prompt','options','answer','why'])assert.equal(JSON.stringify(expected[k]),JSON.stringify(s8d2.before[k]),id);expected={...expected,...s8d2.after};}
  const e8e2=e8e2ById.get(id);if(e8e2){assert.equal(expected.prompt,e8e2.before,id);assert(expected.type==='order'&&e8e2.note&&!e8e2.independentReview,id);expected={...expected,prompt:e8e2.after};}
+ const e8e2b=e8e2bById.get(id);if(e8e2b){assert.equal(expected.prompt,e8e2b.before,id);assert(expected.type==='choice'&&e8e2b.note&&!e8e2b.independentReview,id);assert.equal(JSON.stringify(expected.answer),JSON.stringify(e8e2b.answer),id);expected={...expected,prompt:e8e2b.after};}
  assert.equal(JSON.stringify(activeById7.get(id)),JSON.stringify(expected),id);
  assert.equal(JSON.stringify(t.before.answer),JSON.stringify(t.after.answer),id);
  assert.equal(t.before.level,t.after.level,id);
@@ -433,7 +437,7 @@ for(const [id,t] of stage7ById){
 for(const r of rows){
  const a=align6e4.get(r.id);
  const edit7=stage7ById.get(r.id);
- if(a){assert(r.prompt===(e8e2ById.get(r.id)?.after??stage8d2ById.get(r.id)?.after.prompt??stage8b3ById.get(r.id)?.after.prompt??stage8b2ById.get(r.id)?.after.prompt??(edit7?edit7.after.prompt:a.promptSnapshot))&&r.specificSection===a.section&&r.specificSourceUrl===a.primaryUrl,r.id);assert.equal(JSON.stringify(activeAnswerById.get(r.id)),JSON.stringify(stage8b3ById.get(r.id)?.after.answer??stage8b2ById.get(r.id)?.after.answer??(edit7?edit7.after.answer:a.answerSnapshot)),r.id);assert(!a.independentReview&&a.note.trim(),r.id);}
+ if(a){assert(r.prompt===(e8e2bById.get(r.id)?.after??e8e2ById.get(r.id)?.after??stage8d2ById.get(r.id)?.after.prompt??stage8b3ById.get(r.id)?.after.prompt??stage8b2ById.get(r.id)?.after.prompt??(edit7?edit7.after.prompt:a.promptSnapshot))&&r.specificSection===a.section&&r.specificSourceUrl===a.primaryUrl,r.id);assert.equal(JSON.stringify(activeAnswerById.get(r.id)),JSON.stringify(stage8b3ById.get(r.id)?.after.answer??stage8b2ById.get(r.id)?.after.answer??(edit7?edit7.after.answer:a.answerSnapshot)),r.id);assert(!a.independentReview&&a.note.trim(),r.id);}
  r.stage7Status=edit7?.status||'pending';r.stage7Note=edit7?.note||'';
  assert(a,r.id);
  r.alignment6e4=a?.status||'pending';r.alignment6e4Note=a?.note||'';r.alignment6e4Additional=a?.additional.map(e=>e.section+' — '+e.url)||[];
@@ -454,10 +458,10 @@ assert.equal(e8ById.size,1500);assert.equal(stage8e1a.rows.length,1500);
 for(const r of rows){
  const e=e8ById.get(r.id),a=align6e4.get(r.id),q=activeById7.get(r.id);
  assert(e&&a&&q&&!e.independentReview,r.id);
- assert.equal(e.promptChanged,(e8e2ById.get(r.id)?.before??q.prompt)!==a.promptSnapshot,r.id);
+ assert.equal(e.promptChanged,(e8e2ById.get(r.id)?.before??e8e2bById.get(r.id)?.before??q.prompt)!==a.promptSnapshot,r.id);
  assert.equal(e.answerChanged,JSON.stringify(q.answer)!==JSON.stringify(a.answerSnapshot),r.id);
  if(e.status==='mapping_refined_internal'){
-  assert.equal(e.prompt,e8e2ById.get(r.id)?.before??q.prompt,r.id);assert.equal(JSON.stringify(e.answer),JSON.stringify(q.answer),r.id);
+  assert.equal(e.prompt,e8e2ById.get(r.id)?.before??e8e2bById.get(r.id)?.before??q.prompt,r.id);assert.equal(JSON.stringify(e.answer),JSON.stringify(q.answer),r.id);
   assert(e.topic&&e.goal&&e.section&&e.note&&canonicalLinks.has(e.url),r.id);
  }else assert.equal(e.status,e.promptChanged||e.answerChanged?'semantic_recheck_pending':'same_prompt_answer_as_6e4',r.id);
  r.mapping8eStatus=e.status;r.mapping8eTopic=e.topic||r.specificTopic;
@@ -477,12 +481,12 @@ for(const r of rows){
  r.mapping8eAdditional=[];
  r.mapping8eWordingFlag=false;
  if(!e)continue;
- assert.equal(e.prompt,e8e2ById.get(r.id)?.before??q.prompt,r.id);
+ assert.equal(e.prompt,e8e2ById.get(r.id)?.before??e8e2bById.get(r.id)?.before??q.prompt,r.id);
  assert.equal(JSON.stringify(e.answer),JSON.stringify(q.answer),r.id);
  assert.equal(e.section,r.specificSection,r.id);assert.equal(e.url,r.specificSourceUrl,r.id);
  assert(e.note&&!e.independentReview,r.id);
  assert.equal(e.orderTask,q.type==='order',r.id);
- assert.equal(e.wordingFlag,q.type==='order'&&/Σύνθεσε|Σχημάτισε/.test(e8e2ById.get(r.id)?.before??q.prompt),r.id);
+ assert.equal(e.wordingFlag,q.type==='order'&&/Σύνθεσε|Σχημάτισε/.test(e8e2ById.get(r.id)?.before??e8e2bById.get(r.id)?.before??q.prompt),r.id);
  assert(['goal_refined_internal','mapping_retained_internal'].includes(e.status),r.id);
  if(e.status==='goal_refined_internal'){assert(e.goal&&e.topic,r.id);r.mapping8eGoal=e.goal;r.mapping8eTopic=e.topic;}
  r.mapping8eStatus=e.status;r.mapping8eNote=e.note;r.mapping8eWordingFlag=e.wordingFlag&&!e8e2ById.has(r.id);
@@ -490,13 +494,15 @@ for(const r of rows){
 }
 assert.equal(stage8e1b.rows.filter(e=>e.status==='goal_refined_internal').length,5);
 assert.equal(rows.filter(r=>r.mapping8eStatus==='semantic_recheck_pending').length,0);
-const columns={id:'Κωδικός',station:'Σταθμός',domain:'Διδακτικό αντικείμενο',process:'Ενδεικτικές διαδικασίες οδηγιών (σε επίπεδο σταθμού)',goal:'Προτεινόμενος μαθησιακός στόχος',level:'Επίπεδο (προκαταρκτικό)',demand:'Ενδεικτική γνωστική απαίτηση',type:'Τύπος',folder:'Κωδικός φακέλου',folderTitle:'Τίτλος φακέλου',prompt:'Εκφώνηση',source:'Υφιστάμενη αναφορά (μη επαληθευμένη ανά άσκηση)',sourceIds:'Ταυτοποιημένες πηγές',sourceUrls:'Σύνδεσμοι πηγών',anchor:'Βασική πηγή σταθμού',chapter:'Ενότητα αναφοράς σταθμού',anchorUrl:'Σύνδεσμος βασικής πηγής',classification:'Μέθοδος αντιστοίχισης',linkStatus:'Κατάσταση βιβλιογραφικού ελέγχου',specificTopic:'Ειδικό διδακτικό αντικείμενο',specificSection:'Ειδική ενότητα αναφοράς',sectionStart:'Σελίδα έναρξης ενότητας (όχι θέση άσκησης)',specificSourceUrl:'Ψηφιακό αντίτυπο ειδικής πηγής',sectionEvidence:'Βάση και όρια ειδικής αντιστοίχισης',review:'Κατάσταση ανεξάρτητου ελέγχου',bibliography6eBook:'Ειδική βιβλιογραφική πηγή (6Ε)',bibliography6eStatus:'Επαλήθευση προορισμού / πίνακα περιεχομένων (6Ε)',original6eStatus:'Κατάσταση αρχικών αναφορών (6Ε)',originalPageVerified:'Αρχική σελιδοπαραπομπή επαληθευμένη ανά άσκηση',individualMappingVerified:'Ειδική αντιστοίχιση ανεξάρτητα επαληθευμένη',originalReferenceId:'Κωδικός αρχικής διατύπωσης 6Ε3',originalFragmentStatus:'Έλεγχος επιμέρους αναφορών 6Ε3',maronitisReview:'Έλεγχος συνάφειας Εγκολπίου 6Ε3',alignment6e4:'Εσωτερικός έλεγχος διδακτικής συνάφειας 6Ε4',alignment6e4Note:'Αιτιολόγηση και όρια 6Ε4',alignment6e4Additional:'Συμπληρωματικές πηγές 6Ε4',special6e4stStatus:'Ειδικός έλεγχος 6Ε4στ',special6e4stNote:'Όρια ειδικού ελέγχου 6Ε4στ',special6e4stUrl:'Πηγή ειδικού ελέγχου 6Ε4στ',canonicalPrimary6e5:'Κύρια βιβλιογραφική εγγραφή 6Ε5',canonicalSources6e5:'Κωδικοί ενοποιημένης βιβλιογραφίας 6Ε5',canonicalReferences6e5:'Ενοποιημένες βιβλιογραφικές εγγραφές 6Ε5',stage7Status:'Δεύτερη εσωτερική φιλολογική ανάγνωση',stage7Note:'Παρατήρηση δεύτερης ανάγνωσης',mapping8eStatus:'Κατάσταση επανελέγχου 8Ε1α',mapping8eTopic:'Ενεργό ειδικό αντικείμενο 8Ε1α',mapping8eGoal:'Ενεργός μαθησιακός στόχος 8Ε1α',mapping8eSection:'Ενεργή ενότητα αναφοράς 8Ε1α',mapping8eUrl:'Ενεργός σύνδεσμος 8Ε1α',mapping8eNote:'Αιτιολόγηση επανελέγχου 8Ε1',mapping8eAdditional:'Συμπληρωματικές πηγές 8Ε1β',mapping8eWordingFlag:'Εκφώνηση διάταξης προς αποσαφήνιση'};
+for(const r of rows){const e=e8e2bById.get(r.id);if(e){assert.equal(r.prompt,e.after,r.id);r.template8eStatus=e.status;r.template8eNote=e.note;}else{r.template8eStatus='';r.template8eNote='';}}
+const columns={id:'Κωδικός',station:'Σταθμός',domain:'Διδακτικό αντικείμενο',process:'Ενδεικτικές διαδικασίες οδηγιών (σε επίπεδο σταθμού)',goal:'Προτεινόμενος μαθησιακός στόχος',level:'Επίπεδο (προκαταρκτικό)',demand:'Ενδεικτική γνωστική απαίτηση',type:'Τύπος',folder:'Κωδικός φακέλου',folderTitle:'Τίτλος φακέλου',prompt:'Εκφώνηση',source:'Υφιστάμενη αναφορά (μη επαληθευμένη ανά άσκηση)',sourceIds:'Ταυτοποιημένες πηγές',sourceUrls:'Σύνδεσμοι πηγών',anchor:'Βασική πηγή σταθμού',chapter:'Ενότητα αναφοράς σταθμού',anchorUrl:'Σύνδεσμος βασικής πηγής',classification:'Μέθοδος αντιστοίχισης',linkStatus:'Κατάσταση βιβλιογραφικού ελέγχου',specificTopic:'Ειδικό διδακτικό αντικείμενο',specificSection:'Ειδική ενότητα αναφοράς',sectionStart:'Σελίδα έναρξης ενότητας (όχι θέση άσκησης)',specificSourceUrl:'Ψηφιακό αντίτυπο ειδικής πηγής',sectionEvidence:'Βάση και όρια ειδικής αντιστοίχισης',review:'Κατάσταση ανεξάρτητου ελέγχου',bibliography6eBook:'Ειδική βιβλιογραφική πηγή (6Ε)',bibliography6eStatus:'Επαλήθευση προορισμού / πίνακα περιεχομένων (6Ε)',original6eStatus:'Κατάσταση αρχικών αναφορών (6Ε)',originalPageVerified:'Αρχική σελιδοπαραπομπή επαληθευμένη ανά άσκηση',individualMappingVerified:'Ειδική αντιστοίχιση ανεξάρτητα επαληθευμένη',originalReferenceId:'Κωδικός αρχικής διατύπωσης 6Ε3',originalFragmentStatus:'Έλεγχος επιμέρους αναφορών 6Ε3',maronitisReview:'Έλεγχος συνάφειας Εγκολπίου 6Ε3',alignment6e4:'Εσωτερικός έλεγχος διδακτικής συνάφειας 6Ε4',alignment6e4Note:'Αιτιολόγηση και όρια 6Ε4',alignment6e4Additional:'Συμπληρωματικές πηγές 6Ε4',special6e4stStatus:'Ειδικός έλεγχος 6Ε4στ',special6e4stNote:'Όρια ειδικού ελέγχου 6Ε4στ',special6e4stUrl:'Πηγή ειδικού ελέγχου 6Ε4στ',canonicalPrimary6e5:'Κύρια βιβλιογραφική εγγραφή 6Ε5',canonicalSources6e5:'Κωδικοί ενοποιημένης βιβλιογραφίας 6Ε5',canonicalReferences6e5:'Ενοποιημένες βιβλιογραφικές εγγραφές 6Ε5',stage7Status:'Δεύτερη εσωτερική φιλολογική ανάγνωση',stage7Note:'Παρατήρηση δεύτερης ανάγνωσης',mapping8eStatus:'Κατάσταση επανελέγχου 8Ε1α',mapping8eTopic:'Ενεργό ειδικό αντικείμενο 8Ε1α',mapping8eGoal:'Ενεργός μαθησιακός στόχος 8Ε1α',mapping8eSection:'Ενεργή ενότητα αναφοράς 8Ε1α',mapping8eUrl:'Ενεργός σύνδεσμος 8Ε1α',mapping8eNote:'Αιτιολόγηση επανελέγχου 8Ε1',mapping8eAdditional:'Συμπληρωματικές πηγές 8Ε1β',mapping8eWordingFlag:'Εκφώνηση διάταξης προς αποσαφήνιση',template8eStatus:'Επανέλεγχος εξεταστικού προτύπου 8Ε2β',template8eNote:'Αιτιολόγηση επανελέγχου προτύπου 8Ε2β'};
 const csv=v=>'"'+String(Array.isArray(v)?v.join(' | '):v??'').replaceAll('"','""')+'"';
 const keys=Object.keys(columns), lines=[keys.map(k=>csv(columns[k])).join(','),...rows.map(r=>keys.map(k=>csv(r[k])).join(','))];
 const summary={total:rows.length,stationCounts:Object.fromEntries(modules.map(m=>[m.id,m.items.length])),levelCounts:Object.fromEntries([1,2,3].map(l=>[l,rows.filter(r=>r.level===l).length])),identifiedSources:rows.filter(r=>r.sourceIds.length).length,unidentifiedSources:rows.filter(r=>!r.sourceIds.length).length,manuallyMappedSections:rows.filter(r=>r.specificSection).length,manuallyMappedByStation:{lex:rows.filter(r=>r.id.startsWith('lex-')&&r.specificSection).length,edit:rows.filter(r=>r.id.startsWith('edit-')&&r.specificSection).length,par:rows.filter(r=>r.id.startsWith('par-')&&r.specificSection).length,coh:rows.filter(r=>r.id.startsWith('coh-')&&r.specificSection).length,var:rows.filter(r=>r.id.startsWith('var-')&&r.specificSection).length,com:rows.filter(r=>r.id.startsWith('com-')&&r.specificSection).length,dia:rows.filter(r=>r.id.startsWith('dia-')&&r.specificSection).length,desc:rows.filter(r=>r.id.startsWith('desc-')&&r.specificSection).length,nar:rows.filter(r=>r.id.startsWith('nar-')&&r.specificSection).length,read:rows.filter(r=>r.id.startsWith('read-')&&r.specificSection).length,sum:rows.filter(r=>r.id.startsWith('sum-')&&r.specificSection).length,the:rows.filter(r=>r.id.startsWith('the-')&&r.specificSection).length,news:rows.filter(r=>r.id.startsWith('news-')&&r.specificSection).length,crit:rows.filter(r=>r.id.startsWith('crit-')&&r.specificSection).length},individuallyVerified:0,linkedFolders:rows.filter(r=>r.folder).length,sourceRegistry:refs,bibliography6e:{destinations:bibByUrl.size,htmlDestinations:bib6e.entries.filter(e=>!e.pages).length,pdfDestinations:bib6e.entries.filter(e=>e.pages).length,mappedHtmlRows:rows.filter(r=>r.bibliography6eStatus==='official_html_section_retrieved').length,mappedPdfRows:rows.filter(r=>r.bibliography6eStatus==='official_pdf_contents_visually_checked').length,originalReferenceStrings:new Set(rows.map(r=>r.source)).size,originalGuidanceRows:rows.filter(r=>r.sourceIds.includes('OD')).length,originalMaronitisRows:rows.filter(r=>r.sourceIds.includes('EG')).length,originalPagesIndividuallyVerified:0,individualMappingsIndependentlyVerified:0,originalReferenceAudit:original6e3.summary,alignmentReview6e4:{rows:align6e4.size,groups:review6e4a.summary.groups+review6e4b.summary.groups+review6e4c.summary.groups+review6e4d.summary.groups+review6e4e.summary.groups,statuses:Object.fromEntries([...new Set([...align6e4.values()].map(r=>r.status))].map(s=>[s,[...align6e4.values()].filter(r=>r.status===s).length])),additionalAnchors:[...align6e4.values()].filter(r=>r.additional.length).length,independentlyVerified:0,subcycles:{a:review6e4a.summary,b:review6e4b.summary,c:review6e4c.summary,d:review6e4d.summary,e:review6e4e.summary},special:special6e4st.summary},unified6e5:unified6e5.summary},stage7:{a:stage7a.summary,b:stage7b.summary,g:stage7g.summary,d:stage7d.summary,e:stage7e.summary,st:stage7st.summary,z:stage7z.summary,h:stage7h.summary,th:stage7th.summary,i:stage7i.summary,ia:stage7ia.summary,ib:stage7ib.summary,ig:stage7ig.summary,id:stage7id.summary,ie:stage7ie.summary,totalReviewed:stage7ById.size,independentlyVerified:0}};
 summary.stage8e1a=stage8e1a.summary;
 summary.stage8e1b=stage8e1b.summary;
 summary.stage8e2a=stage8e2a.summary;
+summary.stage8e2b=stage8e2b.summary;
 assert.equal(rows.filter(r=>r.mapping8eWordingFlag).length,0);
 mkdirSync(new URL('dist/',root),{recursive:true});
 writeFileSync(new URL('dist/Logopoli_v1.0-rc.1_curriculum.csv',root),'\uFEFF'+lines.join('\r\n')+'\r\n');
