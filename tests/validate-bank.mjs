@@ -56,7 +56,7 @@ for(let j=0;j<modules.length;j++){
  }
 }
 assert.equal(newPrompts.size,1500);assert.equal(Object.keys(revised.packetById).length,57);assert.equal(changes,Object.keys(revised.review095.patches).length);assert(Object.keys(revised.review095.patches).every(id=>oldIds.has(id)));
-console.log(JSON.stringify({version:'v1.0-rc.1',activities:newPrompts.size,reviewed:changes,levelChanges,folders:Object.keys(revised.packetById).length},null,2));
+console.log(JSON.stringify({version:'v1.0.0',activities:newPrompts.size,reviewed:changes,levelChanges,folders:Object.keys(revised.packetById).length},null,2));
 
 const lexReview=JSON.parse(readFileSync(new URL('../docs/review-lex.json',import.meta.url),'utf8'));
 assert.equal(lexReview.length,200);

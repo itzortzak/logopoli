@@ -21,7 +21,7 @@ jobs:
       - run: node scripts/stage6d-evidence.mjs
       - uses: actions/upload-artifact@v4
         with:
-          name: Logopoli-v1.0-rc.1-standalone-and-audit
+          name: Logopoli-v1.0.0-standalone-and-audit
           path: dist/
   browser:
     runs-on: ubuntu-24.04
@@ -42,5 +42,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Logopoli-v1.0-rc.1-browser-${{ matrix.engine }}
+          name: Logopoli-v1.0.0-browser-${{ matrix.engine }}
           path: dist/browser/

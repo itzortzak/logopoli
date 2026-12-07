@@ -1,14 +1,14 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite this version. Release candidate; not yet a validated final release."
+message: "If you use this software, please cite this version. Stable software release; independent educational validation pending."
 title: "ΛΟΓΟΠΟΛΗ — Η πόλη των λέξεων"
 type: software
 authors:
   - family-names: Tzortzakakis
     given-names: Ioannis K.
-version: "1.0-rc.1"
+version: "1.0.0"
 repository-code: "https://github.com/itzortzak/logopoli"
 url: "https://itzortzak.github.io/logopoli/"
-abstract: "Ψηφιακό εκπαιδευτικό παιχνίδι για τη Νεοελληνική Γλώσσα Α΄ Γενικού Λυκείου. Υποψήφια έκδοση με 1500 πρωτότυπες ασκήσεις, φακέλους κειμένων και δραστηριότητες παραγωγής λόγου."
+abstract: "Ψηφιακό εκπαιδευτικό παιχνίδι για τη Νεοελληνική Γλώσσα Α΄ Γενικού Λυκείου. Πρώτη σταθερή έκδοση λογισμικού με 1500 πρωτότυπες ασκήσεις, φακέλους κειμένων και δραστηριότητες παραγωγής λόγου."
 keywords:
   - Modern Greek language
   - secondary education

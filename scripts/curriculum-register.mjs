@@ -505,6 +505,6 @@ summary.stage8e2a=stage8e2a.summary;
 summary.stage8e2b=stage8e2b.summary;
 assert.equal(rows.filter(r=>r.mapping8eWordingFlag).length,0);
 mkdirSync(new URL('dist/',root),{recursive:true});
-writeFileSync(new URL('dist/Logopoli_v1.0-rc.1_curriculum.csv',root),'\uFEFF'+lines.join('\r\n')+'\r\n');
-writeFileSync(new URL('dist/Logopoli_v1.0-rc.1_curriculum.json',root),JSON.stringify({summary,rows},null,2)+'\n');
+writeFileSync(new URL('dist/Logopoli_v1.0.0_curriculum.csv',root),'\uFEFF'+lines.join('\r\n')+'\r\n');
+writeFileSync(new URL('dist/Logopoli_v1.0.0_curriculum.json',root),JSON.stringify({summary,rows},null,2)+'\n');
 console.log(JSON.stringify(summary,null,2));

@@ -225,7 +225,7 @@ try{
 
 
 
- const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0-rc.1.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);results.push('standalone build');
+ const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0.0.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);results.push('standalone build');
  const blocked=await browser.newContext();await blocked.addInitScript(()=>{Object.defineProperty(window,'localStorage',{get(){throw Error('Blocked for test')}})});const p2=await blocked.newPage();p2.on('pageerror',e=>errors.push(String(e)));await p2.goto(base+'/index.html');assert(await p2.locator('#storageNotice096').isVisible());await blocked.close();results.push('unavailable local storage');
  assert.deepEqual(errors,[]);results.push('no uncaught JavaScript or HTTP errors');await ctx.close();
 }finally{await browser?.close();await new Promise(r=>server.close(r));await writeFile(resolve(root,'dist/browser/'+engine+'-results.json'),JSON.stringify({engine,passed:results},null,2));console.log(JSON.stringify({engine,passed:results},null,2));}

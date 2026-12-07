@@ -1,15 +1,15 @@
-name: Publish Logopoli release candidate
+name: Publish Logopoli v1.0.0
 on:
   push:
     branches: [main]
     paths:
-      - 'docs/release-v1.0-rc.1.md'
-      - '.github/workflows/publish-rc.yml'
+      - 'docs/release-v1.0.0.md'
+      - '.github/workflows/publish-v1.yml'
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: logopoli-release-v1-rc1
+  group: logopoli-release-v1
   cancel-in-progress: false
 jobs:
   build:
@@ -24,20 +24,22 @@ jobs:
       - run: node scripts/build-standalone.mjs
       - run: node scripts/audit-bank.mjs
       - run: node scripts/curriculum-register.mjs
+      - run: node scripts/stage6-audit.mjs
+      - run: node scripts/stage6d-evidence.mjs
       - run: |
           mkdir -p release-assets site
-          cp dist/Logopoli_v1.0-rc.1.html dist/Logopoli_v1.0-rc.1_curriculum.csv dist/Logopoli_v1.0-rc.1_curriculum.json release-assets/
+          cp dist/Logopoli_v1.0.0.html dist/Logopoli_v1.0.0_curriculum.csv dist/Logopoli_v1.0.0_curriculum.json dist/Logopoli_v1.0.0_audit.csv release-assets/
           (cd release-assets && sha256sum * > SHA256SUMS.txt)
           cp index.html site/
           cp -r content site/
-          cp dist/Logopoli_v1.0-rc.1.html site/
+          cp dist/Logopoli_v1.0.0.html site/
       - uses: actions/upload-artifact@v4
         with:
-          name: rc-release-assets
+          name: v1-release-assets
           path: release-assets/
       - uses: actions/upload-artifact@v4
         with:
-          name: rc-site
+          name: v1-site
           path: site/
   browser:
     if: github.ref == 'refs/heads/main'
@@ -65,19 +67,19 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: rc-release-assets
+          name: v1-release-assets
           path: release-assets
-      - name: Publish immutable-version prerelease
+      - name: Publish immutable-version stable release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          tag=v1.0-rc.1
+          tag=v1.0.0
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "Release already exists; leaving its tag and assets unchanged."
             exit 0
           fi
-          gh release create "$tag" release-assets/* --target "$GITHUB_SHA" --title "Λογόπολη v1.0-rc.1" --prerelease --notes-file docs/release-v1.0-rc.1.md
+          gh release create "$tag" release-assets/* --target "$GITHUB_SHA" --title "Λογόπολη v1.0.0" --latest --notes-file docs/release-v1.0.0.md
   pages:
     needs: [build, browser, release]
     runs-on: ubuntu-24.04
@@ -109,7 +111,7 @@ jobs:
       - uses: actions/download-artifact@v4
         if: steps.config.outputs.workflow == 'true'
         with:
-          name: rc-site
+          name: v1-site
           path: site
       - uses: actions/configure-pages@v5
         if: steps.config.outputs.workflow == 'true'
