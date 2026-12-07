@@ -401,3 +401,6 @@ console.log('Stage 8D2: 52 visual exercise snapshots; 1 prompt clarification, st
 
 /* Stage 8D3: run arithmetic, rendered-markup and option regression checks in bank CI. */
 await import('../scripts/stage8d3-numeric.mjs');
+
+/* Stage 8D4: caption and alternative-description regression checks. */
+await import('../scripts/stage8d4-captions.mjs');

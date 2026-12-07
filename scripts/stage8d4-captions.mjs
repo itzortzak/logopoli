@@ -1,0 +1,27 @@
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+import assert from 'node:assert/strict';
+const root=new URL('../',import.meta.url),read=p=>readFileSync(new URL(p,root),'utf8');
+const html=read('index.html');
+const data=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1]+'\n'+read('content/v094.js')+'\n'+read('content/v095-review.js');
+const {modules,packetById}=runInNewContext(data+'\n;({modules,packetById})');
+const ex=(a,b)=>{const i=html.indexOf(a),j=html.indexOf(b,i);assert(i>=0&&j>i,a);return html.slice(i,j);};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const {packetMaterial,visual5ia3,caseVisual5ia3,surveyGraphic094,missions,missionVisual,routeArtwork}=runInNewContext(ex('function packetGraphic(p)','const packetLinks=')+'\n'+ex('const visual5ia3=','function readingMaterial095')+'\n'+ex('function surveyGraphic094(p)','function openPacket(id)')+'\n'+ex('const missionChoice=','function prepareMission')+'\n'+ex('function missionVisual(a,q)','function missionInput(a,q)')+'\n'+ex('function routeArtwork()','function routeStage(r)')+'\n;({packetMaterial,visual5ia3,caseVisual5ia3,surveyGraphic094,missions,missionVisual,routeArtwork})',{esc});
+const capture=(markup,type)=>{const alt=markup.match(/<svg[^>]*aria-label="([^"]+)"/)?.[1]??markup.match(/<table aria-label="([^"]+)"/)?.[1]??null;const cap=markup.match(/<figcaption>([\s\S]*?)<\/figcaption>/)?.[1]??null;const small=markup.match(/<small>([\s\S]*?)<\/small>/)?.[1]??null;return {alt,caption:cap??small,footnote:type==='table'?small:null};};
+const ledger=JSON.parse(read('docs/review-stage8d4.json'));
+const actual=new Map();
+for(const p of Object.values(packetById).filter(p=>p.visual))actual.set(p.id,capture(packetMaterial(p),'svg'));
+for(const [id,v] of Object.entries(visual5ia3))actual.set(id+'-'+v.kind,capture(caseVisual5ia3(id),'svg'));
+for(const p of Object.values(packetById).filter(p=>p.survey))actual.set(p.id+'-Γ',capture(surveyGraphic094(p),'table'));
+actual.set('mission-desc-art',capture(missionVisual({def:missions.desc,r:0,passed:false},missions.desc.rounds[0]),'svg'));
+actual.set('route-museum-art',capture(routeArtwork(),'svg'));
+assert.equal(actual.size,38);assert.equal(ledger.records.length,38);
+assert.equal(new Set(ledger.records.map(r=>r.id)).size,38);
+for(const r of ledger.records){assert(r.note.trim(),r.id);assert(actual.has(r.id),r.id);assert.equal(JSON.stringify(actual.get(r.id)),JSON.stringify(r.after),r.id);assert.equal(r.status,JSON.stringify(r.before)===JSON.stringify(r.after)?'retained':'revised',r.id);if(r.kind==='table'){assert(r.after.footnote.includes('100% = 30 απαντήσεις'),r.id);assert(r.after.footnote.includes('Υποθετικά δεδομένα'),r.id);}else {assert(r.after.alt&&r.after.caption,r.id);assert(r.after.caption.includes(r.after.alt),r.id);}}
+assert.equal(ledger.records.filter(r=>r.status==='revised').length,ledger.summary.revised);
+assert.equal(ledger.records.filter(r=>r.before.alt!==r.after.alt).length,ledger.summary.altRevisions);
+assert.equal(ledger.records.filter(r=>r.before.caption!==r.after.caption||r.before.footnote!==r.after.footnote).length,ledger.summary.captionOrFootnoteRevisions);
+for(const id of ['leisure','sport','nutrition'])assert(actual.get(id).alt.includes('πλήρης ράβδος αντιστοιχεί στη μεγαλύτερη τιμή'),id);
+assert.equal(modules.reduce((n,m)=>n+m.items.length,0),1500);
+console.log('Stage 8D4: verified 38 caption/alternative-description snapshots and distinct bar scales.');
