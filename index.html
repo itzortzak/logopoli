@@ -38,6 +38,13 @@ header{background:linear-gradient(115deg,#112f3a 0%,#1b4e56 72%,#205c5a 100%);bo
 .visual-scroll svg{display:block;width:100%;min-width:640px;height:auto;max-height:none}
 .visual-scroll:focus-visible{outline-offset:-3px}
 .visual-scroll-hint{margin:0 0 8px;color:#344d55;font-size:.875rem;line-height:1.4}
+.visual-fit{display:none;align-items:center;gap:8px;min-height:44px;margin:0 0 6px;font-size:.875rem;font-weight:650;color:#173d49;cursor:pointer}
+.visual-fit input{width:20px;height:20px;flex-shrink:0;accent-color:#176c67}
+.visual-fit:has(input:checked)+.visual-scroll svg{min-width:0}
+@media(max-width:800px){.visual-fit{display:flex}}
+@media print{.visual-fit{display:none!important}}
+.survey094 th[scope="row"]{hyphens:auto}
+
 .survey094{margin:12px 0;padding:clamp(10px,2vw,16px)}
 .survey094 table{font-size:1rem}
 .survey094 th,.survey094 td{padding:9px 6px;vertical-align:top}
@@ -140,15 +147,15 @@ function packetGraphic(p){
  const person=(x,y,color)=>`<circle cx="${x}" cy="${y}" r="26" fill="#d9a77d"/><path d="M${x-43} ${y+96} Q${x-40} ${y+33} ${x} ${y+32} Q${x+40} ${y+33} ${x+43} ${y+96}Z" fill="${color}"/><circle cx="${x-8}" cy="${y-3}" r="2.5"/><circle cx="${x+8}" cy="${y-3}" r="2.5"/><path d="M${x-8} ${y+8} q8 8 16 0" fill="none" stroke="#513c32" stroke-width="2"/>`;
  if(p.visual==='language')return wrap(card(18,18,604,244,'#193f49')+t(320,62,'ΣΥΖΗΤΑΜΕ',35,'#fff')+t(320,96,'Παρασκευή · 13.30 · Βιβλιοθήκη',20,'#d4e9e3')+['Μίλα','Άκου','Απάντησε'].map((v,i)=>card(45+i*185,123,180,90,['#e8c278','#d4e9e3','#e9d8b8'][i])+t(135+i*185,175,v,24)).join('')+t(320,242,'Μια συζήτηση για τα κινητά στα διαλείμματα',16,'#fff'));
  if(p.visual==='generations')return wrap(t(320,32,'Γνώσεις που ταξιδεύουν',24)+person(112,99,'#4e8d88')+person(525,99,'#ab6857')+card(175,77,65,112,'#24434d')+card(181,86,53,90,'#d6ece6')+card(394,115,74,57,'#ad8452')+`<circle cx="448" cy="143" r="14" fill="#30464c"/><path d="M400 115l35-39" stroke="#30464c" stroke-width="3"/><path d="M255 118h123l-15-12m15 12-15 12M378 160H255l15-12m-15 12 15 12" stroke="#24776e" stroke-width="5" fill="none"/>`+t(320,245,'Ανταλλαγή γνώσεων',23));
- if(p.visual==='nutrition')return wrap(t(320,31,'Προτεραιότητες για το κυλικείο',23)+[['Ποικιλία',11],['Ενημέρωση για συστατικά',9],['Προσιτές τιμές',10]].map(([label,n],i)=>{let y=56+i*60;return t(18,y+22,label,15,'#183f48',600,'start')+card(218,y,290,32,'#dce4df')+card(218,y,n/11*290,32,['#246d65','#416c82','#935638'][i])+t(522,y+22,n,19,'#183f48',700,'start')}).join('')+t(320,260,'30 υποθετικές απαντήσεις · μία επιλογή ανά άτομο',15));
+ if(p.visual==='nutrition')return wrap(t(320,31,'Προτεραιότητες για το κυλικείο',23)+[['Ποικιλία',11],['Ενημέρωση για συστατικά',9],['Προσιτές τιμές',10]].map(([label,n],i)=>{let y=56+i*60;return t(18,y+22,label,15,'#183f48',600,'start')+card(260,y,290,32,'#dce4df')+card(260,y,n/11*290,32,['#246d65','#416c82','#935638'][i])+t(565,y+22,n,19,'#183f48',700,'start')}).join('')+t(320,260,'30 υποθετικές απαντήσεις · μία επιλογή ανά άτομο',15));
  if(p.visual==='leisure'||p.visual==='sport'){
  const leisure=p.visual==='leisure',data=leisure?[['Περίπατος',60],['Ανάγνωση / μουσική',45],['Ηλεκτρονικό παιχνίδι',45],['Ξεκούραση',30]]:[['Ομαδικό παιχνίδι',12],['Σκυταλοδρομία',8],['Περίπατος',10]], max=leisure?60:12;
- return wrap(t(320,31,leisure?'Ενδεικτικό τρίωρο':'Δηλώσεις προτίμησης (υποθετικές)',22)+data.map(([label,n],i)=>{let y=53+i*(leisure?47:60);return t(18,y+22,label,16,'#183f48',600,'start')+card(218,y,290,32,'#dce4df')+card(218,y,n/max*290,32,['#246d65','#416c82','#935638','#725c85'][i])+t(522,y+22,n+(leisure?'΄':''),19,'#183f48',700,'start')}).join('')+t(320,260,leisure?'Σύνολο: 180 λεπτά · προσαρμόζεται στις ανάγκες':'Εκπαιδευτική προσομοίωση · όχι πραγματική έρευνα',15));}
- if(p.visual==='health')return wrap(card(12,12,302,256,'#dcebe1')+card(326,12,302,256,'#eac58b')+t(163,42,'Α · ΑΝΤΑΛΛΑΓΗ',21)+t(477,42,'Β · ΠΡΟΣΦΟΡΑ',21)+`<path d="M116 66l-42 33 28 31 16-14v63h90v-63l16 14 28-31-42-33-30 15-17-12-17 12Z" fill="#4a8d81"/><path d="M430 62l-36 32 19 29 18-12v61h91v-61l18 12 19-29-36-32-24 12-24-12-21 12Z" fill="#9a4f40"/><path d="M475 78v94" stroke="#f2cfac" stroke-width="3"/>`+t(163,215,'Χωρίς χρήματα',21)+t(163,244,'Έως 3 ανά άτομο',17)+t(477,193,'Έκπτωση',15)+t(477,226,'20%',43,'#792e25',800)+t(477,248,'Μόνο το Σαββατοκύριακο',16));
+ return wrap(t(320,31,leisure?'Ενδεικτικό τρίωρο':'Δηλώσεις προτίμησης (υποθετικές)',22)+data.map(([label,n],i)=>{let y=53+i*(leisure?47:60);return t(18,y+22,label,16,'#183f48',600,'start')+card(260,y,290,32,'#dce4df')+card(260,y,n/max*290,32,['#246d65','#416c82','#935638','#725c85'][i])+t(565,y+22,n+(leisure?'΄':''),19,'#183f48',700,'start')}).join('')+t(320,260,leisure?'Σύνολο: 180 λεπτά · προσαρμόζεται στις ανάγκες':'Εκπαιδευτική προσομοίωση · όχι πραγματική έρευνα',15));}
+ if(p.visual==='health')return wrap(card(12,12,302,256,'#dcebe1')+card(326,12,302,256,'#eac58b')+t(163,42,'Α · ΑΝΤΑΛΛΑΓΗ',21)+t(477,42,'Β · ΠΡΟΣΦΟΡΑ',21)+`<path d="M116 66l-42 33 28 31 16-14v63h90v-63l16 14 28-31-42-33-30 15-17-12-17 12Z" fill="#4a8d81"/><path d="M430 62l-36 32 19 29 18-12v61h91v-61l18 12 19-29-36-32-24 12-24-12-21 12Z" fill="#9a4f40"/><path d="M475 78v94" stroke="#f2cfac" stroke-width="3"/>`+t(163,215,'Χωρίς χρήματα',21)+t(163,244,'Έως 3 ανά άτομο',17)+t(477,190,'Έκπτωση',15)+t(477,226,'20%',38,'#792e25',800)+t(477,248,'Μόνο το Σαββατοκύριακο',16));
  if(p.visual==='laughter')return wrap(t(320,29,'Μια πρόβα με απρόοπτο',22)+[0,1,2].map(i=>card(12+i*207,43,202,225,['#dae8df','#f3d9a6','#dce9ec'][i])).join('')+person(113,132,'#557d91')+person(320,132,'#b36d53')+person(476,141,'#557d91')+person(572,141,'#b36d53')+t(113,74,'Στην πρόβα…',16)+t(320,74,'Στο φεγγάρι!',16)+t(527,67,'Ας σταματήσουμε εδώ.',14)+t(527,88,'Εντάξει.',16)+t(113,251,'1',17)+t(320,251,'2',17)+t(527,251,'3',17));
  throw new Error('Unknown packet visual: '+p.visual);
 }
-function packetMaterial(p){return `<section class="packetmaterials"><div class="packettext"><span class="tag">Κείμενο Α · ${esc(p.texts[0].kind)}</span><h3>${esc(p.texts[0].title)}</h3><p>${esc(p.texts[0].text)}</p></div><div class="packettext"><span class="tag">Κείμενο Β · ${esc(p.texts[1].kind)}</span><h3>${esc(p.texts[1].title)}</h3><p>${esc(p.texts[1].text)}</p></div><figure class="packetfigure"><p class="visual-scroll-hint">Αν το τεκμήριο δεν χωρά στην οθόνη, σύρε οριζόντια ή εστίασε στο πλαίσιο και χρησιμοποίησε τα βέλη.</p><div class="visual-scroll" tabindex="0" role="region" aria-label="Οριζόντια κύλιση οπτικού τεκμηρίου">${packetGraphic(p)}</div><figcaption><strong>Τεκμήριο Γ · ${esc(({"language":"Αφίσα σχολικής συζήτησης","generations":"Σχηματική εικόνα ανταλλαγής γνώσεων","leisure":"Ενδεικτική κατανομή τρίωρης ψυχαγωγίας","sport":"Υποθετικές δηλώσεις αθλητικής προτίμησης","health":"Ανταλλαγή ενδυμάτων και εμπορική προσφορά","nutrition":"Υποθετικές προτεραιότητες για το κυλικείο","laughter":"Μια πρόβα με απρόοπτο"})[p.id]||p.title)}</strong><br>Πρωτότυπη εκπαιδευτική προσομοίωση. ${esc(p.alt)}</figcaption></figure></section>`;}
+function packetMaterial(p){return `<section class="packetmaterials"><div class="packettext"><span class="tag">Κείμενο Α · ${esc(p.texts[0].kind)}</span><h3>${esc(p.texts[0].title)}</h3><p>${esc(p.texts[0].text)}</p></div><div class="packettext"><span class="tag">Κείμενο Β · ${esc(p.texts[1].kind)}</span><h3>${esc(p.texts[1].title)}</h3><p>${esc(p.texts[1].text)}</p></div><figure class="packetfigure"><p class="visual-scroll-hint">Αν το τεκμήριο δεν χωρά στην οθόνη, σύρε οριζόντια ή εστίασε στο πλαίσιο και χρησιμοποίησε τα βέλη.</p><label class="visual-fit"><input type="checkbox">Προσαρμογή ολόκληρου του γραφικού στην οθόνη</label><div class="visual-scroll" tabindex="0" role="region" aria-label="Οριζόντια κύλιση οπτικού τεκμηρίου">${packetGraphic(p)}</div><figcaption><strong>Τεκμήριο Γ · ${esc(({"language":"Αφίσα σχολικής συζήτησης","generations":"Σχηματική εικόνα ανταλλαγής γνώσεων","leisure":"Ενδεικτική κατανομή τρίωρης ψυχαγωγίας","sport":"Υποθετικές δηλώσεις αθλητικής προτίμησης","health":"Ανταλλαγή ενδυμάτων και εμπορική προσφορά","nutrition":"Υποθετικές προτεραιότητες για το κυλικείο","laughter":"Μια πρόβα με απρόοπτο"})[p.id]||p.title)}</strong><br>Πρωτότυπη εκπαιδευτική προσομοίωση. ${esc(p.alt)}</figcaption></figure></section>`;}
 const packetLinks={};
 textPackets.forEach(p=>{packetLinks[p.id]=p.questions.map(q=>{const m=modules.find(m=>m.id===q.module),i=m.items.length;m.items.push({type:'choice',level:q.level,prompt:q.prompt,answer:q.answer,options:q.options,why:q.why,source:p.source,packet:p.id});return {m,i};});});
 
@@ -254,7 +261,7 @@ function caseVisual5ia3(id){
  }else if(v.scene==='books'){
   b+=rect(65,23,510,260,light,ink,0);
   for(const [i,x] of [102,268,434].entries()){
-   b+=rect(x,52,105,116,paper,ink)+txt(x+52,77,'Προθήκη '+(i+1),17);
+   b+=rect(x,52,105,116,paper,ink)+txt(x+52,77,'Προθήκη '+(i+1),15);
    for(let j=0;j<4;j++)b+=rect(x+13+j*21,94,15,51,j%2?gold:'#88b0a5',ink,1);
   }
   b+=rect(93,220,176,45,gold,ink)+txt(181,247,'Τίτλος έκθεσης',19);
@@ -265,7 +272,7 @@ function caseVisual5ia3(id){
   b+=rect(68,45,246,217,'#f7faf9',green,2)+txt(191,70,'Πρώτη προθήκη',20);
   b+='<path d="M140 96 L170 82 L191 122 L212 82 L242 96 L256 222 L191 236 L126 222Z" fill="#31444b" stroke="'+ink+'" stroke-width="2"/>';
   for(let i=0;i<4;i++)b+=circle(191,140+i*21,4,'#c7c9c7');
-  b+=rect(388,192,170,49,paper,ink)+txt(473,222,'Χωριστό τεκμήριο',17);
+  b+=rect(378,192,190,49,paper,ink)+txt(473,222,'Χωριστό τεκμήριο',16);
  }else if(v.scene==='facade'){
   b+=line(32,262,608,262,ink,3)+rect(50,72,540,168,'#e9d8bd',ink,0)+rect(40,57,560,16,'#b8a58d',ink,0);
   for(const x of [88,184,396,492])b+=rect(x,109,60,78,'#a6c4c9',ink,0)+line(x+30,109,x+30,187)+line(x,148,x+60,148);
@@ -273,7 +280,7 @@ function caseVisual5ia3(id){
  }else if(v.scene==='maps'){
   for(const [x,variant] of [[25,false],[335,true]]){
    b+=txt(x+140,32,variant?'Εκδοχή 2':'Εκδοχή 1',23)+rect(x,48,280,228,light,ink,0);
-   b+=rect(x+195,75,60,55,gold,ink,0)+txt(x+225,107,'Πλατεία',16);
+   b+=rect(x+195,75,60,55,gold,ink,0)+txt(x+225,92,'Πλατεία',13);
    for(const [dx,dy] of [[25,70],[85,70],[25,135],[85,135],[180,175]])b+=rect(x+dx,dy,40,34,'#fff',ink,0);
    const p=variant?'M'+(x+35)+' 244 L'+(x+145)+' 244 L'+(x+145)+' 100 L'+(x+195)+' 100':'M'+(x+35)+' 244 L'+(x+195)+' 100';
    b+='<path d="'+p+'" fill="none" stroke="#22665d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>';
@@ -283,7 +290,7 @@ function caseVisual5ia3(id){
   b+='<path d="M270 50 L225 68 L194 120 L240 144 L254 122 L254 173 L386 173 L386 122 L400 144 L446 120 L415 68 L370 50 L345 80 L295 80Z" fill="#34796b" stroke="'+ink+'" stroke-width="3"/>';
   b+=txt(320,225,'Απαραίτητο',36,ink,800)+txt(320,263,'για κάθε έφηβο!',32,ink,800);
  }else throw Error('Unknown case visual '+id);
- return '<figure class="packetfigure casevisual5ia3" data-casevisual="'+esc(id)+'"><p class="visual-scroll-hint">Αν το τεκμήριο δεν χωρά στην οθόνη, σύρε οριζόντια ή εστίασε στο πλαίσιο και χρησιμοποίησε τα βέλη.</p><div class="visual-scroll" tabindex="0" role="region" aria-label="Οριζόντια κύλιση οπτικού τεκμηρίου"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="'+esc(v.alt)+'" font-family="system-ui, sans-serif">'+b+'</svg></div><figcaption><strong>Τεκμήριο '+v.kind+' · '+esc(v.title)+'</strong><br>Πρωτότυπη εκπαιδευτική προσομοίωση. '+esc(v.alt)+'</figcaption></figure>';
+ return '<figure class="packetfigure casevisual5ia3" data-casevisual="'+esc(id)+'"><p class="visual-scroll-hint">Αν το τεκμήριο δεν χωρά στην οθόνη, σύρε οριζόντια ή εστίασε στο πλαίσιο και χρησιμοποίησε τα βέλη.</p><label class="visual-fit"><input type="checkbox">Προσαρμογή ολόκληρου του γραφικού στην οθόνη</label><div class="visual-scroll" tabindex="0" role="region" aria-label="Οριζόντια κύλιση οπτικού τεκμηρίου"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="'+esc(v.alt)+'" font-family="system-ui, sans-serif">'+b+'</svg></div><figcaption><strong>Τεκμήριο '+v.kind+' · '+esc(v.title)+'</strong><br>Πρωτότυπη εκπαιδευτική προσομοίωση. '+esc(v.alt)+'</figcaption></figure>';
 }
 
 function readingMaterial095(raw,title=''){let body=String(raw||'').trim();if(title&&body.startsWith(title+'\n'))body=body.slice(title.length).trim();const pattern=/(?:^|\n\s*\n|\n| )((?:Κείμενο )?[ΑΒΓ] — [^:\n]+:)\s*/g;const parts=[...body.matchAll(pattern)];if(!parts.length)return '<div class="passage"><strong>Κείμενο εργασίας</strong><p>'+esc(body)+'</p></div>';let out='<section class="reading095" aria-label="Κείμενα εργασίας">';if(title)out+='<h3 class="reading-title">'+esc(title)+'</h3>';const before=body.slice(0,parts[0].index).trim();if(before)out+='<p>'+esc(before)+'</p>';for(let i=0;i<parts.length;i++){const m=parts[i],start=m.index+m[0].length,end=i+1<parts.length?parts[i+1].index:body.length;out+='<article class="packettext"><h3>'+esc(m[1].slice(0,-1))+'</h3><p>'+esc(body.slice(start,end).trim())+'</p></article>'}return out+'</section>'}
