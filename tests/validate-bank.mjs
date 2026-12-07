@@ -139,7 +139,10 @@ console.log('Terminology 5E: 32 documented revisions.');
 /* Stage 8B1 is a subsequent provisional calibration, not a rewrite of the 5ST history. */
 const stage8e2a=JSON.parse(readFileSync(new URL('../docs/review-stage8e2a.json',import.meta.url),'utf8'));
 const e8e2ById=new Map(stage8e2a.rows.map(r=>[r.id,r]));
-const promptBefore8e2=(id,q)=>e8e2ById.get(id)?.before??q.prompt;
+const stage8e2b=JSON.parse(readFileSync(new URL('../docs/review-stage8e2b.json',import.meta.url),'utf8'));
+const e8e2bById=new Map(stage8e2b.rows.map(r=>[r.id,r]));
+const promptBefore8e2b=(id,q)=>e8e2bById.get(id)?.before??q.prompt;
+const promptBefore8e2=(id,q)=>e8e2ById.get(id)?.before??promptBefore8e2b(id,q);
 const difficulty8b1=JSON.parse(readFileSync(new URL('../docs/review-stage8b1.json',import.meta.url),'utf8'));
 const difficulty8b1ById=new Map(difficulty8b1.rows.map(e=>[e.id,e]));
 assert.equal(difficulty8b1ById.size,difficulty8b1.rows.length);
@@ -414,7 +417,16 @@ const priorFlags8e2=JSON.parse(readFileSync(new URL('../docs/review-stage8e1b.js
 assert.deepEqual([...e8e2ById.keys()].sort(),priorFlags8e2.map(r=>r.id).sort());
 for(const r of priorFlags8e2){const q=map5c.get(r.id),e=e8e2ById.get(r.id);assert.equal(r.prompt,e.before,r.id);assert.equal(q.prompt,e.after,r.id);assert(q.type==='order'&&/προτάσεις/.test(q.prompt)&&!/Σύνθεσε|Σχημάτισε/.test(q.prompt),r.id);assert.equal(JSON.stringify(q.answer),JSON.stringify(r.answer),r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Ε2α:')),r.id);}
 const norm8e2=t=>t.normalize('NFC').toLowerCase().replace(/[\p{P}\p{S}]/gu,' ').replace(/\s+/g,' ').trim();
-const groups8e2=new Map();for(const [id,q] of map5c){const k=norm8e2(q.caseId&&q.prompt.includes(' — ')?q.prompt.split(' — ').slice(1).join(' — '):q.prompt);if(!groups8e2.has(k))groups8e2.set(k,[]);groups8e2.get(k).push(id);}
+const groups8e2=new Map();for(const [id,q] of map5c){const historical=promptBefore8e2b(id,q);const k=norm8e2(q.caseId&&historical.includes(' — ')?historical.split(' — ').slice(1).join(' — '):historical);if(!groups8e2.has(k))groups8e2.set(k,[]);groups8e2.get(k).push(id);}
 const repeated8e2=[...groups8e2].filter(([,ids])=>ids.length>1);assert.equal(repeated8e2.length,20);assert.equal(repeated8e2.reduce((s,[,ids])=>s+ids.length,0),116);
 for(const g of stage8e2a.templates)assert.deepEqual(g.ids,groups8e2.get(g.key),g.group);
 console.log('8E2a: 19 explicit ordering prompts and exact-template inventory verified.');
+
+/* 8E2b: compare retained/revised prompts to the frozen inventory. */
+assert.equal(stage8e2b.rows.length,116);assert.equal(e8e2bById.size,116);
+assert.deepEqual([...e8e2bById.keys()].sort(),stage8e2a.templates.flatMap(g=>g.ids).sort());
+for(const g of stage8e2a.templates)for(const example of g.examples){const r=e8e2bById.get(example.id),q=map5c.get(example.id);assert.equal(r.group,g.group,example.id);assert.equal(r.before,example.prompt,example.id);assert.equal(r.after,q.prompt,example.id);assert.equal(JSON.stringify(r.answer),JSON.stringify(q.answer),example.id);assert.equal(JSON.stringify(r.answer),JSON.stringify(example.answer),example.id);assert(q.type==='choice'&&q.caseId===example.caseId&&r.note&&!r.independentReview,example.id);assert.equal(r.status==='contextualized_prompt',r.before!==r.after,example.id);if(r.before!==r.after)assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Ε2β:')),r.id);}
+assert.equal(stage8e2b.rows.filter(r=>r.before!==r.after).length,96);
+const activeGroups8e2b=new Map();for(const [id,q] of map5c){const k=norm8e2(q.caseId&&q.prompt.includes(' — ')?q.prompt.split(' — ').slice(1).join(' — '):q.prompt);if(!activeGroups8e2b.has(k))activeGroups8e2b.set(k,[]);activeGroups8e2b.get(k).push(id);}
+assert.deepEqual([...activeGroups8e2b].filter(([,ids])=>ids.length>1).map(([key,ids])=>({key,ids})),stage8e2b.remainingTemplates);
+console.log('8E2b: 116 reviewed, 96 contextualized prompts, 20 retained transfer tasks.');
