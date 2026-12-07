@@ -1,0 +1,31 @@
+name: Attach v1.0.0 licensing notice
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'LICENSE.md'
+      - 'LICENSE-CODE.txt'
+      - 'LICENSE-CONTENT.md'
+      - '.github/workflows/release-license-v1.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  attach:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add licensing files without replacing release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v1.0.0
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" --jq .object.sha)" = "884de3c710fe122046b0fd7686681bfcb5a17511"
+          assets="$(gh release view "$tag" --json assets --jq '.assets[].name')"
+          for file in LICENSE.md LICENSE-CODE.txt LICENSE-CONTENT.md; do
+            if ! grep -Fxq "$file" <<< "$assets"; then
+              gh release upload "$tag" "$file"
+            fi
+          done
