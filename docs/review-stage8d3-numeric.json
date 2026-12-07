@@ -1,0 +1,2851 @@
+{
+  "stage": "8Δ3",
+  "date": "2026-12-07",
+  "baseline": "869c4ce1778c2a39489bb56c303de91b9c578f3c",
+  "scope": "Αριθμητική επαλήθευση με ενεργά δεδομένα και παραγόμενο markup, έλεγχος μοτίβων απαντήσεων και εσωτερική εξέταση παραπλανητών. Όχι οπτική επιθεώρηση ή ανεξάρτητη πιστοποίηση.",
+  "summary": {
+    "numericEvidence": 23,
+    "surveyTables": 20,
+    "svgCharts": 3,
+    "valuesChecked": 70,
+    "tableValues": 60,
+    "svgValues": 10,
+    "numericExercises": 38,
+    "optionsReviewed": 117,
+    "distractorsReviewed": 79,
+    "captions": 15,
+    "differenceExercises": 10,
+    "criticalTableExercises": 10,
+    "tablesWithoutDirectExercise": 5,
+    "tablesWithTiedMaximum": 1,
+    "tablesWithAbsoluteMajority": 2,
+    "tablesWithExactHalf": 3,
+    "bankRevisions": 0,
+    "screenshotsReviewed": 0
+  },
+  "evidence": [
+    {
+      "id": "c094-01-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια χρήση της αυλής θα προκρίνατε;",
+      "cells": [
+        {
+          "label": "Ήσυχη γωνιά",
+          "value": 12,
+          "renderedPercent": 40
+        },
+        {
+          "label": "Χώρος παιχνιδιού",
+          "value": 10,
+          "renderedPercent": 33.333333333333336
+        },
+        {
+          "label": "Κοινή χρήση",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 12,
+      "winners": [
+        "Ήσυχη γωνιά"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Ήσυχη γωνιά",
+          "numerator": 1200,
+          "denominator": 30,
+          "percent": 40,
+          "display2dp": "40.00"
+        },
+        {
+          "label": "Χώρος παιχνιδιού",
+          "numerator": 1000,
+          "denominator": 30,
+          "percent": 33.333333333333336,
+          "display2dp": "33.33"
+        },
+        {
+          "label": "Κοινή χρήση",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Ήσυχη γωνιά",
+          "second": "Χώρος παιχνιδιού",
+          "signed": 2
+        },
+        {
+          "first": "Ήσυχη γωνιά",
+          "second": "Κοινή χρήση",
+          "signed": 4
+        },
+        {
+          "first": "Χώρος παιχνιδιού",
+          "second": "Κοινή χρήση",
+          "signed": 2
+        }
+      ],
+      "linkedNumeric": [
+        "com-66",
+        "read-71",
+        "crit-41"
+      ]
+    },
+    {
+      "id": "c094-02-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια προσφώνηση θα προτιμούσατε;",
+      "cells": [
+        {
+          "label": "Επίσημη εισαγωγή",
+          "value": 9,
+          "renderedPercent": 30
+        },
+        {
+          "label": "Οικεία εισαγωγή",
+          "value": 7,
+          "renderedPercent": 23.333333333333332
+        },
+        {
+          "label": "Ανάλογα με καλεσμένο",
+          "value": 14,
+          "renderedPercent": 46.666666666666664
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 14,
+      "winners": [
+        "Ανάλογα με καλεσμένο"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Επίσημη εισαγωγή",
+          "numerator": 900,
+          "denominator": 30,
+          "percent": 30,
+          "display2dp": "30.00"
+        },
+        {
+          "label": "Οικεία εισαγωγή",
+          "numerator": 700,
+          "denominator": 30,
+          "percent": 23.333333333333332,
+          "display2dp": "23.33"
+        },
+        {
+          "label": "Ανάλογα με καλεσμένο",
+          "numerator": 1400,
+          "denominator": 30,
+          "percent": 46.666666666666664,
+          "display2dp": "46.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Επίσημη εισαγωγή",
+          "second": "Οικεία εισαγωγή",
+          "signed": 2
+        },
+        {
+          "first": "Επίσημη εισαγωγή",
+          "second": "Ανάλογα με καλεσμένο",
+          "signed": -5
+        },
+        {
+          "first": "Οικεία εισαγωγή",
+          "second": "Ανάλογα με καλεσμένο",
+          "signed": -7
+        }
+      ],
+      "linkedNumeric": [
+        "com-68",
+        "read-73",
+        "crit-43"
+      ]
+    },
+    {
+      "id": "c094-03-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποιο υλικό θα θέλατε να μελετήσετε κατά προτεραιότητα;",
+      "cells": [
+        {
+          "label": "Αυτούσια απομαγνητοφώνηση",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        },
+        {
+          "label": "Γλωσσάρι",
+          "value": 13,
+          "renderedPercent": 43.333333333333336
+        },
+        {
+          "label": "Ηχογραφημένο απόσπασμα",
+          "value": 9,
+          "renderedPercent": 30
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 13,
+      "winners": [
+        "Γλωσσάρι"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Αυτούσια απομαγνητοφώνηση",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        },
+        {
+          "label": "Γλωσσάρι",
+          "numerator": 1300,
+          "denominator": 30,
+          "percent": 43.333333333333336,
+          "display2dp": "43.33"
+        },
+        {
+          "label": "Ηχογραφημένο απόσπασμα",
+          "numerator": 900,
+          "denominator": 30,
+          "percent": 30,
+          "display2dp": "30.00"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Αυτούσια απομαγνητοφώνηση",
+          "second": "Γλωσσάρι",
+          "signed": -5
+        },
+        {
+          "first": "Αυτούσια απομαγνητοφώνηση",
+          "second": "Ηχογραφημένο απόσπασμα",
+          "signed": -1
+        },
+        {
+          "first": "Γλωσσάρι",
+          "second": "Ηχογραφημένο απόσπασμα",
+          "signed": 4
+        }
+      ],
+      "linkedNumeric": [
+        "com-70",
+        "read-75",
+        "crit-45"
+      ]
+    },
+    {
+      "id": "c094-04-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια μορφή παρουσίασης των επιστολών θα επιλέγατε;",
+      "cells": [
+        {
+          "label": "Πρωτότυπο",
+          "value": 6,
+          "renderedPercent": 20
+        },
+        {
+          "label": "Σύγχρονη απόδοση",
+          "value": 5,
+          "renderedPercent": 16.666666666666668
+        },
+        {
+          "label": "Παράλληλη παρουσίαση",
+          "value": 19,
+          "renderedPercent": 63.333333333333336
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 19,
+      "winners": [
+        "Παράλληλη παρουσίαση"
+      ],
+      "absoluteMajority": [
+        "Παράλληλη παρουσίαση"
+      ],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Πρωτότυπο",
+          "numerator": 600,
+          "denominator": 30,
+          "percent": 20,
+          "display2dp": "20.00"
+        },
+        {
+          "label": "Σύγχρονη απόδοση",
+          "numerator": 500,
+          "denominator": 30,
+          "percent": 16.666666666666668,
+          "display2dp": "16.67"
+        },
+        {
+          "label": "Παράλληλη παρουσίαση",
+          "numerator": 1900,
+          "denominator": 30,
+          "percent": 63.333333333333336,
+          "display2dp": "63.33"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Πρωτότυπο",
+          "second": "Σύγχρονη απόδοση",
+          "signed": 1
+        },
+        {
+          "first": "Πρωτότυπο",
+          "second": "Παράλληλη παρουσίαση",
+          "signed": -13
+        },
+        {
+          "first": "Σύγχρονη απόδοση",
+          "second": "Παράλληλη παρουσίαση",
+          "signed": -14
+        }
+      ],
+      "linkedNumeric": [
+        "com-72",
+        "read-77",
+        "crit-47"
+      ]
+    },
+    {
+      "id": "c094-05-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια δραστηριότητα θα προτιμούσατε;",
+      "cells": [
+        {
+          "label": "Επιτραπέζια παιχνίδια",
+          "value": 11,
+          "renderedPercent": 36.666666666666664
+        },
+        {
+          "label": "Ζωγραφική",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        },
+        {
+          "label": "Εναλλαγή",
+          "value": 11,
+          "renderedPercent": 36.666666666666664
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 11,
+      "winners": [
+        "Επιτραπέζια παιχνίδια",
+        "Εναλλαγή"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Επιτραπέζια παιχνίδια",
+          "numerator": 1100,
+          "denominator": 30,
+          "percent": 36.666666666666664,
+          "display2dp": "36.67"
+        },
+        {
+          "label": "Ζωγραφική",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        },
+        {
+          "label": "Εναλλαγή",
+          "numerator": 1100,
+          "denominator": 30,
+          "percent": 36.666666666666664,
+          "display2dp": "36.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Επιτραπέζια παιχνίδια",
+          "second": "Ζωγραφική",
+          "signed": 3
+        },
+        {
+          "first": "Επιτραπέζια παιχνίδια",
+          "second": "Εναλλαγή",
+          "signed": 0
+        },
+        {
+          "first": "Ζωγραφική",
+          "second": "Εναλλαγή",
+          "signed": -3
+        }
+      ],
+      "linkedNumeric": [
+        "com-74",
+        "read-79",
+        "crit-49"
+      ]
+    },
+    {
+      "id": "c094-06-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια μορφή μουσικού προγράμματος θα επιλέγατε;",
+      "cells": [
+        {
+          "label": "Ένα είδος",
+          "value": 7,
+          "renderedPercent": 23.333333333333332
+        },
+        {
+          "label": "Μικτό πρόγραμμα",
+          "value": 15,
+          "renderedPercent": 50
+        },
+        {
+          "label": "Θεματικό αφιέρωμα",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 15,
+      "winners": [
+        "Μικτό πρόγραμμα"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [
+        "Μικτό πρόγραμμα"
+      ],
+      "percentages": [
+        {
+          "label": "Ένα είδος",
+          "numerator": 700,
+          "denominator": 30,
+          "percent": 23.333333333333332,
+          "display2dp": "23.33"
+        },
+        {
+          "label": "Μικτό πρόγραμμα",
+          "numerator": 1500,
+          "denominator": 30,
+          "percent": 50,
+          "display2dp": "50.00"
+        },
+        {
+          "label": "Θεματικό αφιέρωμα",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Ένα είδος",
+          "second": "Μικτό πρόγραμμα",
+          "signed": -8
+        },
+        {
+          "first": "Ένα είδος",
+          "second": "Θεματικό αφιέρωμα",
+          "signed": -1
+        },
+        {
+          "first": "Μικτό πρόγραμμα",
+          "second": "Θεματικό αφιέρωμα",
+          "signed": 7
+        }
+      ],
+      "linkedNumeric": [
+        "com-76",
+        "read-81",
+        "crit-51"
+      ]
+    },
+    {
+      "id": "c094-07-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποιον ρόλο θα επιλέγατε στη διοργάνωση;",
+      "cells": [
+        {
+          "label": "Αθλητές",
+          "value": 14,
+          "renderedPercent": 46.666666666666664
+        },
+        {
+          "label": "Εθελοντές",
+          "value": 9,
+          "renderedPercent": 30
+        },
+        {
+          "label": "Θεατές",
+          "value": 7,
+          "renderedPercent": 23.333333333333332
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 14,
+      "winners": [
+        "Αθλητές"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Αθλητές",
+          "numerator": 1400,
+          "denominator": 30,
+          "percent": 46.666666666666664,
+          "display2dp": "46.67"
+        },
+        {
+          "label": "Εθελοντές",
+          "numerator": 900,
+          "denominator": 30,
+          "percent": 30,
+          "display2dp": "30.00"
+        },
+        {
+          "label": "Θεατές",
+          "numerator": 700,
+          "denominator": 30,
+          "percent": 23.333333333333332,
+          "display2dp": "23.33"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Αθλητές",
+          "second": "Εθελοντές",
+          "signed": 5
+        },
+        {
+          "first": "Αθλητές",
+          "second": "Θεατές",
+          "signed": 7
+        },
+        {
+          "first": "Εθελοντές",
+          "second": "Θεατές",
+          "signed": 2
+        }
+      ],
+      "linkedNumeric": [
+        "com-78",
+        "read-83",
+        "crit-53"
+      ]
+    },
+    {
+      "id": "c094-08-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια επιλογή διαδρομής θα κάνατε;",
+      "cells": [
+        {
+          "label": "Διαδρομή Α",
+          "value": 13,
+          "renderedPercent": 43.333333333333336
+        },
+        {
+          "label": "Διαδρομή Β",
+          "value": 11,
+          "renderedPercent": 36.666666666666664
+        },
+        {
+          "label": "Χωρίς προτίμηση",
+          "value": 6,
+          "renderedPercent": 20
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 13,
+      "winners": [
+        "Διαδρομή Α"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Διαδρομή Α",
+          "numerator": 1300,
+          "denominator": 30,
+          "percent": 43.333333333333336,
+          "display2dp": "43.33"
+        },
+        {
+          "label": "Διαδρομή Β",
+          "numerator": 1100,
+          "denominator": 30,
+          "percent": 36.666666666666664,
+          "display2dp": "36.67"
+        },
+        {
+          "label": "Χωρίς προτίμηση",
+          "numerator": 600,
+          "denominator": 30,
+          "percent": 20,
+          "display2dp": "20.00"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Διαδρομή Α",
+          "second": "Διαδρομή Β",
+          "signed": 2
+        },
+        {
+          "first": "Διαδρομή Α",
+          "second": "Χωρίς προτίμηση",
+          "signed": 7
+        },
+        {
+          "first": "Διαδρομή Β",
+          "second": "Χωρίς προτίμηση",
+          "signed": 5
+        }
+      ],
+      "linkedNumeric": [
+        "com-80",
+        "read-85",
+        "crit-55"
+      ]
+    },
+    {
+      "id": "c094-09-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποιο στοιχείο της συσκευασίας θα εξετάζατε πρώτα;",
+      "cells": [
+        {
+          "label": "Σύνθημα",
+          "value": 5,
+          "renderedPercent": 16.666666666666668
+        },
+        {
+          "label": "Πίνακας πληροφοριών",
+          "value": 16,
+          "renderedPercent": 53.333333333333336
+        },
+        {
+          "label": "Και τα δύο",
+          "value": 9,
+          "renderedPercent": 30
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 16,
+      "winners": [
+        "Πίνακας πληροφοριών"
+      ],
+      "absoluteMajority": [
+        "Πίνακας πληροφοριών"
+      ],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Σύνθημα",
+          "numerator": 500,
+          "denominator": 30,
+          "percent": 16.666666666666668,
+          "display2dp": "16.67"
+        },
+        {
+          "label": "Πίνακας πληροφοριών",
+          "numerator": 1600,
+          "denominator": 30,
+          "percent": 53.333333333333336,
+          "display2dp": "53.33"
+        },
+        {
+          "label": "Και τα δύο",
+          "numerator": 900,
+          "denominator": 30,
+          "percent": 30,
+          "display2dp": "30.00"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Σύνθημα",
+          "second": "Πίνακας πληροφοριών",
+          "signed": -11
+        },
+        {
+          "first": "Σύνθημα",
+          "second": "Και τα δύο",
+          "signed": -4
+        },
+        {
+          "first": "Πίνακας πληροφοριών",
+          "second": "Και τα δύο",
+          "signed": 7
+        }
+      ],
+      "linkedNumeric": [
+        "com-82",
+        "read-87",
+        "crit-57"
+      ]
+    },
+    {
+      "id": "c094-10-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια ενέργεια ελέγχου θα πραγματοποιούσατε πρώτη;",
+      "cells": [
+        {
+          "label": "Αναζήτηση αρχικής πηγής",
+          "value": 12,
+          "renderedPercent": 40
+        },
+        {
+          "label": "Αναφορά ημερομηνίας",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        },
+        {
+          "label": "Σύγκριση πηγών",
+          "value": 10,
+          "renderedPercent": 33.333333333333336
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 12,
+      "winners": [
+        "Αναζήτηση αρχικής πηγής"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Αναζήτηση αρχικής πηγής",
+          "numerator": 1200,
+          "denominator": 30,
+          "percent": 40,
+          "display2dp": "40.00"
+        },
+        {
+          "label": "Αναφορά ημερομηνίας",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        },
+        {
+          "label": "Σύγκριση πηγών",
+          "numerator": 1000,
+          "denominator": 30,
+          "percent": 33.333333333333336,
+          "display2dp": "33.33"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Αναζήτηση αρχικής πηγής",
+          "second": "Αναφορά ημερομηνίας",
+          "signed": 4
+        },
+        {
+          "first": "Αναζήτηση αρχικής πηγής",
+          "second": "Σύγκριση πηγών",
+          "signed": 2
+        },
+        {
+          "first": "Αναφορά ημερομηνίας",
+          "second": "Σύγκριση πηγών",
+          "signed": -2
+        }
+      ],
+      "linkedNumeric": [
+        "com-84",
+        "read-89",
+        "crit-59"
+      ]
+    },
+    {
+      "id": "c094-11-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια μέθοδο μελέτης του εκθέματος θα επιλέγατε;",
+      "cells": [
+        {
+          "label": "Παρατήρηση μορφής",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        },
+        {
+          "label": "Μελέτη λεζάντας",
+          "value": 9,
+          "renderedPercent": 30
+        },
+        {
+          "label": "Σύγκριση τεκμηρίων",
+          "value": 13,
+          "renderedPercent": 43.333333333333336
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 13,
+      "winners": [
+        "Σύγκριση τεκμηρίων"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Παρατήρηση μορφής",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        },
+        {
+          "label": "Μελέτη λεζάντας",
+          "numerator": 900,
+          "denominator": 30,
+          "percent": 30,
+          "display2dp": "30.00"
+        },
+        {
+          "label": "Σύγκριση τεκμηρίων",
+          "numerator": 1300,
+          "denominator": 30,
+          "percent": 43.333333333333336,
+          "display2dp": "43.33"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Παρατήρηση μορφής",
+          "second": "Μελέτη λεζάντας",
+          "signed": -1
+        },
+        {
+          "first": "Παρατήρηση μορφής",
+          "second": "Σύγκριση τεκμηρίων",
+          "signed": -5
+        },
+        {
+          "first": "Μελέτη λεζάντας",
+          "second": "Σύγκριση τεκμηρίων",
+          "signed": -4
+        }
+      ],
+      "linkedNumeric": [
+        "com-86"
+      ]
+    },
+    {
+      "id": "c094-12-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια κατηγορία υφάσματος θα εξετάζατε πρώτη για επαναχρησιμοποίηση;",
+      "cells": [
+        {
+          "label": "Άθικτο ύφασμα",
+          "value": 14,
+          "renderedPercent": 46.666666666666664
+        },
+        {
+          "label": "Μερική φθορά",
+          "value": 11,
+          "renderedPercent": 36.666666666666664
+        },
+        {
+          "label": "Μεγάλη φθορά",
+          "value": 5,
+          "renderedPercent": 16.666666666666668
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 14,
+      "winners": [
+        "Άθικτο ύφασμα"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Άθικτο ύφασμα",
+          "numerator": 1400,
+          "denominator": 30,
+          "percent": 46.666666666666664,
+          "display2dp": "46.67"
+        },
+        {
+          "label": "Μερική φθορά",
+          "numerator": 1100,
+          "denominator": 30,
+          "percent": 36.666666666666664,
+          "display2dp": "36.67"
+        },
+        {
+          "label": "Μεγάλη φθορά",
+          "numerator": 500,
+          "denominator": 30,
+          "percent": 16.666666666666668,
+          "display2dp": "16.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Άθικτο ύφασμα",
+          "second": "Μερική φθορά",
+          "signed": 3
+        },
+        {
+          "first": "Άθικτο ύφασμα",
+          "second": "Μεγάλη φθορά",
+          "signed": 9
+        },
+        {
+          "first": "Μερική φθορά",
+          "second": "Μεγάλη φθορά",
+          "signed": 6
+        }
+      ],
+      "linkedNumeric": [
+        "com-88"
+      ]
+    },
+    {
+      "id": "c094-13-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποιο είδος χιούμορ θα επιλέγατε για τη σχολική στήλη;",
+      "cells": [
+        {
+          "label": "Σάτιρα συνήθειας",
+          "value": 12,
+          "renderedPercent": 40
+        },
+        {
+          "label": "Λογοπαίγνιο",
+          "value": 10,
+          "renderedPercent": 33.333333333333336
+        },
+        {
+          "label": "Φανταστικό περιστατικό",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 12,
+      "winners": [
+        "Σάτιρα συνήθειας"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Σάτιρα συνήθειας",
+          "numerator": 1200,
+          "denominator": 30,
+          "percent": 40,
+          "display2dp": "40.00"
+        },
+        {
+          "label": "Λογοπαίγνιο",
+          "numerator": 1000,
+          "denominator": 30,
+          "percent": 33.333333333333336,
+          "display2dp": "33.33"
+        },
+        {
+          "label": "Φανταστικό περιστατικό",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Σάτιρα συνήθειας",
+          "second": "Λογοπαίγνιο",
+          "signed": 2
+        },
+        {
+          "first": "Σάτιρα συνήθειας",
+          "second": "Φανταστικό περιστατικό",
+          "signed": 4
+        },
+        {
+          "first": "Λογοπαίγνιο",
+          "second": "Φανταστικό περιστατικό",
+          "signed": 2
+        }
+      ],
+      "linkedNumeric": [
+        "com-90"
+      ]
+    },
+    {
+      "id": "c094-14-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποιο εκφραστικό μέσο θα προτιμούσατε στο χρονογράφημα;",
+      "cells": [
+        {
+          "label": "Υπερβολή",
+          "value": 15,
+          "renderedPercent": 50
+        },
+        {
+          "label": "Ειρωνεία",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        },
+        {
+          "label": "Λογοπαίγνιο",
+          "value": 7,
+          "renderedPercent": 23.333333333333332
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 15,
+      "winners": [
+        "Υπερβολή"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [
+        "Υπερβολή"
+      ],
+      "percentages": [
+        {
+          "label": "Υπερβολή",
+          "numerator": 1500,
+          "denominator": 30,
+          "percent": 50,
+          "display2dp": "50.00"
+        },
+        {
+          "label": "Ειρωνεία",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        },
+        {
+          "label": "Λογοπαίγνιο",
+          "numerator": 700,
+          "denominator": 30,
+          "percent": 23.333333333333332,
+          "display2dp": "23.33"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Υπερβολή",
+          "second": "Ειρωνεία",
+          "signed": 7
+        },
+        {
+          "first": "Υπερβολή",
+          "second": "Λογοπαίγνιο",
+          "signed": 8
+        },
+        {
+          "first": "Ειρωνεία",
+          "second": "Λογοπαίγνιο",
+          "signed": 1
+        }
+      ],
+      "linkedNumeric": [
+        "com-92"
+      ]
+    },
+    {
+      "id": "c094-15-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποιο στοιχείο της περιγραφής θα εξετάζατε πρώτο;",
+      "cells": [
+        {
+          "label": "Χωρική διάταξη",
+          "value": 12,
+          "renderedPercent": 40
+        },
+        {
+          "label": "Υλικό",
+          "value": 10,
+          "renderedPercent": 33.333333333333336
+        },
+        {
+          "label": "Αξιολογική εντύπωση",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 12,
+      "winners": [
+        "Χωρική διάταξη"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Χωρική διάταξη",
+          "numerator": 1200,
+          "denominator": 30,
+          "percent": 40,
+          "display2dp": "40.00"
+        },
+        {
+          "label": "Υλικό",
+          "numerator": 1000,
+          "denominator": 30,
+          "percent": 33.333333333333336,
+          "display2dp": "33.33"
+        },
+        {
+          "label": "Αξιολογική εντύπωση",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Χωρική διάταξη",
+          "second": "Υλικό",
+          "signed": 2
+        },
+        {
+          "first": "Χωρική διάταξη",
+          "second": "Αξιολογική εντύπωση",
+          "signed": 4
+        },
+        {
+          "first": "Υλικό",
+          "second": "Αξιολογική εντύπωση",
+          "signed": 2
+        }
+      ],
+      "linkedNumeric": [
+        "com-94"
+      ]
+    },
+    {
+      "id": "c094-16-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια πηγή ή μέθοδο θα προκρίνατε για τη μελέτη της γειτονιάς;",
+      "cells": [
+        {
+          "label": "Μαρτυρίες",
+          "value": 7,
+          "renderedPercent": 23.333333333333332
+        },
+        {
+          "label": "Χάρτες",
+          "value": 9,
+          "renderedPercent": 30
+        },
+        {
+          "label": "Συνδυασμός πηγών",
+          "value": 14,
+          "renderedPercent": 46.666666666666664
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 14,
+      "winners": [
+        "Συνδυασμός πηγών"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Μαρτυρίες",
+          "numerator": 700,
+          "denominator": 30,
+          "percent": 23.333333333333332,
+          "display2dp": "23.33"
+        },
+        {
+          "label": "Χάρτες",
+          "numerator": 900,
+          "denominator": 30,
+          "percent": 30,
+          "display2dp": "30.00"
+        },
+        {
+          "label": "Συνδυασμός πηγών",
+          "numerator": 1400,
+          "denominator": 30,
+          "percent": 46.666666666666664,
+          "display2dp": "46.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Μαρτυρίες",
+          "second": "Χάρτες",
+          "signed": -2
+        },
+        {
+          "first": "Μαρτυρίες",
+          "second": "Συνδυασμός πηγών",
+          "signed": -7
+        },
+        {
+          "first": "Χάρτες",
+          "second": "Συνδυασμός πηγών",
+          "signed": -5
+        }
+      ],
+      "linkedNumeric": []
+    },
+    {
+      "id": "c094-17-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποια κατηγορία ταινίας θα επιλέγατε;",
+      "cells": [
+        {
+          "label": "Κοινωνική ταινία",
+          "value": 10,
+          "renderedPercent": 33.333333333333336
+        },
+        {
+          "label": "Κωμωδία",
+          "value": 13,
+          "renderedPercent": 43.333333333333336
+        },
+        {
+          "label": "Ντοκιμαντέρ",
+          "value": 7,
+          "renderedPercent": 23.333333333333332
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 13,
+      "winners": [
+        "Κωμωδία"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Κοινωνική ταινία",
+          "numerator": 1000,
+          "denominator": 30,
+          "percent": 33.333333333333336,
+          "display2dp": "33.33"
+        },
+        {
+          "label": "Κωμωδία",
+          "numerator": 1300,
+          "denominator": 30,
+          "percent": 43.333333333333336,
+          "display2dp": "43.33"
+        },
+        {
+          "label": "Ντοκιμαντέρ",
+          "numerator": 700,
+          "denominator": 30,
+          "percent": 23.333333333333332,
+          "display2dp": "23.33"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Κοινωνική ταινία",
+          "second": "Κωμωδία",
+          "signed": -3
+        },
+        {
+          "first": "Κοινωνική ταινία",
+          "second": "Ντοκιμαντέρ",
+          "signed": 3
+        },
+        {
+          "first": "Κωμωδία",
+          "second": "Ντοκιμαντέρ",
+          "signed": 6
+        }
+      ],
+      "linkedNumeric": []
+    },
+    {
+      "id": "c094-18-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποιο στοιχείο θα εξετάζατε πρώτο πριν συγκρίνετε δύο αγώνες;",
+      "cells": [
+        {
+          "label": "Χρόνος",
+          "value": 10,
+          "renderedPercent": 33.333333333333336
+        },
+        {
+          "label": "Μήκος διαδρομής",
+          "value": 12,
+          "renderedPercent": 40
+        },
+        {
+          "label": "Συνθήκες",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 12,
+      "winners": [
+        "Μήκος διαδρομής"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Χρόνος",
+          "numerator": 1000,
+          "denominator": 30,
+          "percent": 33.333333333333336,
+          "display2dp": "33.33"
+        },
+        {
+          "label": "Μήκος διαδρομής",
+          "numerator": 1200,
+          "denominator": 30,
+          "percent": 40,
+          "display2dp": "40.00"
+        },
+        {
+          "label": "Συνθήκες",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Χρόνος",
+          "second": "Μήκος διαδρομής",
+          "signed": -2
+        },
+        {
+          "first": "Χρόνος",
+          "second": "Συνθήκες",
+          "signed": 2
+        },
+        {
+          "first": "Μήκος διαδρομής",
+          "second": "Συνθήκες",
+          "signed": 4
+        }
+      ],
+      "linkedNumeric": []
+    },
+    {
+      "id": "c094-19-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποιο μέσο ενημέρωσης θα προτιμούσατε;",
+      "cells": [
+        {
+          "label": "Έντυπο",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        },
+        {
+          "label": "Ψηφιακό",
+          "value": 10,
+          "renderedPercent": 33.333333333333336
+        },
+        {
+          "label": "Και τα δύο",
+          "value": 12,
+          "renderedPercent": 40
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 12,
+      "winners": [
+        "Και τα δύο"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Έντυπο",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        },
+        {
+          "label": "Ψηφιακό",
+          "numerator": 1000,
+          "denominator": 30,
+          "percent": 33.333333333333336,
+          "display2dp": "33.33"
+        },
+        {
+          "label": "Και τα δύο",
+          "numerator": 1200,
+          "denominator": 30,
+          "percent": 40,
+          "display2dp": "40.00"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Έντυπο",
+          "second": "Ψηφιακό",
+          "signed": -2
+        },
+        {
+          "first": "Έντυπο",
+          "second": "Και τα δύο",
+          "signed": -4
+        },
+        {
+          "first": "Ψηφιακό",
+          "second": "Και τα δύο",
+          "signed": -2
+        }
+      ],
+      "linkedNumeric": []
+    },
+    {
+      "id": "c094-20-Γ",
+      "kind": "hypothetical_survey_table",
+      "question": "Ποιο στοιχείο της διαφήμισης θα εξετάζατε κατά προτεραιότητα;",
+      "cells": [
+        {
+          "label": "Πληροφορίες προϊόντος",
+          "value": 15,
+          "renderedPercent": 50
+        },
+        {
+          "label": "Σύνθημα",
+          "value": 7,
+          "renderedPercent": 23.333333333333332
+        },
+        {
+          "label": "Εικόνα",
+          "value": 8,
+          "renderedPercent": 26.666666666666668
+        }
+      ],
+      "barScale": "percentage_of_total",
+      "total": 30,
+      "maximum": 15,
+      "winners": [
+        "Πληροφορίες προϊόντος"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [
+        "Πληροφορίες προϊόντος"
+      ],
+      "percentages": [
+        {
+          "label": "Πληροφορίες προϊόντος",
+          "numerator": 1500,
+          "denominator": 30,
+          "percent": 50,
+          "display2dp": "50.00"
+        },
+        {
+          "label": "Σύνθημα",
+          "numerator": 700,
+          "denominator": 30,
+          "percent": 23.333333333333332,
+          "display2dp": "23.33"
+        },
+        {
+          "label": "Εικόνα",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Πληροφορίες προϊόντος",
+          "second": "Σύνθημα",
+          "signed": 8
+        },
+        {
+          "first": "Πληροφορίες προϊόντος",
+          "second": "Εικόνα",
+          "signed": 7
+        },
+        {
+          "first": "Σύνθημα",
+          "second": "Εικόνα",
+          "signed": -1
+        }
+      ],
+      "linkedNumeric": []
+    },
+    {
+      "id": "leisure",
+      "kind": "original_numeric_svg",
+      "unit": "minutes",
+      "cells": [
+        {
+          "label": "Περίπατος",
+          "value": 60,
+          "barWidth": 290,
+          "relativeToMaximum": 1
+        },
+        {
+          "label": "Ανάγνωση / μουσική",
+          "value": 45,
+          "barWidth": 217.5,
+          "relativeToMaximum": 0.75
+        },
+        {
+          "label": "Ηλεκτρονικό παιχνίδι",
+          "value": 45,
+          "barWidth": 217.5,
+          "relativeToMaximum": 0.75
+        },
+        {
+          "label": "Ξεκούραση",
+          "value": 30,
+          "barWidth": 145,
+          "relativeToMaximum": 0.5
+        }
+      ],
+      "barScale": "relative_to_maximum",
+      "total": 180,
+      "maximum": 60,
+      "winners": [
+        "Περίπατος"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Περίπατος",
+          "numerator": 6000,
+          "denominator": 180,
+          "percent": 33.333333333333336,
+          "display2dp": "33.33"
+        },
+        {
+          "label": "Ανάγνωση / μουσική",
+          "numerator": 4500,
+          "denominator": 180,
+          "percent": 25,
+          "display2dp": "25.00"
+        },
+        {
+          "label": "Ηλεκτρονικό παιχνίδι",
+          "numerator": 4500,
+          "denominator": 180,
+          "percent": 25,
+          "display2dp": "25.00"
+        },
+        {
+          "label": "Ξεκούραση",
+          "numerator": 3000,
+          "denominator": 180,
+          "percent": 16.666666666666668,
+          "display2dp": "16.67"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Περίπατος",
+          "second": "Ανάγνωση / μουσική",
+          "signed": 15
+        },
+        {
+          "first": "Περίπατος",
+          "second": "Ηλεκτρονικό παιχνίδι",
+          "signed": 15
+        },
+        {
+          "first": "Περίπατος",
+          "second": "Ξεκούραση",
+          "signed": 30
+        },
+        {
+          "first": "Ανάγνωση / μουσική",
+          "second": "Ηλεκτρονικό παιχνίδι",
+          "signed": 0
+        },
+        {
+          "first": "Ανάγνωση / μουσική",
+          "second": "Ξεκούραση",
+          "signed": 15
+        },
+        {
+          "first": "Ηλεκτρονικό παιχνίδι",
+          "second": "Ξεκούραση",
+          "signed": 15
+        }
+      ],
+      "linkedNumeric": [
+        "crit-15"
+      ]
+    },
+    {
+      "id": "sport",
+      "kind": "original_numeric_svg",
+      "unit": "hypothetical_responses",
+      "cells": [
+        {
+          "label": "Ομαδικό παιχνίδι",
+          "value": 12,
+          "barWidth": 290,
+          "relativeToMaximum": 1
+        },
+        {
+          "label": "Σκυταλοδρομία",
+          "value": 8,
+          "barWidth": 193.33333333333331,
+          "relativeToMaximum": 0.6666666666666666
+        },
+        {
+          "label": "Περίπατος",
+          "value": 10,
+          "barWidth": 241.66666666666669,
+          "relativeToMaximum": 0.8333333333333334
+        }
+      ],
+      "barScale": "relative_to_maximum",
+      "total": 30,
+      "maximum": 12,
+      "winners": [
+        "Ομαδικό παιχνίδι"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Ομαδικό παιχνίδι",
+          "numerator": 1200,
+          "denominator": 30,
+          "percent": 40,
+          "display2dp": "40.00"
+        },
+        {
+          "label": "Σκυταλοδρομία",
+          "numerator": 800,
+          "denominator": 30,
+          "percent": 26.666666666666668,
+          "display2dp": "26.67"
+        },
+        {
+          "label": "Περίπατος",
+          "numerator": 1000,
+          "denominator": 30,
+          "percent": 33.333333333333336,
+          "display2dp": "33.33"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Ομαδικό παιχνίδι",
+          "second": "Σκυταλοδρομία",
+          "signed": 4
+        },
+        {
+          "first": "Ομαδικό παιχνίδι",
+          "second": "Περίπατος",
+          "signed": 2
+        },
+        {
+          "first": "Σκυταλοδρομία",
+          "second": "Περίπατος",
+          "signed": -2
+        }
+      ],
+      "linkedNumeric": [
+        "crit-16"
+      ]
+    },
+    {
+      "id": "nutrition",
+      "kind": "original_numeric_svg",
+      "unit": "hypothetical_responses",
+      "cells": [
+        {
+          "label": "Ποικιλία",
+          "value": 11,
+          "barWidth": 290,
+          "relativeToMaximum": 1
+        },
+        {
+          "label": "Ενημέρωση για συστατικά",
+          "value": 9,
+          "barWidth": 237.27272727272728,
+          "relativeToMaximum": 0.8181818181818182
+        },
+        {
+          "label": "Προσιτές τιμές",
+          "value": 10,
+          "barWidth": 263.6363636363636,
+          "relativeToMaximum": 0.9090909090909091
+        }
+      ],
+      "barScale": "relative_to_maximum",
+      "total": 30,
+      "maximum": 11,
+      "winners": [
+        "Ποικιλία"
+      ],
+      "absoluteMajority": [],
+      "exactHalf": [],
+      "percentages": [
+        {
+          "label": "Ποικιλία",
+          "numerator": 1100,
+          "denominator": 30,
+          "percent": 36.666666666666664,
+          "display2dp": "36.67"
+        },
+        {
+          "label": "Ενημέρωση για συστατικά",
+          "numerator": 900,
+          "denominator": 30,
+          "percent": 30,
+          "display2dp": "30.00"
+        },
+        {
+          "label": "Προσιτές τιμές",
+          "numerator": 1000,
+          "denominator": 30,
+          "percent": 33.333333333333336,
+          "display2dp": "33.33"
+        }
+      ],
+      "pairwiseDifferences": [
+        {
+          "first": "Ποικιλία",
+          "second": "Ενημέρωση για συστατικά",
+          "signed": 2
+        },
+        {
+          "first": "Ποικιλία",
+          "second": "Προσιτές τιμές",
+          "signed": 1
+        },
+        {
+          "first": "Ενημέρωση για συστατικά",
+          "second": "Προσιτές τιμές",
+          "signed": -1
+        }
+      ],
+      "linkedNumeric": [
+        "crit-18"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "com-66",
+      "evidence": "c094-01-Γ",
+      "kind": "caption",
+      "formula": "12, 10, 8 → max 12",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Οι δύο χρήσεις της αυλής — Ποια λεζάντα διακρίνει τη συχνότερη προτίμηση για την αυλή από την απόλυτη πλειοψηφία;",
+      "answer": "Χρήσεις της αυλής: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Ήσυχη γωνιά» συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+      "feedback": "Στο υποθετικό σύνολο των 30 απαντήσεων η ήσυχη γωνιά έχει 12, έναντι 10 και 8 των άλλων επιλογών. Είναι η συχνότερη προτίμηση (40%), αλλά δεν συγκεντρώνει πάνω από τις μισές απαντήσεις. Η λεζάντα δεν παρουσιάζει την προτίμηση ως οριστική απόφαση για την αυλή.",
+      "options": [
+        {
+          "text": "Χρήσεις της αυλής: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Ήσυχη γωνιά» συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 12· Ήσυχη γωνιά· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Χρήσεις της αυλής: στην υποθετική διερεύνηση των 30 ατόμων, η ήσυχη γωνιά έλαβε περισσότερες από 15 απαντήσεις.",
+          "supported": false,
+          "reason": "Η ήσυχη γωνιά έχει 12, όχι πάνω από 15."
+        },
+        {
+          "text": "Χρήσεις της αυλής: στην υποθετική διερεύνηση των 30 ατόμων, η κοινή χρήση συγκέντρωσε 12 απαντήσεις.",
+          "supported": false,
+          "reason": "Η κοινή χρήση έχει 8, όχι 12."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "read-71",
+      "evidence": "c094-01-Γ",
+      "kind": "difference",
+      "formula": "12 − 10 = 2 · |διαφορά| = 2",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Οι δύο χρήσεις της αυλής — Σύγκρινε στο Γ τις επιλογές «Ήσυχη γωνιά» και «Χώρος παιχνιδιού». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answer": "Η επιλογή «Ήσυχη γωνιά» έχει 2 περισσότερες απαντήσεις.",
+      "feedback": "Στο υποθετικό Γ η «Ήσυχη γωνιά» συγκεντρώνει 12 απαντήσεις και ο «Χώρος παιχνιδιού» 10, άρα η διαφορά είναι 12 − 10 = 2. Η μεγαλύτερη συχνότητα της πρώτης επιλογής δεν αποδεικνύει ότι υπάρχει επαρκής χώρος για την εφαρμογή της.",
+      "options": [
+        {
+          "text": "Η επιλογή «Ήσυχη γωνιά» έχει 2 περισσότερες απαντήσεις.",
+          "supported": true,
+          "reason": "Η διαφορά είναι 2 υπέρ της επιλογής «Ήσυχη γωνιά»."
+        },
+        {
+          "text": "Η επιλογή «Χώρος παιχνιδιού» έχει 2 περισσότερες απαντήσεις.",
+          "supported": false,
+          "reason": "Αντιστροφή της φοράς της διαφοράς."
+        },
+        {
+          "text": "Η διαφορά των απαντήσεων είναι 3.",
+          "supported": false,
+          "reason": "Λανθασμένο μέγεθος διαφοράς."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-41",
+      "evidence": "c094-01-Γ",
+      "kind": "critical_interpretation",
+      "formula": "12/30 × 100 = 40%",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Οι δύο χρήσεις της αυλής — Ποια ποσοστιαία απόδοση της επιλογής «Ήσυχη γωνιά» είναι ακριβής σύμφωνα με το Γ;",
+      "answer": "Ήσυχη γωνιά: 12 από τα 30 άτομα, δηλαδή 40%.",
+      "feedback": "Διαιρούμε τις 12 επιλογές της ήσυχης γωνιάς με το σύνολο των 30 υποθετικών απαντήσεων και πολλαπλασιάζουμε επί 100: 12/30 × 100 = 40%. Το ποσοστό αφορά αυτό το εκπαιδευτικό παράδειγμα.",
+      "options": [
+        {
+          "text": "Ήσυχη γωνιά: 12 από τα 30 άτομα, δηλαδή 40%.",
+          "supported": true,
+          "reason": "40% έναντι του υπολογισμένου 40%."
+        },
+        {
+          "text": "Ήσυχη γωνιά: 12 από τα 30 άτομα, δηλαδή 12%.",
+          "supported": false,
+          "reason": "12% έναντι του υπολογισμένου 40%."
+        },
+        {
+          "text": "Ήσυχη γωνιά: 12 από τα 30 άτομα, δηλαδή 60%.",
+          "supported": false,
+          "reason": "60% έναντι του υπολογισμένου 40%."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-68",
+      "evidence": "c094-02-Γ",
+      "kind": "caption",
+      "formula": "9, 7, 14 → max 14",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Η επιλογή της προσφώνησης — Ποια λεζάντα αποδίδει τη συχνότερη προτίμηση προσφώνησης χωρίς να την ανάγει σε καθολικό κανόνα;",
+      "answer": "Προτιμήσεις προσφώνησης: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Ανάλογα με καλεσμένο» συγκέντρωσε τις περισσότερες απαντήσεις (14).",
+      "feedback": "Οι 14 από τις 30 υποθετικές απαντήσεις για προσφώνηση ανάλογα με τον καλεσμένο υπερβαίνουν τις 9 και τις 7 των άλλων επιλογών. Η λεζάντα δηλώνει τη συχνότερη προτίμηση, χωρίς να τη μετατρέπει σε καθολικό κανόνα ύφους.",
+      "options": [
+        {
+          "text": "Προτιμήσεις προσφώνησης: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Ανάλογα με καλεσμένο» συγκέντρωσε τις περισσότερες απαντήσεις (14).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 14· Ανάλογα με καλεσμένο· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Προτιμήσεις προσφώνησης: στην υποθετική διερεύνηση των 30 ατόμων, η επίσημη εισαγωγή συγκέντρωσε 14 απαντήσεις.",
+          "supported": false,
+          "reason": "Η επίσημη εισαγωγή έχει 9, όχι 14."
+        },
+        {
+          "text": "Προτιμήσεις προσφώνησης: οι 14 απαντήσεις υπέρ της προσαρμογής αποδεικνύουν τι προτιμούν όλοι οι καλεσμένοι.",
+          "supported": false,
+          "reason": "Η συχνότερη υποθετική προτίμηση δεν δηλώνει καθολική προτίμηση όλων των καλεσμένων."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "read-73",
+      "evidence": "c094-02-Γ",
+      "kind": "difference",
+      "formula": "9 − 7 = 2 · |διαφορά| = 2",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η επιλογή της προσφώνησης — Σύγκρινε στο Γ τις επιλογές «Επίσημη εισαγωγή» και «Οικεία εισαγωγή». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answer": "Η επιλογή «Επίσημη εισαγωγή» έχει 2 περισσότερες απαντήσεις.",
+      "feedback": "Στο υποθετικό Γ η επίσημη εισαγωγή έχει 9 απαντήσεις έναντι 7 για την οικεία, δηλαδή 9 − 7 = 2 περισσότερες. Η επιλογή «Ανάλογα με καλεσμένο» έχει 14 απαντήσεις· επομένως η διμερής σύγκριση δεν προσδιορίζει τη συχνότερη συνολική επιλογή.",
+      "options": [
+        {
+          "text": "Η επιλογή «Επίσημη εισαγωγή» έχει 2 περισσότερες απαντήσεις.",
+          "supported": true,
+          "reason": "Η διαφορά είναι 2 υπέρ της επιλογής «Επίσημη εισαγωγή»."
+        },
+        {
+          "text": "Η επιλογή «Οικεία εισαγωγή» έχει 2 περισσότερες απαντήσεις.",
+          "supported": false,
+          "reason": "Αντιστροφή της φοράς της διαφοράς."
+        },
+        {
+          "text": "Η διαφορά των απαντήσεων είναι 3.",
+          "supported": false,
+          "reason": "Λανθασμένο μέγεθος διαφοράς."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-43",
+      "evidence": "c094-02-Γ",
+      "kind": "critical_interpretation",
+      "formula": "9 − 7 = 2",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η επιλογή της προσφώνησης — Ποια σύγκριση της επιλογής «Επίσημη εισαγωγή» με την οικεία εισαγωγή αποδίδει ορθά το Γ;",
+      "answer": "Την επίσημη εισαγωγή επέλεξαν 9 από τα 30 άτομα, δύο περισσότερα από την οικεία.",
+      "feedback": "Στο Γ η επίσημη εισαγωγή συγκεντρώνει 9 απαντήσεις και η οικεία 7. Η διαφορά είναι 2 απαντήσεις στο υποθετικό δείγμα.",
+      "options": [
+        {
+          "text": "Την επίσημη εισαγωγή επέλεξαν 9 από τα 30 άτομα, δύο περισσότερα από την οικεία.",
+          "supported": true,
+          "reason": "9 − 7 = 2 περισσότερα."
+        },
+        {
+          "text": "Την επίσημη εισαγωγή επέλεξαν 9 από τα 30 άτομα, δύο λιγότερα από την οικεία.",
+          "supported": false,
+          "reason": "Δεν είναι λιγότερα."
+        },
+        {
+          "text": "Την επίσημη εισαγωγή επέλεξαν 9 από τα 30 άτομα, όσα και την οικεία.",
+          "supported": false,
+          "reason": "9 ≠ 7."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-70",
+      "evidence": "c094-03-Γ",
+      "kind": "caption",
+      "formula": "8, 13, 9 → max 13",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Η προφορική μαρτυρία του τεχνίτη — Ποια λεζάντα δηλώνει ορθά την προέλευση των στοιχείων και τη συχνότερη επιλογή υλικού;",
+      "answer": "Υλικό μελέτης της μαρτυρίας: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Γλωσσάρι» συγκέντρωσε τις περισσότερες απαντήσεις (13).",
+      "feedback": "Στον υποθετικό πίνακα το γλωσσάρι συγκεντρώνει 13 από τις 30 απαντήσεις, περισσότερες από τα άλλα δύο είδη υλικού (8 και 9). Η λεζάντα αποδίδει την προτίμηση για υλικό μελέτης και δεν αποδεικνύει ότι το γλωσσάρι είναι πάντοτε αποτελεσματικότερο.",
+      "options": [
+        {
+          "text": "Υλικό μελέτης της μαρτυρίας: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Γλωσσάρι» συγκέντρωσε τις περισσότερες απαντήσεις (13).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 13· Γλωσσάρι· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Υλικό μελέτης της μαρτυρίας: η πραγματική έρευνα 30 ατόμων έδειξε ότι το γλωσσάρι συγκέντρωσε 13 απαντήσεις.",
+          "supported": false,
+          "reason": "Τα στοιχεία είναι επινοημένα, όχι πραγματική έρευνα."
+        },
+        {
+          "text": "Υλικό μελέτης της μαρτυρίας: στην υποθετική διερεύνηση των 30 ατόμων, το ηχογραφημένο απόσπασμα συγκέντρωσε 13 απαντήσεις.",
+          "supported": false,
+          "reason": "Το ηχογραφημένο απόσπασμα έχει 9, όχι 13."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "read-75",
+      "evidence": "c094-03-Γ",
+      "kind": "difference",
+      "formula": "8 − 13 = -5 · |διαφορά| = 5",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η προφορική μαρτυρία του τεχνίτη — Σύγκρινε στο Γ τις επιλογές «Αυτούσια απομαγνητοφώνηση» και «Γλωσσάρι». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answer": "Η επιλογή «Γλωσσάρι» έχει 5 περισσότερες απαντήσεις.",
+      "feedback": "Το υποθετικό Γ καταγράφει 13 προτιμήσεις για το γλωσσάρι και 8 για την αυτούσια απομαγνητοφώνηση: 13 − 8 = 5. Οι αριθμοί εκφράζουν προτεραιότητες των υποθετικών συμμετεχόντων και όχι την ιστορική αξία κάθε μορφής τεκμηρίου.",
+      "options": [
+        {
+          "text": "Η επιλογή «Γλωσσάρι» έχει 5 περισσότερες απαντήσεις.",
+          "supported": true,
+          "reason": "Η διαφορά είναι 5 υπέρ της επιλογής «Γλωσσάρι»."
+        },
+        {
+          "text": "Η επιλογή «Αυτούσια απομαγνητοφώνηση» έχει 5 περισσότερες απαντήσεις.",
+          "supported": false,
+          "reason": "Αντιστροφή της φοράς της διαφοράς."
+        },
+        {
+          "text": "Η διαφορά των απαντήσεων είναι 6.",
+          "supported": false,
+          "reason": "Λανθασμένο μέγεθος διαφοράς."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-45",
+      "evidence": "c094-03-Γ",
+      "kind": "critical_interpretation",
+      "formula": "30 − 8 = 22",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η προφορική μαρτυρία του τεχνίτη — Ποια πρόταση διακρίνει ορθά την επιλογή «Αυτούσια απομαγνητοφώνηση» από τις υπόλοιπες επιλογές στο Γ;",
+      "answer": "Την απομαγνητοφώνηση επέλεξαν 8 από τα 30 άτομα και τις άλλες μορφές συνολικά 22.",
+      "feedback": "Από τις 30 υποθετικές απαντήσεις, 8 αφορούν την αυτούσια απομαγνητοφώνηση και 13 + 9 = 22 τις δύο άλλες μορφές. Εφόσον κάθε άτομο έχει μία επιλογή, το άθροισμα των υπόλοιπων κατηγοριών ισούται με 30 − 8.",
+      "options": [
+        {
+          "text": "Την απομαγνητοφώνηση επέλεξαν 8 από τα 30 άτομα και τις άλλες μορφές συνολικά 22.",
+          "supported": true,
+          "reason": "Το άθροισμα των άλλων κατηγοριών είναι 22, η επιλογή αναφέρει 22."
+        },
+        {
+          "text": "Την απομαγνητοφώνηση επέλεξαν 8 από τα 30 άτομα και τις άλλες μορφές συνολικά 13.",
+          "supported": false,
+          "reason": "Το άθροισμα των άλλων κατηγοριών είναι 22, η επιλογή αναφέρει 13."
+        },
+        {
+          "text": "Την απομαγνητοφώνηση επέλεξαν 8 από τα 30 άτομα και τις άλλες μορφές συνολικά 9.",
+          "supported": false,
+          "reason": "Το άθροισμα των άλλων κατηγοριών είναι 22, η επιλογή αναφέρει 9."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-72",
+      "evidence": "c094-04-Γ",
+      "kind": "caption",
+      "formula": "6, 5, 19 → max 19",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Η οικογενειακή αλληλογραφία — Ποια λεζάντα αποδίδει τη συχνότερη μορφή παρουσίασης των επιστολών με σαφή αναφορά στο υποθετικό σύνολο;",
+      "answer": "Παρουσίαση των επιστολών: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Παράλληλη παρουσίαση» συγκέντρωσε τις περισσότερες απαντήσεις (19).",
+      "feedback": "Η παράλληλη παρουσίαση συγκεντρώνει 19 από τις 30 υποθετικές απαντήσεις, έναντι 6 και 5 των άλλων επιλογών. Αποτελεί συχνότερη επιλογή και απόλυτη πλειοψηφία στο συγκεκριμένο σύνολο, όχι γενικό κανόνα παρουσίασης των επιστολών.",
+      "options": [
+        {
+          "text": "Παρουσίαση των επιστολών: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Παράλληλη παρουσίαση» συγκέντρωσε τις περισσότερες απαντήσεις (19).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 19· Παράλληλη παρουσίαση· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Παρουσίαση των επιστολών: στην υποθετική διερεύνηση των 30 ατόμων, το πρωτότυπο και η σύγχρονη απόδοση συγκέντρωσαν μαζί 19 απαντήσεις.",
+          "supported": false,
+          "reason": "Το πρωτότυπο και η σύγχρονη απόδοση έχουν 6 + 5 = 11, όχι 19."
+        },
+        {
+          "text": "Παρουσίαση των επιστολών: η παράλληλη παρουσίαση εγκρίθηκε από 19 μέλη του σχολικού συμβουλίου κατά την πραγματική συνεδρίαση.",
+          "supported": false,
+          "reason": "Η υποθετική προτίμηση δεν καταγράφει έγκριση σε συνεδρίαση."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "read-77",
+      "evidence": "c094-04-Γ",
+      "kind": "difference",
+      "formula": "6 − 5 = 1 · |διαφορά| = 1",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η οικογενειακή αλληλογραφία — Σύγκρινε στο Γ τις επιλογές «Πρωτότυπο» και «Σύγχρονη απόδοση». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answer": "Η επιλογή «Πρωτότυπο» έχει μία περισσότερη απάντηση.",
+      "feedback": "Στον υποθετικό πίνακα Γ το πρωτότυπο συγκεντρώνει 6 απαντήσεις και η σύγχρονη απόδοση 5: η διαφορά είναι 1. Η παράλληλη παρουσίαση συγκεντρώνει 19, επομένως η σύγκριση των δύο ζητούμενων επιλογών δεν προσδιορίζει τη δημοφιλέστερη από όλες.",
+      "options": [
+        {
+          "text": "Η επιλογή «Πρωτότυπο» έχει μία περισσότερη απάντηση.",
+          "supported": true,
+          "reason": "Η διαφορά είναι 1 υπέρ της επιλογής «Πρωτότυπο»."
+        },
+        {
+          "text": "Η επιλογή «Σύγχρονη απόδοση» έχει μία περισσότερη απάντηση.",
+          "supported": false,
+          "reason": "Αντιστροφή της φοράς της διαφοράς."
+        },
+        {
+          "text": "Η διαφορά των απαντήσεων είναι 2.",
+          "supported": false,
+          "reason": "Λανθασμένο μέγεθος διαφοράς."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-47",
+      "evidence": "c094-04-Γ",
+      "kind": "critical_interpretation",
+      "formula": "Πρωτότυπο 6 · παράλληλη 19",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η οικογενειακή αλληλογραφία — Ποια διατύπωση συγκρίνει με ακρίβεια την επιλογή «Πρωτότυπο» και την παράλληλη παρουσίαση στο Γ;",
+      "answer": "Το πρωτότυπο επέλεξαν 6 από τα 30 άτομα και την παράλληλη παρουσίαση 19.",
+      "feedback": "Οι 19 απαντήσεις της παράλληλης παρουσίασης είναι διακριτή κατηγορία από τις 6 του πρωτοτύπου και τις 5 της σύγχρονης απόδοσης.",
+      "options": [
+        {
+          "text": "Το πρωτότυπο επέλεξαν 6 από τα 30 άτομα και την παράλληλη παρουσίαση 19.",
+          "supported": true,
+          "reason": "Η παράλληλη παρουσίαση έχει 19, η επιλογή αναφέρει 19."
+        },
+        {
+          "text": "Το πρωτότυπο επέλεξαν 6 από τα 30 άτομα και την παράλληλη παρουσίαση 5.",
+          "supported": false,
+          "reason": "Η παράλληλη παρουσίαση έχει 19, η επιλογή αναφέρει 5."
+        },
+        {
+          "text": "Το πρωτότυπο επέλεξαν 6 από τα 30 άτομα και την παράλληλη παρουσίαση 13.",
+          "supported": false,
+          "reason": "Η παράλληλη παρουσίαση έχει 19, η επιλογή αναφέρει 13."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-74",
+      "evidence": "c094-05-Γ",
+      "kind": "caption",
+      "formula": "11, 8, 11 → max 11",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Η επιλογή ελεύθερης δραστηριότητας — Ποια λεζάντα καταγράφει σωστά την ισοβαθμία των επιλογών δραστηριότητας του Γ;",
+      "answer": "Επιλογές δραστηριότητας: στην υποθετική διερεύνηση των 30 ατόμων, οι επιλογές «Επιτραπέζια παιχνίδια» και «Εναλλαγή» ισοβάθμησαν στην πρώτη θέση (11 απαντήσεις η καθεμία).",
+      "feedback": "Τα επιτραπέζια παιχνίδια και η εναλλαγή συγκεντρώνουν από 11 υποθετικές απαντήσεις, έναντι 8 της ζωγραφικής. Υπάρχει ισοβαθμία στην πρώτη θέση, όχι μοναδική συχνότερη επιλογή. Καμία επιλογή δεν υπερβαίνει τις 15 από τις 30 απαντήσεις.",
+      "options": [
+        {
+          "text": "Επιλογές δραστηριότητας: στην υποθετική διερεύνηση των 30 ατόμων, οι επιλογές «Επιτραπέζια παιχνίδια» και «Εναλλαγή» ισοβάθμησαν στην πρώτη θέση (11 απαντήσεις η καθεμία).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 11· Επιτραπέζια παιχνίδια και Εναλλαγή· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Επιλογές δραστηριότητας: στην υποθετική διερεύνηση των 30 ατόμων, τα επιτραπέζια προηγήθηκαν της εναλλαγής κατά 3 απαντήσεις.",
+          "supported": false,
+          "reason": "Τα επιτραπέζια και η εναλλαγή έχουν από 11· η διαφορά είναι 0."
+        },
+        {
+          "text": "Επιλογές δραστηριότητας: στην υποθετική διερεύνηση των 30 ατόμων, τα επιτραπέζια και η ζωγραφική ισοβάθμησαν με 11 απαντήσεις.",
+          "supported": false,
+          "reason": "Η ζωγραφική έχει 8, όχι 11."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "read-79",
+      "evidence": "c094-05-Γ",
+      "kind": "difference",
+      "formula": "11 − 8 = 3 · |διαφορά| = 3",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η επιλογή ελεύθερης δραστηριότητας — Σύγκρινε στο Γ τις επιλογές «Επιτραπέζια παιχνίδια» και «Ζωγραφική». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answer": "Η επιλογή «Επιτραπέζια παιχνίδια» έχει 3 περισσότερες απαντήσεις.",
+      "feedback": "Στον υποθετικό πίνακα Γ τα επιτραπέζια παιχνίδια συγκεντρώνουν 11 απαντήσεις και η ζωγραφική 8: η διαφορά είναι 3. Η εναλλαγή συγκεντρώνει επίσης 11, άρα η διμερής υπεροχή δεν συνεπάγεται μοναδική πρώτη θέση.",
+      "options": [
+        {
+          "text": "Η επιλογή «Επιτραπέζια παιχνίδια» έχει 3 περισσότερες απαντήσεις.",
+          "supported": true,
+          "reason": "Η διαφορά είναι 3 υπέρ της επιλογής «Επιτραπέζια παιχνίδια»."
+        },
+        {
+          "text": "Η επιλογή «Ζωγραφική» έχει 3 περισσότερες απαντήσεις.",
+          "supported": false,
+          "reason": "Αντιστροφή της φοράς της διαφοράς."
+        },
+        {
+          "text": "Η διαφορά των απαντήσεων είναι 4.",
+          "supported": false,
+          "reason": "Λανθασμένο μέγεθος διαφοράς."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-49",
+      "evidence": "c094-05-Γ",
+      "kind": "critical_interpretation",
+      "formula": "11 = 11 > 8",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η επιλογή ελεύθερης δραστηριότητας — Ποια λεζάντα του Γ αποδίδει σωστά την κατάταξη για την επιλογή «Επιτραπέζια παιχνίδια»;",
+      "answer": "Τα επιτραπέζια επέλεξαν 11 από τα 30 άτομα· ισοβάθμησαν με την εναλλαγή.",
+      "feedback": "Τα επιτραπέζια παιχνίδια και η εναλλαγή συγκεντρώνουν από 11 επιλογές, ενώ η ζωγραφική 8. Συνεπώς, ο πίνακας δείχνει ισοβαθμία στην πρώτη θέση.",
+      "options": [
+        {
+          "text": "Τα επιτραπέζια επέλεξαν 11 από τα 30 άτομα· ισοβάθμησαν με την εναλλαγή.",
+          "supported": true,
+          "reason": "Ισοβαθμία 11–11."
+        },
+        {
+          "text": "Τα επιτραπέζια επέλεξαν 11 από τα 30 άτομα· ισοβάθμησαν με τη ζωγραφική.",
+          "supported": false,
+          "reason": "11 ≠ 8."
+        },
+        {
+          "text": "Τα επιτραπέζια επέλεξαν 11 από τα 30 άτομα· κατέλαβαν μόνα την πρώτη θέση.",
+          "supported": false,
+          "reason": "Δύο ισόβαθμες επιλογές στην πρώτη θέση."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-76",
+      "evidence": "c094-06-Γ",
+      "kind": "caption",
+      "formula": "7, 15, 8 → max 15",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Το πρόγραμμα της μουσικής λέσχης — Ποια λεζάντα παρουσιάζει τη συχνότερη επιλογή μουσικού προγράμματος χωρίς να δηλώνει απόλυτη πλειοψηφία;",
+      "answer": "Μουσικό πρόγραμμα: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Μικτό πρόγραμμα» συγκέντρωσε τις περισσότερες απαντήσεις (15).",
+      "feedback": "Στον υποθετικό πίνακα Γ το μικτό πρόγραμμα συγκεντρώνει 15 από τις 30 απαντήσεις, δηλαδή ακριβώς τις μισές (50%). Έχει τη μεγαλύτερη συχνότητα, αλλά όχι απόλυτη πλειοψηφία, η οποία απαιτεί περισσότερες από 15 απαντήσεις. Τα υποθετικά δεδομένα δεν επιτρέπουν γενίκευση.",
+      "options": [
+        {
+          "text": "Μουσικό πρόγραμμα: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Μικτό πρόγραμμα» συγκέντρωσε τις περισσότερες απαντήσεις (15).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 15· Μικτό πρόγραμμα· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Μουσικό πρόγραμμα: στην υποθετική διερεύνηση των 30 ατόμων, το μικτό πρόγραμμα συγκέντρωσε πάνω από τις μισές απαντήσεις.",
+          "supported": false,
+          "reason": "15 από 30 είναι ακριβώς το ήμισυ, όχι πάνω από αυτό."
+        },
+        {
+          "text": "Μουσικό πρόγραμμα: στην υποθετική διερεύνηση των 30 ατόμων, το θεματικό αφιέρωμα συγκέντρωσε 15 απαντήσεις.",
+          "supported": false,
+          "reason": "Το θεματικό αφιέρωμα έχει 8, όχι 15."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "read-81",
+      "evidence": "c094-06-Γ",
+      "kind": "difference",
+      "formula": "7 − 15 = -8 · |διαφορά| = 8",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Το πρόγραμμα της μουσικής λέσχης — Σύγκρινε στο Γ τις επιλογές «Ένα είδος» και «Μικτό πρόγραμμα». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answer": "Η επιλογή «Μικτό πρόγραμμα» έχει 8 περισσότερες απαντήσεις.",
+      "feedback": "Στα υποθετικά δεδομένα Γ το μικτό πρόγραμμα συγκεντρώνει 15 απαντήσεις έναντι 7 για το ένα είδος: 15 − 7 = 8. Οι 15 από τις 30 απαντήσεις είναι ακριβώς το ήμισυ, όχι απόλυτη πλειοψηφία.",
+      "options": [
+        {
+          "text": "Η επιλογή «Μικτό πρόγραμμα» έχει 8 περισσότερες απαντήσεις.",
+          "supported": true,
+          "reason": "Η διαφορά είναι 8 υπέρ της επιλογής «Μικτό πρόγραμμα»."
+        },
+        {
+          "text": "Η επιλογή «Ένα είδος» έχει 8 περισσότερες απαντήσεις.",
+          "supported": false,
+          "reason": "Αντιστροφή της φοράς της διαφοράς."
+        },
+        {
+          "text": "Η διαφορά των απαντήσεων είναι 9.",
+          "supported": false,
+          "reason": "Λανθασμένο μέγεθος διαφοράς."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-51",
+      "evidence": "c094-06-Γ",
+      "kind": "critical_interpretation",
+      "formula": "7 + 8 = 15",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Το πρόγραμμα της μουσικής λέσχης — Ποια σύγκριση της επιλογής «Ένα είδος» και του θεματικού αφιερώματος υποστηρίζεται από το Γ;",
+      "answer": "Το ένα είδος επέλεξαν 7 από τα 30 άτομα· μαζί με το αφιέρωμα συγκεντρώνει 15 επιλογές.",
+      "feedback": "Οι 7 επιλογές του ενός μουσικού είδους και οι 8 του θεματικού αφιερώματος αθροίζονται σε 15, όσες και οι επιλογές του μικτού προγράμματος. Πρόκειται για σύγκριση διακριτών κατηγοριών του υποθετικού πίνακα, όχι για πραγματική αξιολόγηση εκδηλώσεων.",
+      "options": [
+        {
+          "text": "Το ένα είδος επέλεξαν 7 από τα 30 άτομα· μαζί με το αφιέρωμα συγκεντρώνει 15 επιλογές.",
+          "supported": true,
+          "reason": "Το άθροισμα είναι 15, η επιλογή αναφέρει 15."
+        },
+        {
+          "text": "Το ένα είδος επέλεξαν 7 από τα 30 άτομα· μαζί με το αφιέρωμα συγκεντρώνει 22 επιλογές.",
+          "supported": false,
+          "reason": "Το άθροισμα είναι 15, η επιλογή αναφέρει 22."
+        },
+        {
+          "text": "Το ένα είδος επέλεξαν 7 από τα 30 άτομα· μαζί με το αφιέρωμα συγκεντρώνει 8 επιλογές.",
+          "supported": false,
+          "reason": "Το άθροισμα είναι 15, η επιλογή αναφέρει 8."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-78",
+      "evidence": "c094-07-Γ",
+      "kind": "caption",
+      "formula": "14, 9, 7 → max 14",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Η αξιολόγηση της αθλητικής συμμετοχής — Ποια λεζάντα αποδίδει τη συχνότερη προτίμηση ρόλου χωρίς να παρουσιάζει τους ερωτώμενους ως πραγματικούς συμμετέχοντες;",
+      "answer": "Ρόλοι στη διοργάνωση: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Αθλητές» συγκέντρωσε τις περισσότερες απαντήσεις (14).",
+      "feedback": "Στο υποθετικό σύνολο των 30 ατόμων οι 14 απαντήσεις υπέρ του ρόλου αθλητή είναι περισσότερες από τις 9 για εθελοντή και τις 7 για θεατή. Η λεζάντα καταγράφει προτιμήσεις ρόλων, όχι αριθμό ατόμων που πράγματι συμμετείχαν στον αγώνα.",
+      "options": [
+        {
+          "text": "Ρόλοι στη διοργάνωση: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Αθλητές» συγκέντρωσε τις περισσότερες απαντήσεις (14).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 14· Αθλητές· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Ρόλοι στη διοργάνωση: στη διοργάνωση συμμετείχαν πραγματικά 14 αθλητές, 9 εθελοντές και 7 θεατές, όπως δείχνει η καταγραφή.",
+          "supported": false,
+          "reason": "Πρόκειται για υποθετικές επιλογές ρόλου, όχι πραγματική συμμετοχή."
+        },
+        {
+          "text": "Ρόλοι στη διοργάνωση: στην υποθετική διερεύνηση των 30 ατόμων, οι εθελοντές συγκέντρωσαν τις περισσότερες απαντήσεις (14).",
+          "supported": false,
+          "reason": "Οι εθελοντές έχουν 9, όχι 14."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "read-83",
+      "evidence": "c094-07-Γ",
+      "kind": "difference",
+      "formula": "14 − 9 = 5 · |διαφορά| = 5",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η αξιολόγηση της αθλητικής συμμετοχής — Σύγκρινε στο Γ τις επιλογές «Αθλητές» και «Εθελοντές». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answer": "Η επιλογή «Αθλητές» έχει 5 περισσότερες απαντήσεις.",
+      "feedback": "Στο υποθετικό Γ οι «Αθλητές» συγκεντρώνουν 14 απαντήσεις και οι «Εθελοντές» 9, επομένως 14 − 9 = 5. Η διαφορά αφορά την προτίμηση για ρόλο στη διοργάνωση, όχι τη σχετική αξία της συμβολής των δύο ομάδων.",
+      "options": [
+        {
+          "text": "Η επιλογή «Αθλητές» έχει 5 περισσότερες απαντήσεις.",
+          "supported": true,
+          "reason": "Η διαφορά είναι 5 υπέρ της επιλογής «Αθλητές»."
+        },
+        {
+          "text": "Η επιλογή «Εθελοντές» έχει 5 περισσότερες απαντήσεις.",
+          "supported": false,
+          "reason": "Αντιστροφή της φοράς της διαφοράς."
+        },
+        {
+          "text": "Η διαφορά των απαντήσεων είναι 6.",
+          "supported": false,
+          "reason": "Λανθασμένο μέγεθος διαφοράς."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-53",
+      "evidence": "c094-07-Γ",
+      "kind": "critical_interpretation",
+      "formula": "28 < 30",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η αξιολόγηση της αθλητικής συμμετοχής — Ποια διατύπωση αποδίδει σωστά αν η επιλογή «Αθλητές» συγκεντρώνει απόλυτη πλειοψηφία στο Γ;",
+      "answer": "Τον ρόλο των αθλητών επέλεξαν 14 από τα 30 άτομα· δεν υπερβαίνουν το ήμισυ.",
+      "feedback": "Οι 14 επιλογές των αθλητών είναι λιγότερες από τις 16 που απαιτούνται για απόλυτη πλειοψηφία σε σύνολο 30. Η μεγαλύτερη επιμέρους κατηγορία μπορεί να προηγείται των άλλων χωρίς να υπερβαίνει το ήμισυ.",
+      "options": [
+        {
+          "text": "Τον ρόλο των αθλητών επέλεξαν 14 από τα 30 άτομα· δεν υπερβαίνουν το ήμισυ.",
+          "supported": true,
+          "reason": "14 < 15."
+        },
+        {
+          "text": "Τον ρόλο των αθλητών επέλεξαν 14 από τα 30 άτομα· αποτελούν απόλυτη πλειοψηφία.",
+          "supported": false,
+          "reason": "Απαιτούνται τουλάχιστον 16."
+        },
+        {
+          "text": "Τον ρόλο των αθλητών επέλεξαν 14 από τα 30 άτομα· αποτελούν ακριβώς το ήμισυ.",
+          "supported": false,
+          "reason": "Το ήμισυ είναι 15."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-80",
+      "evidence": "c094-08-Γ",
+      "kind": "caption",
+      "formula": "13, 11, 6 → max 13",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Ο σχεδιασμός μιας διαδρομής — Ποια λεζάντα παρουσιάζει τη συχνότερη προτίμηση διαδρομής χωρίς να τεκμαίρει την ασφάλειά της;",
+      "answer": "Επιλογή διαδρομής: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Διαδρομή Α» συγκέντρωσε τις περισσότερες απαντήσεις (13).",
+      "feedback": "Η διαδρομή Α συγκεντρώνει 13 από τις 30 υποθετικές απαντήσεις, έναντι 11 για τη Β και 6 χωρίς προτίμηση. Η συχνότερη επιλογή εκφράζει προτίμηση· η ασφάλεια της διαδρομής χρειάζεται χωριστή εκτίμηση των χαρακτηριστικών της.",
+      "options": [
+        {
+          "text": "Επιλογή διαδρομής: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Διαδρομή Α» συγκέντρωσε τις περισσότερες απαντήσεις (13).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 13· Διαδρομή Α· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Επιλογή διαδρομής: η υποθετική διερεύνηση των 30 ατόμων απέδειξε ότι η διαδρομή Α είναι ασφαλέστερη.",
+          "supported": false,
+          "reason": "Η δηλωμένη προτίμηση δεν μετρά ασφάλεια."
+        },
+        {
+          "text": "Επιλογή διαδρομής: στην υποθετική διερεύνηση των 30 ατόμων, η διαδρομή Β συγκέντρωσε τις περισσότερες απαντήσεις (13).",
+          "supported": false,
+          "reason": "Η διαδρομή Β έχει 11, όχι 13."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "read-85",
+      "evidence": "c094-08-Γ",
+      "kind": "difference",
+      "formula": "13 − 11 = 2 · |διαφορά| = 2",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Ο σχεδιασμός μιας διαδρομής — Σύγκρινε στο Γ τις επιλογές «Διαδρομή Α» και «Διαδρομή Β». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answer": "Η επιλογή «Διαδρομή Α» έχει 2 περισσότερες απαντήσεις.",
+      "feedback": "Στο υποθετικό Γ η διαδρομή Α έχει 13 προτιμήσεις και η Β 11: 13 − 11 = 2. Η αριθμητική υπεροχή μιας επιλογής δεν αποτελεί τεκμήριο καταλληλότητας ή ασφάλειας της διαδρομής για όλους.",
+      "options": [
+        {
+          "text": "Η επιλογή «Διαδρομή Α» έχει 2 περισσότερες απαντήσεις.",
+          "supported": true,
+          "reason": "Η διαφορά είναι 2 υπέρ της επιλογής «Διαδρομή Α»."
+        },
+        {
+          "text": "Η επιλογή «Διαδρομή Β» έχει 2 περισσότερες απαντήσεις.",
+          "supported": false,
+          "reason": "Αντιστροφή της φοράς της διαφοράς."
+        },
+        {
+          "text": "Η διαφορά των απαντήσεων είναι 3.",
+          "supported": false,
+          "reason": "Λανθασμένο μέγεθος διαφοράς."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-55",
+      "evidence": "c094-08-Γ",
+      "kind": "critical_interpretation",
+      "formula": "Διαδρομή Α 13/30 · προτίμηση, όχι ασφάλεια",
+      "method": "arithmetic_and_manual_inference_review",
+      "prompt": "Ο σχεδιασμός μιας διαδρομής — Ποια διατύπωση διακρίνει την προτίμηση για την επιλογή «Διαδρομή Α» από την τεκμηρίωση της ασφάλειάς της;",
+      "answer": "Τη διαδρομή Α επέλεξαν 13 από τα 30 άτομα· χρειάζονται χωριστά στοιχεία για την ασφάλεια.",
+      "feedback": "Το Γ αφορά δηλωμένες υποθετικές προτιμήσεις. Η ασφάλεια απαιτεί ανεξάρτητη εκτίμηση των χαρακτηριστικών και των συνθηκών της διαδρομής, όπως υποδεικνύει το Β.",
+      "options": [
+        {
+          "text": "Τη διαδρομή Α επέλεξαν 13 από τα 30 άτομα· χρειάζονται χωριστά στοιχεία για την ασφάλεια.",
+          "supported": true,
+          "reason": "Το ερώτημα αφορά επιλογή διαδρομής, όχι ασφάλεια."
+        },
+        {
+          "text": "Τη διαδρομή Α επέλεξαν 13 από τα 30 άτομα· η ασφάλειά της τεκμηριώνεται από τις προτιμήσεις.",
+          "supported": false,
+          "reason": "Η προτίμηση δεν τεκμηριώνει ασφάλεια."
+        },
+        {
+          "text": "Τη διαδρομή Α επέλεξαν 13 από τα 30 άτομα· η διαδρομή Β κρίθηκε επικίνδυνη από το δείγμα.",
+          "supported": false,
+          "reason": "Δεν υπάρχει μέτρηση επικινδυνότητας."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-82",
+      "evidence": "c094-09-Γ",
+      "kind": "caption",
+      "formula": "5, 16, 9 → max 16",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Η ετικέτα και το διαφημιστικό μήνυμα — Ποια λεζάντα αποδίδει τη συχνότερη επιλογή πρώτης εξέτασης στοιχείου συσκευασίας στο Γ;",
+      "answer": "Στοιχεία συσκευασίας: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Πίνακας πληροφοριών» συγκέντρωσε τις περισσότερες απαντήσεις (16).",
+      "feedback": "Ο πίνακας πληροφοριών συγκεντρώνει 16 από τις 30 υποθετικές απαντήσεις, περισσότερες από το σύνθημα (5) και τον συνδυασμό (9). Πρόκειται και για απόλυτη πλειοψηφία στο συγκεκριμένο σύνολο, όχι για απόδειξη της πραγματικής συμπεριφοράς όλων των καταναλωτών.",
+      "options": [
+        {
+          "text": "Στοιχεία συσκευασίας: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Πίνακας πληροφοριών» συγκέντρωσε τις περισσότερες απαντήσεις (16).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 16· Πίνακας πληροφοριών· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Στοιχεία συσκευασίας: στην υποθετική διερεύνηση των 30 ατόμων, το σύνθημα συγκέντρωσε τις περισσότερες απαντήσεις (16).",
+          "supported": false,
+          "reason": "Το σύνθημα έχει 5, όχι 16."
+        },
+        {
+          "text": "Στοιχεία συσκευασίας: τα 16 άτομα απέδειξαν με εργαστηριακές μετρήσεις ότι ο πίνακας πληροφοριών της συσκευασίας είναι ακριβής.",
+          "supported": false,
+          "reason": "Δεν διενεργήθηκαν εργαστηριακές μετρήσεις."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "read-87",
+      "evidence": "c094-09-Γ",
+      "kind": "difference",
+      "formula": "5 − 16 = -11 · |διαφορά| = 11",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η ετικέτα και το διαφημιστικό μήνυμα — Σύγκρινε στο Γ τις επιλογές «Σύνθημα» και «Πίνακας πληροφοριών». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answer": "Η επιλογή «Πίνακας πληροφοριών» έχει 11 περισσότερες απαντήσεις.",
+      "feedback": "Στο υποθετικό Γ ο πίνακας πληροφοριών συγκεντρώνει 16 απαντήσεις και το σύνθημα 5, δηλαδή 16 − 5 = 11 περισσότερες. Το αποτέλεσμα αφορά το στοιχείο που θα εξεταζόταν πρώτο, όχι την αξιοπιστία συγκεκριμένου προϊόντος.",
+      "options": [
+        {
+          "text": "Η επιλογή «Πίνακας πληροφοριών» έχει 11 περισσότερες απαντήσεις.",
+          "supported": true,
+          "reason": "Η διαφορά είναι 11 υπέρ της επιλογής «Πίνακας πληροφοριών»."
+        },
+        {
+          "text": "Η επιλογή «Σύνθημα» έχει 11 περισσότερες απαντήσεις.",
+          "supported": false,
+          "reason": "Αντιστροφή της φοράς της διαφοράς."
+        },
+        {
+          "text": "Η διαφορά των απαντήσεων είναι 12.",
+          "supported": false,
+          "reason": "Λανθασμένο μέγεθος διαφοράς."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-57",
+      "evidence": "c094-09-Γ",
+      "kind": "critical_interpretation",
+      "formula": "Σύνθημα 5 · και τα δύο 9",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η ετικέτα και το διαφημιστικό μήνυμα — Ποια διατύπωση αποδίδει σωστά την επιλογή «Σύνθημα» και την επιλογή εξέτασης και των δύο στοιχείων στο Γ;",
+      "answer": "Μόνο το σύνθημα επέλεξαν 5 από τα 30 άτομα· και τα δύο στοιχεία επέλεξαν 9.",
+      "feedback": "Ο πίνακας διακρίνει τρεις αμοιβαία αποκλειόμενες απαντήσεις: μόνο σύνθημα 5, πίνακας πληροφοριών 16, και τα δύο 9. Οι δύο κατηγορίες που ζητούνται είναι 5 και 9.",
+      "options": [
+        {
+          "text": "Μόνο το σύνθημα επέλεξαν 5 από τα 30 άτομα· και τα δύο στοιχεία επέλεξαν 9.",
+          "supported": true,
+          "reason": "Η κατηγορία «Και τα δύο» έχει 9, η επιλογή αναφέρει 9."
+        },
+        {
+          "text": "Μόνο το σύνθημα επέλεξαν 5 από τα 30 άτομα· και τα δύο στοιχεία επέλεξαν 16.",
+          "supported": false,
+          "reason": "Η κατηγορία «Και τα δύο» έχει 9, η επιλογή αναφέρει 16."
+        },
+        {
+          "text": "Μόνο το σύνθημα επέλεξαν 5 από τα 30 άτομα· και τα δύο στοιχεία επέλεξαν 21.",
+          "supported": false,
+          "reason": "Η κατηγορία «Και τα δύο» έχει 9, η επιλογή αναφέρει 21."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-84",
+      "evidence": "c094-10-Γ",
+      "kind": "caption",
+      "formula": "12, 8, 10 → max 12",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Η ενημέρωση για τη σχολική δράση υγείας — Ποια λεζάντα διακρίνει τη δηλωμένη προτίμηση ενέργειας ελέγχου από την πραγματική εκτέλεσή της;",
+      "answer": "Πρώτη ενέργεια ελέγχου: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Αναζήτηση αρχικής πηγής» συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+      "feedback": "Η αναζήτηση αρχικής πηγής συγκεντρώνει 12 υποθετικές απαντήσεις, έναντι 10 για σύγκριση πηγών και 8 για αναφορά ημερομηνίας. Η λεζάντα αποδίδει τη δηλωμένη προτίμηση πρώτης ενέργειας και δεν ισχυρίζεται ότι πραγματοποιήθηκε έλεγχος.",
+      "options": [
+        {
+          "text": "Πρώτη ενέργεια ελέγχου: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Αναζήτηση αρχικής πηγής» συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 12· Αναζήτηση αρχικής πηγής· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Πρώτη ενέργεια ελέγχου: δώδεκα μαθητές εντόπισαν πράγματι την αρχική πηγή και επαλήθευσαν το περιεχόμενό της κατά τη σχολική δράση.",
+          "supported": false,
+          "reason": "Η υποθετική πρόθεση δεν είναι καταγραφή εκτελεσμένης επαλήθευσης."
+        },
+        {
+          "text": "Πρώτη ενέργεια ελέγχου: στην υποθετική διερεύνηση των 30 ατόμων, η αναφορά ημερομηνίας συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+          "supported": false,
+          "reason": "Η αναφορά ημερομηνίας έχει 8, όχι 12."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "read-89",
+      "evidence": "c094-10-Γ",
+      "kind": "difference",
+      "formula": "12 − 8 = 4 · |διαφορά| = 4",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Η ενημέρωση για τη σχολική δράση υγείας — Σύγκρινε στο Γ τις επιλογές «Αναζήτηση αρχικής πηγής» και «Αναφορά ημερομηνίας». Ποια διατύπωση είναι αριθμητικά ακριβής;",
+      "answer": "Η επιλογή «Αναζήτηση αρχικής πηγής» έχει 4 περισσότερες απαντήσεις.",
+      "feedback": "Στο υποθετικό Γ η αναζήτηση αρχικής πηγής έχει 12 απαντήσεις και η αναφορά ημερομηνίας 8, άρα 12 − 8 = 4. Οι αριθμοί περιγράφουν την προτεραιότητα μιας ενέργειας ελέγχου· δεν πιστοποιούν την ακρίβεια οποιασδήποτε πληροφορίας για την υγεία.",
+      "options": [
+        {
+          "text": "Η επιλογή «Αναζήτηση αρχικής πηγής» έχει 4 περισσότερες απαντήσεις.",
+          "supported": true,
+          "reason": "Η διαφορά είναι 4 υπέρ της επιλογής «Αναζήτηση αρχικής πηγής»."
+        },
+        {
+          "text": "Η επιλογή «Αναφορά ημερομηνίας» έχει 4 περισσότερες απαντήσεις.",
+          "supported": false,
+          "reason": "Αντιστροφή της φοράς της διαφοράς."
+        },
+        {
+          "text": "Η διαφορά των απαντήσεων είναι 5.",
+          "supported": false,
+          "reason": "Λανθασμένο μέγεθος διαφοράς."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-59",
+      "evidence": "c094-10-Γ",
+      "kind": "critical_interpretation",
+      "formula": "Αναζήτηση αρχικής πηγής 12/30 · υποθετική προτεραιότητα",
+      "method": "arithmetic_and_manual_inference_review",
+      "prompt": "Η ενημέρωση για τη σχολική δράση υγείας — Ποιος σχολιασμός των δεδομένων του Γ είναι κατάλληλος για την επιλογή «Αναζήτηση αρχικής πηγής»;",
+      "answer": "Την αναζήτηση της αρχικής πηγής επέλεξαν 12 από τα 30 άτομα· μετρήθηκε προτίμηση, όχι επίδοση.",
+      "feedback": "Το ερώτημα του Γ ζητά ποια ενέργεια θα πραγματοποιούσαν πρώτη οι υποθετικοί συμμετέχοντες. Δεν περιλαμβάνει δοκιμασία επίδοσης ούτε καταγραφή πραγματικής συμπεριφοράς.",
+      "options": [
+        {
+          "text": "Την αναζήτηση της αρχικής πηγής επέλεξαν 12 από τα 30 άτομα· μετρήθηκε προτίμηση, όχι επίδοση.",
+          "supported": true,
+          "reason": "Η ερώτηση αφορά πρώτη ενέργεια που θα επέλεγαν."
+        },
+        {
+          "text": "Την αναζήτηση της αρχικής πηγής επέλεξαν 12 από τα 30 άτομα· μετρήθηκε επιτυχία στην επαλήθευση.",
+          "supported": false,
+          "reason": "Δεν μετρήθηκε επιτυχία."
+        },
+        {
+          "text": "Την αναζήτηση της αρχικής πηγής επέλεξαν 12 από τα 30 άτομα· αποδείχθηκε ότι ελέγχουν πάντα τις πηγές.",
+          "supported": false,
+          "reason": "Δεν καταγράφηκε πραγματική επαναλαμβανόμενη συμπεριφορά."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-86",
+      "evidence": "c094-11-Γ",
+      "kind": "caption",
+      "formula": "8, 9, 13 → max 13",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Το ένδυμα και η έκθεση — Ποια λεζάντα αποδίδει τη συχνότερη προτίμηση μεθόδου μελέτης του εκθέματος χωρίς να γενικεύει την αποτελεσματικότητά της;",
+      "answer": "Μέθοδοι μελέτης εκθέματος: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Σύγκριση τεκμηρίων» συγκέντρωσε τις περισσότερες απαντήσεις (13).",
+      "feedback": "Η σύγκριση τεκμηρίων συγκεντρώνει 13 από τις 30 υποθετικές απαντήσεις, έναντι 9 για μελέτη λεζάντας και 8 για παρατήρηση μορφής. Η συχνότητα της προτίμησης δεν συνιστά αξιολόγηση της αποτελεσματικότητας κάθε μεθόδου.",
+      "options": [
+        {
+          "text": "Μέθοδοι μελέτης εκθέματος: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Σύγκριση τεκμηρίων» συγκέντρωσε τις περισσότερες απαντήσεις (13).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 13· Σύγκριση τεκμηρίων· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Μέθοδοι μελέτης εκθέματος: στην υποθετική διερεύνηση των 30 ατόμων, η μελέτη λεζάντας συγκέντρωσε τις περισσότερες απαντήσεις (13).",
+          "supported": false,
+          "reason": "Η μελέτη λεζάντας έχει 9, όχι 13."
+        },
+        {
+          "text": "Μέθοδοι μελέτης εκθέματος: η σύγκριση τεκμηρίων αποδείχθηκε αποτελεσματικότερη από όλες τις μεθόδους σε πραγματική δοκιμή με μαθητές.",
+          "supported": false,
+          "reason": "Η συχνότητα υποθετικής προτίμησης δεν αξιολογεί αποτελεσματικότητα."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-88",
+      "evidence": "c094-12-Γ",
+      "kind": "caption",
+      "formula": "14, 11, 5 → max 14",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Το εργαστήριο επαναχρησιμοποίησης υφασμάτων — Ποια λεζάντα παρουσιάζει την προτεραιότητα εξέτασης υφάσματος χωρίς να τη συγχέει με ολοκληρωμένη επαναχρησιμοποίηση;",
+      "answer": "Εξέταση υφασμάτων: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Άθικτο ύφασμα» συγκέντρωσε τις περισσότερες απαντήσεις (14).",
+      "feedback": "Το άθικτο ύφασμα συγκεντρώνει 14 υποθετικές απαντήσεις, έναντι 11 για μερική φθορά και 5 για μεγάλη φθορά. Τα δεδομένα αφορούν προτεραιότητα εξέτασης, όχι επιλογή υλικών που έχουν ήδη επαναχρησιμοποιηθεί.",
+      "options": [
+        {
+          "text": "Εξέταση υφασμάτων: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Άθικτο ύφασμα» συγκέντρωσε τις περισσότερες απαντήσεις (14).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 14· Άθικτο ύφασμα· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Εξέταση υφασμάτων: στην υποθετική διερεύνηση των 30 ατόμων, τα υφάσματα με μερική φθορά συγκέντρωσαν 14 απαντήσεις.",
+          "supported": false,
+          "reason": "Η μερική φθορά έχει 11, όχι 14."
+        },
+        {
+          "text": "Εξέταση υφασμάτων: δεκατέσσερα άθικτα υφάσματα επαναχρησιμοποιήθηκαν επιτυχώς στο εργαστήριο μετά την ολοκλήρωση της διαλογής.",
+          "supported": false,
+          "reason": "Οι 14 προτιμήσεις δεν είναι 14 υφάσματα που επαναχρησιμοποιήθηκαν."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-90",
+      "evidence": "c094-13-Γ",
+      "kind": "caption",
+      "formula": "12, 10, 8 → max 12",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Το χιούμορ μιας σχολικής στήλης — Ποια λεζάντα διακρίνει την προτίμηση είδους χιούμορ από την αξιολόγηση της αντίδρασης του κοινού;",
+      "answer": "Είδη χιούμορ: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Σάτιρα συνήθειας» συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+      "feedback": "Η σάτιρα συνήθειας συγκεντρώνει 12 από τις 30 υποθετικές απαντήσεις, περισσότερες από το λογοπαίγνιο (10) και το φανταστικό περιστατικό (8). Η προτίμηση ενός είδους χιούμορ δεν τεκμηριώνει πώς αντέδρασε το κοινό σε συγκεκριμένο αστείο.",
+      "options": [
+        {
+          "text": "Είδη χιούμορ: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Σάτιρα συνήθειας» συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 12· Σάτιρα συνήθειας· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Είδη χιούμορ: δώδεκα αναγνώστες αξιολόγησαν τη σάτιρα συνήθειας ως το πιο αστείο δημοσιευμένο κείμενο της σχολικής στήλης.",
+          "supported": false,
+          "reason": "Η επιλογή είδους δεν καταγράφει αντίδραση σε δημοσιευμένο κείμενο."
+        },
+        {
+          "text": "Είδη χιούμορ: στην υποθετική διερεύνηση των 30 ατόμων, το λογοπαίγνιο συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+          "supported": false,
+          "reason": "Το λογοπαίγνιο έχει 10, όχι 12."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-92",
+      "evidence": "c094-14-Γ",
+      "kind": "caption",
+      "formula": "15, 8, 7 → max 15",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Το χρονογράφημα και η υπερβολή — Ποια λεζάντα αποδίδει τη συχνότερη προτίμηση εκφραστικού μέσου με ακρίβεια ως προς το μέγεθος του συνόλου;",
+      "answer": "Εκφραστικά μέσα: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Υπερβολή» συγκέντρωσε τις περισσότερες απαντήσεις (15).",
+      "feedback": "Στον υποθετικό πίνακα Γ η υπερβολή συγκεντρώνει 15 από τις 30 απαντήσεις (50%), έναντι 8 για την ειρωνεία και 7 για το λογοπαίγνιο. Πρόκειται για τη συχνότερη επιλογή, όχι για απόλυτη πλειοψηφία. Οι προτιμήσεις του υποθετικού συνόλου δεν αποτελούν γενικό κανόνα.",
+      "options": [
+        {
+          "text": "Εκφραστικά μέσα: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Υπερβολή» συγκέντρωσε τις περισσότερες απαντήσεις (15).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 15· Υπερβολή· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Εκφραστικά μέσα: στην υποθετική διερεύνηση των 30 ατόμων, η υπερβολή συγκέντρωσε περισσότερο από το ήμισυ των απαντήσεων.",
+          "supported": false,
+          "reason": "15/30 = 50%, όχι περισσότερο από το ήμισυ."
+        },
+        {
+          "text": "Εκφραστικά μέσα: στην υποθετική διερεύνηση των 30 ατόμων, η ειρωνεία και η υπερβολή ισοβάθμησαν στην πρώτη θέση.",
+          "supported": false,
+          "reason": "Η ειρωνεία έχει 8, ενώ η υπερβολή 15."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "com-94",
+      "evidence": "c094-15-Γ",
+      "kind": "caption",
+      "formula": "12, 10, 8 → max 12",
+      "method": "computed_maximum_and_manual_distractor_review",
+      "prompt": "Η περιγραφή του δημόσιου χώρου — Ποια λεζάντα δηλώνει τη συχνότερη προτεραιότητα περιγραφής χωρίς να την παρουσιάζει ως γενικό κανόνα;",
+      "answer": "Στοιχεία περιγραφής: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Χωρική διάταξη» συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+      "feedback": "Η χωρική διάταξη συγκεντρώνει 12 υποθετικές απαντήσεις, ενώ το υλικό 10 και η αξιολογική εντύπωση 8. Η λεζάντα παρουσιάζει τη συχνότερη προτεραιότητα του συγκεκριμένου συνόλου χωρίς να επιβάλλει μία μέθοδο περιγραφής για κάθε χώρο.",
+      "options": [
+        {
+          "text": "Στοιχεία περιγραφής: στην υποθετική διερεύνηση των 30 ατόμων, η επιλογή «Χωρική διάταξη» συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+          "supported": true,
+          "reason": "Μέγιστη συχνότητα 12· Χωρική διάταξη· δηλώνεται η υποθετική προέλευση."
+        },
+        {
+          "text": "Στοιχεία περιγραφής: στην υποθετική διερεύνηση των 30 ατόμων, το υλικό συγκέντρωσε τις περισσότερες απαντήσεις (12).",
+          "supported": false,
+          "reason": "Το υλικό έχει 10, όχι 12."
+        },
+        {
+          "text": "Στοιχεία περιγραφής: η χωρική διάταξη αποδείχθηκε το υποχρεωτικό πρώτο γνώρισμα κάθε περιγραφής κτηρίου ανεξάρτητα από τον σκοπό της.",
+          "supported": false,
+          "reason": "Η υποθετική προτεραιότητα δεν επιβάλλει καθολικό κανόνα περιγραφής."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-15",
+      "evidence": "leisure",
+      "kind": "maximum_duration",
+      "formula": "60 + 45 + 45 + 30 = 180 λεπτά",
+      "method": "arithmetic_and_text_patterns",
+      "prompt": "Σύμφωνα με το διάγραμμα, ποια δραστηριότητα έχει τη μεγαλύτερη ενδεικτική διάρκεια;",
+      "answer": "Ο περίπατος",
+      "feedback": "Ο περίπατος αντιστοιχεί σε 60 λεπτά, ενώ η ανάγνωση ή μουσική και το ηλεκτρονικό παιχνίδι σε 45 λεπτά το καθένα και η ξεκούραση σε 30. Οι τιμές ανήκουν σε ενδεικτικό τρίωρο, όχι σε καταγραφή πραγματικής συμπεριφοράς.",
+      "options": [
+        {
+          "text": "Ο περίπατος",
+          "supported": true,
+          "reason": "60 λεπτά έναντι μέγιστης διάρκειας 60 λεπτών."
+        },
+        {
+          "text": "Η ανάγνωση ή μουσική",
+          "supported": false,
+          "reason": "45 λεπτά έναντι μέγιστης διάρκειας 60 λεπτών."
+        },
+        {
+          "text": "Το ηλεκτρονικό παιχνίδι",
+          "supported": false,
+          "reason": "45 λεπτά έναντι μέγιστης διάρκειας 60 λεπτών."
+        },
+        {
+          "text": "Η ξεκούραση",
+          "supported": false,
+          "reason": "30 λεπτά έναντι μέγιστης διάρκειας 60 λεπτών."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-16",
+      "evidence": "sport",
+      "kind": "frequency_and_inference",
+      "formula": "12 > 10 > 8",
+      "method": "arithmetic_and_manual_inference_review",
+      "prompt": "Τι επιτρέπει να συμπεράνουμε το προσομοιωμένο γράφημα;",
+      "answer": "Στο παράδειγμα, το ομαδικό παιχνίδι συγκεντρώνει τις περισσότερες δηλώσεις.",
+      "feedback": "Στο προσομοιωμένο γράφημα το ομαδικό παιχνίδι έχει 12 δηλώσεις, έναντι 8 και 10 στις άλλες δύο κατηγορίες. Οι αριθμοί περιγράφουν μόνο την υποθετική κατανομή των προτιμήσεων και δεν αποδεικνύουν την παιδαγωγική αξία κάποιας δραστηριότητας.",
+      "options": [
+        {
+          "text": "Στο παράδειγμα, το ομαδικό παιχνίδι συγκεντρώνει τις περισσότερες δηλώσεις.",
+          "supported": true,
+          "reason": "Το ομαδικό παιχνίδι έχει 12 υποθετικές δηλώσεις."
+        },
+        {
+          "text": "Οι μαθητές του σχολείου είναι όλοι αθλητές.",
+          "supported": false,
+          "reason": "Δεν καταγράφονται όλοι οι μαθητές."
+        },
+        {
+          "text": "Ο περίπατος έχει αποδειχθεί πιο ωφέλιμος.",
+          "supported": false,
+          "reason": "Η ωφέλεια δεν μετρήθηκε."
+        },
+        {
+          "text": "Η σκυταλοδρομία πρέπει να ακυρωθεί.",
+          "supported": false,
+          "reason": "Δεν τεκμηριώνεται ακύρωση."
+        }
+      ],
+      "status": "retained"
+    },
+    {
+      "id": "crit-18",
+      "evidence": "nutrition",
+      "kind": "frequency_and_inference",
+      "formula": "11 + 9 + 10 = 30",
+      "method": "arithmetic_and_manual_inference_review",
+      "prompt": "Ποια πρόταση στηρίζεται αποκλειστικά στο υποθετικό γράφημα;",
+      "answer": "Η ποικιλία συγκεντρώνει 11 από τις 30 υποθετικές απαντήσεις.",
+      "feedback": "Στο υποθετικό γράφημα η ποικιλία συγκεντρώνει 11 από τις 30 απαντήσεις, τα συστατικά 9 και οι προσιτές τιμές 10. Η κατανομή δεν επιτρέπει γενίκευση σε πραγματικό μαθητικό πληθυσμό ή συμπέρασμα για την υγεία.",
+      "options": [
+        {
+          "text": "Η ποικιλία συγκεντρώνει 11 από τις 30 υποθετικές απαντήσεις.",
+          "supported": true,
+          "reason": "Η ποικιλία έχει 11 από 30."
+        },
+        {
+          "text": "Η ποικιλία αποτελεί επιθυμία όλων των μαθητών.",
+          "supported": false,
+          "reason": "11 ≠ 30 και τα δεδομένα είναι υποθετικά."
+        },
+        {
+          "text": "Η ενημέρωση για τα συστατικά δεν έχει σημασία.",
+          "supported": false,
+          "reason": "Η συχνότητα δεν ισοδυναμεί με αξιολόγηση σημασίας."
+        },
+        {
+          "text": "Οι χαμηλότερες τιμές εγγυώνται καλύτερη υγεία.",
+          "supported": false,
+          "reason": "Δεν μετρήθηκε επίδραση στην υγεία."
+        }
+      ],
+      "status": "retained"
+    }
+  ],
+  "notes": [
+    "Τα SVG κλιμακώνουν τις ράβδους ως προς το μέγιστο, οι πίνακες ως ποσοστό του συνόλου. Οι δύο μέθοδοι δεν είναι ισοδύναμες ως προς την απόλυτη κλίμακα.",
+    "Η στρογγυλοποίηση δύο δεκαδικών εμφανίζεται μόνο στο μητρώο· τα ακριβή κλάσματα διατηρούνται. Τα ποσοστά που στρογγυλοποιούνται χωριστά μπορεί να μην αθροίζονται ακριβώς σε 100%.",
+    "Η αληθοτιμή αφορά το συγκεκριμένο ζητούμενο και τα υποθετικά δεδομένα. Ο έλεγχος λεζαντών και ερμηνευτικών παραπλανητών στηρίζεται σε ρητή επιμελητική αξιολόγηση, όχι σε γενικό αυτόματο σημασιολογικό αναλυτή."
+  ]
+}

@@ -398,3 +398,6 @@ assert(html.includes('rect(x+15,192,216,34,light,green,5)')&&html.includes('rect
 const missionDesc8d2=html.slice(html.indexOf("desc:{title:'Ο ξεναγός της πινακοθήκης'"),html.indexOf("nar:{title:'Στο μοντάζ"));
 assert(missionDesc8d2.includes('Ένα σπίτι με κόκκινη στέγη')&&!missionDesc8d2.includes('κεραμοσκεπ')&&!missionDesc8d2.includes('πέτρινη γέφυρα'));
 console.log('Stage 8D2: 52 visual exercise snapshots; 1 prompt clarification, stable options and answers.');
+
+/* Stage 8D3: run arithmetic, rendered-markup and option regression checks in bank CI. */
+await import('../scripts/stage8d3-numeric.mjs');
