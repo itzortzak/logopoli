@@ -299,6 +299,16 @@ const words8g1a=s=>s.trim().split(/\s+/).length;
 assert.equal(feedback8g1a.rows.length,134);
 assert.deepEqual(feedback8g1a.rows.map(r=>r.id),difficulty8b1.flags.shortFeedbackAtMostSixWords.filter(id=>/^(lex|edit)-/.test(id)));
 for(const r of feedback8g1a.rows){assert.equal(map5c.get(r.id).why,r.after,r.id);assert(words8g1a(r.before)<=6&&words8g1a(r.after)>6,r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Γ1α:')),r.id);}
-assert.deepEqual([...map5c].filter(([,q])=>words8g1a(q.why)<=6).map(([id])=>id),feedback8g1a.remaining);
+assert.deepEqual(feedback8g1a.remaining,difficulty8b1.flags.shortFeedbackAtMostSixWords.filter(id=>!feedback8g1a.rows.some(r=>r.id===id)));
 assert.equal(feedback8g1a.remaining.length,104);
-console.log('Stage 8G1a: 134 contextual explanations; 104 short-feedback flags remain.');
+console.log('Stage 8G1a: 134 contextual explanations; historical remainder 104.');
+
+/* Stage 8G1b: complete original short-feedback scope without changing the historical remainder. */
+const feedback8g1b=JSON.parse(readFileSync(new URL('../docs/review-stage8g1b.json',import.meta.url),'utf8'));
+assert.equal(feedback8g1b.rows.length,104);
+assert.deepEqual(feedback8g1b.rows.map(r=>r.id),feedback8g1a.remaining);
+for(const r of feedback8g1b.rows){assert.equal(map5c.get(r.id).why,r.after,r.id);assert(words8g1a(r.before)<=6&&words8g1a(r.after)>6,r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Γ1β:')),r.id);}
+assert.equal(new Set([...feedback8g1a.rows,...feedback8g1b.rows].map(r=>r.id)).size,238);
+assert.deepEqual([...map5c].filter(([,q])=>words8g1a(q.why)<=6).map(([id])=>id),feedback8g1b.remaining);
+assert.equal(feedback8g1b.remaining.length,0);
+console.log('Stage 8G1b: 104 contextual explanations; all 238 historical flags resolved.');
