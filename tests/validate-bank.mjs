@@ -375,10 +375,26 @@ for(const r of feedback8g2f.rows){const q=map5c.get(r.id);assert.equal(q.why,r.a
 assert.equal(new Set([...feedback8g2a.rows,...feedback8g2b.rows,...feedback8g2c.rows,...feedback8g2d.rows,...feedback8g2e.rows,...feedback8g2f.rows].map(r=>r.id)).size,1310);
 console.log('Stage 8G2f: 280 language editing and summary activities internally reviewed; 61 feedback revisions.');
 
+const evidence8d2=JSON.parse(readFileSync(new URL('../docs/review-stage8d2.json',import.meta.url),'utf8'));
+const visualRows8d2=evidence8d2.records.flatMap(e=>e.directExercises);
+const visualById8d2=new Map(visualRows8d2.map(row=>[row.id,row]));
+assert.equal(visualById8d2.size,52);
 /* Stage 8G2g: thematic transformations, news and critical literacy feedback. */
 assert.equal(feedback8g2gById.size,190);
 assert.deepEqual(feedback8g2g.rows.map(r=>r.id),[...map5c.keys()].filter(id=>/^(the|news|crit)-/.test(id)));
 assert.equal(feedback8g2g.rows.filter(r=>r.status==='revised').length,45);
-for(const r of feedback8g2g.rows){const q=map5c.get(r.id);assert.equal(q.why,r.after,r.id);assert.equal(q.prompt,r.prompt,r.id);assert.equal(JSON.stringify(q.answer),JSON.stringify(r.answer),r.id);assert.equal(r.status==='revised',r.before!==r.after,r.id);if(r.status==='revised')assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Γ2ζ:')),r.id);}
+for(const r of feedback8g2g.rows){const q=map5c.get(r.id);assert.equal(q.why,r.after,r.id);const later=visualById8d2.get(r.id);if(later)assert.equal(later.before.prompt,r.prompt,r.id);assert.equal(q.prompt,later?.after.prompt??r.prompt,r.id);assert.equal(JSON.stringify(q.answer),JSON.stringify(r.answer),r.id);assert.equal(r.status==='revised',r.before!==r.after,r.id);if(r.status==='revised')assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Γ2ζ:')),r.id);}
 assert.equal(new Set([...feedback8g2a.rows,...feedback8g2b.rows,...feedback8g2c.rows,...feedback8g2d.rows,...feedback8g2e.rows,...feedback8g2f.rows,...feedback8g2g.rows].map(r=>r.id)).size,1500);
 console.log('Stage 8G2g: 190 activities internally reviewed; 45 feedback revisions. Stage 8G2 internal coverage: 1500/1500.');
+
+/* Stage 8D2: preserve earlier ledgers and verify the current evidence snapshots. */
+assert.equal(evidence8d2.records.length,36);
+assert.equal(evidence8d2.supplemental.length,2);
+assert.equal(visualRows8d2.filter(r=>r.status==='prompt_revised').length,1);
+for(const r of visualRows8d2){const q=map5c.get(r.id);assert(q,r.id);for(const field of ['prompt','options','answer','why'])assert.equal(JSON.stringify(q[field]),JSON.stringify(r.after[field]),r.id);for(const field of ['options','answer','why'])assert.equal(JSON.stringify(r.before[field]),JSON.stringify(r.after[field]),r.id);assert.equal(r.before.prompt!==r.after.prompt,r.status==='prompt_revised',r.id);}
+assert(revised.review095.reasons['crit-17'].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Δ2:')));
+assert(html.includes('σε δύο χωριστά πλαίσια'));
+assert(html.includes('rect(x+15,192,216,34,light,green,5)')&&html.includes('rect(x+15,236,216,34,light,green,5)'));
+const missionDesc8d2=html.slice(html.indexOf("desc:{title:'Ο ξεναγός της πινακοθήκης'"),html.indexOf("nar:{title:'Στο μοντάζ"));
+assert(missionDesc8d2.includes('Ένα σπίτι με κόκκινη στέγη')&&!missionDesc8d2.includes('κεραμοσκεπ')&&!missionDesc8d2.includes('πέτρινη γέφυρα'));
+console.log('Stage 8D2: 52 visual exercise snapshots; 1 prompt clarification, stable options and answers.');

@@ -251,6 +251,9 @@ assert.equal(stage8g2fById.size,280);
 const stage8g2g=JSON.parse(read('docs/review-stage8g2g.json'));
 const stage8g2gById=new Map(stage8g2g.rows.map(r=>[r.id,r]));
 assert.equal(stage8g2gById.size,190);
+const stage8d2=JSON.parse(read('docs/review-stage8d2.json'));
+const stage8d2ById=new Map(stage8d2.records.flatMap(e=>e.directExercises).map(r=>[r.id,r]));
+assert.equal(stage8d2ById.size,52);
 const stage8g2eById=new Map(stage8g2e.rows.map(r=>[r.id,r]));
 assert.equal(stage8g2eById.size,250);
 const stage8g2dById=new Map(stage8g2d.rows.map(r=>[r.id,r]));
@@ -414,6 +417,8 @@ for(const [id,t] of stage7ById){
   assert(s8g2g.note.trim()&&!s8g2g.independentReview,id);
   expected={...expected,why:s8g2g.after};
  }
+ const s8d2=stage8d2ById.get(id);
+ if(s8d2){for(const k of ['prompt','options','answer','why'])assert.equal(JSON.stringify(expected[k]),JSON.stringify(s8d2.before[k]),id);expected={...expected,...s8d2.after};}
  assert.equal(JSON.stringify(activeById7.get(id)),JSON.stringify(expected),id);
  assert.equal(JSON.stringify(t.before.answer),JSON.stringify(t.after.answer),id);
  assert.equal(t.before.level,t.after.level,id);
@@ -424,7 +429,7 @@ for(const [id,t] of stage7ById){
 for(const r of rows){
  const a=align6e4.get(r.id);
  const edit7=stage7ById.get(r.id);
- if(a){assert(r.prompt===(stage8b3ById.get(r.id)?.after.prompt??stage8b2ById.get(r.id)?.after.prompt??(edit7?edit7.after.prompt:a.promptSnapshot))&&r.specificSection===a.section&&r.specificSourceUrl===a.primaryUrl,r.id);assert.equal(JSON.stringify(activeAnswerById.get(r.id)),JSON.stringify(stage8b3ById.get(r.id)?.after.answer??stage8b2ById.get(r.id)?.after.answer??(edit7?edit7.after.answer:a.answerSnapshot)),r.id);assert(!a.independentReview&&a.note.trim(),r.id);}
+ if(a){assert(r.prompt===(stage8d2ById.get(r.id)?.after.prompt??stage8b3ById.get(r.id)?.after.prompt??stage8b2ById.get(r.id)?.after.prompt??(edit7?edit7.after.prompt:a.promptSnapshot))&&r.specificSection===a.section&&r.specificSourceUrl===a.primaryUrl,r.id);assert.equal(JSON.stringify(activeAnswerById.get(r.id)),JSON.stringify(stage8b3ById.get(r.id)?.after.answer??stage8b2ById.get(r.id)?.after.answer??(edit7?edit7.after.answer:a.answerSnapshot)),r.id);assert(!a.independentReview&&a.note.trim(),r.id);}
  r.stage7Status=edit7?.status||'pending';r.stage7Note=edit7?.note||'';
  assert(a,r.id);
  r.alignment6e4=a?.status||'pending';r.alignment6e4Note=a?.note||'';r.alignment6e4Additional=a?.additional.map(e=>e.section+' — '+e.url)||[];

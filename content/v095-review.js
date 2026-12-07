@@ -8152,4 +8152,8 @@ const stage8G2gReasons={
 };
 for(const [id,patch] of Object.entries(stage8G2gPatches)){review095.patches[id]={...review095.patches[id],...patch};review095.reasons[id]=[...(review095.reasons[id]||[]),'v1.0-rc.1 / Στάδιο 8Γ2ζ: '+stage8G2gReasons[id]];}
 
+/* Stage 8D2: clarify the reference to the visual rather than text B. */
+review095.patches['crit-17']={...review095.patches['crit-17'],...{"prompt":"Στη δεξιά υποθετική αφίσα του οπτικού τεκμηρίου Γ, ποια φράση περιορίζει ρητά τη χρονική διάρκεια της προσφοράς και δημιουργεί αίσθηση χρονικής πίεσης;"}};
+review095.reasons['crit-17']=[...(review095.reasons['crit-17']||[]),'v1.0-rc.1 / Στάδιο 8Δ2: Ρητή διάκριση της δεξιάς αφίσας του Γ από το κείμενο Β.'];
+
 for(const [id,changes] of Object.entries(review095.patches)){const [station,i]=id.split('-');const q=modules.find(m=>m.id===station)?.items[Number(i)];if(!q)throw Error('Missing reviewed activity '+id);Object.assign(q,changes);}
