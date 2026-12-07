@@ -1,0 +1,122 @@
+name: Publish Logopoli release candidate
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/release-v1.0-rc.1.md'
+      - '.github/workflows/publish-rc.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: logopoli-release-v1-rc1
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/validate-bank.mjs
+      - run: node scripts/build-standalone.mjs
+      - run: node scripts/audit-bank.mjs
+      - run: node scripts/curriculum-register.mjs
+      - run: |
+          mkdir -p release-assets site
+          cp dist/Logopoli_v1.0-rc.1.html dist/Logopoli_v1.0-rc.1_curriculum.csv dist/Logopoli_v1.0-rc.1_curriculum.json release-assets/
+          (cd release-assets && sha256sum * > SHA256SUMS.txt)
+          cp index.html site/
+          cp -r content site/
+          cp dist/Logopoli_v1.0-rc.1.html site/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rc-release-assets
+          path: release-assets/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rc-site
+          path: site/
+  browser:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/build-standalone.mjs
+      - run: node tests/browser-smoke.mjs ${{ matrix.engine }}
+  release:
+    needs: [build, browser]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: rc-release-assets
+          path: release-assets
+      - name: Publish immutable-version prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v1.0-rc.1
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release already exists; leaving its tag and assets unchanged."
+            exit 0
+          fi
+          gh release create "$tag" release-assets/* --target "$GITHUB_SHA" --title "Λογόπολη v1.0-rc.1" --prerelease --notes-file docs/release-v1.0-rc.1.md
+  pages:
+    needs: [build, browser, release]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check existing Pages configuration
+        id: config
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! config=$(gh api "repos/$GITHUB_REPOSITORY/pages"); then
+            echo "::warning::Pages is not enabled or its configuration is inaccessible. Enable Pages in repository settings."
+            echo "workflow=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "$(jq -r '.build_type' <<< "$config")" = workflow ]; then
+            echo "workflow=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "workflow=false" >> "$GITHUB_OUTPUT"
+            echo "Pages uses branch deployment; check its configured branch/path: $(jq -c '.source' <<< "$config")"
+          fi
+      - uses: actions/download-artifact@v4
+        if: steps.config.outputs.workflow == 'true'
+        with:
+          name: rc-site
+          path: site
+      - uses: actions/configure-pages@v5
+        if: steps.config.outputs.workflow == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.config.outputs.workflow == 'true'
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        if: steps.config.outputs.workflow == 'true'
+        id: deployment
