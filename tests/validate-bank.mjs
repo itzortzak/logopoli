@@ -286,11 +286,14 @@ for(const r of narrative8b2.rows){const q=map5c.get(r.id);assert(q&&q.caseId===r
 assert.equal(new Set(narrative8b2.rows.map(r=>r.caseId)).size,20);
 console.log('Stage 8B2: 20 narrative questions redesigned; all case links and levels retained.');
 
+const feedback8g2g=JSON.parse(readFileSync(new URL('../docs/review-stage8g2g.json',import.meta.url),'utf8'));
+const feedback8g2gById=new Map(feedback8g2g.rows.map(r=>[r.id,r]));
+
 /* Stage 8B3: exact coverage of the order activities and stable metadata. */
 const order8b3=JSON.parse(readFileSync(new URL('../docs/review-stage8b3.json',import.meta.url),'utf8'));
 assert.equal(order8b3.rows.length,52);
 assert.deepEqual(order8b3.rows.map(r=>r.id),[...map5c].filter(([,q])=>q.type==='order').map(([id])=>id));
-for(const r of order8b3.rows){const q=map5c.get(r.id);assert.equal(JSON.stringify(snap8b2(q)),JSON.stringify(r.after),r.id);assert.equal(q.caseId??null,r.caseId,r.id);assert.equal(q.level,r.before.level,r.id);assert.equal(q.options.length,r.before.options.length,r.id);assert.equal(new Set(q.options.map(norm8b2)).size,q.options.length,r.id);assert.equal(JSON.stringify([...q.options].sort()),JSON.stringify([...q.answer].sort()),r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Β3:')),r.id);}
+for(const r of order8b3.rows){const q=map5c.get(r.id);const later=feedback8g2gById.get(r.id);if(later){assert.equal(later.before,r.after.why,r.id);assert.equal(q.why,later.after,r.id);}assert.equal(JSON.stringify(snap8b2(q)),JSON.stringify({...r.after,why:later?.after??r.after.why}),r.id);assert.equal(q.caseId??null,r.caseId,r.id);assert.equal(q.level,r.before.level,r.id);assert.equal(q.options.length,r.before.options.length,r.id);assert.equal(new Set(q.options.map(norm8b2)).size,q.options.length,r.id);assert.equal(JSON.stringify([...q.options].sort()),JSON.stringify([...q.answer].sort()),r.id);assert(revised.review095.reasons[r.id].some(x=>x.startsWith('v1.0-rc.1 / Στάδιο 8Β3:')),r.id);}
 console.log('Stage 8B3: all 52 order activities redesigned; identifiers, levels and option counts retained.');
 
 /* Stage 8G1a: feedback-only revisions and exact outstanding short-feedback scope. */
@@ -307,8 +310,6 @@ const feedback8g2e=JSON.parse(readFileSync(new URL('../docs/review-stage8g2e.jso
 const feedback8g2eById=new Map(feedback8g2e.rows.map(r=>[r.id,r]));
 const feedback8g2f=JSON.parse(readFileSync(new URL('../docs/review-stage8g2f.json',import.meta.url),'utf8'));
 const feedback8g2fById=new Map(feedback8g2f.rows.map(r=>[r.id,r]));
-const feedback8g2g=JSON.parse(readFileSync(new URL('../docs/review-stage8g2g.json',import.meta.url),'utf8'));
-const feedback8g2gById=new Map(feedback8g2g.rows.map(r=>[r.id,r]));
 const words8g1a=s=>s.trim().split(/\s+/).length;
 assert.equal(feedback8g1a.rows.length,134);
 assert.deepEqual(feedback8g1a.rows.map(r=>r.id),difficulty8b1.flags.shortFeedbackAtMostSixWords.filter(id=>/^(lex|edit)-/.test(id)));
