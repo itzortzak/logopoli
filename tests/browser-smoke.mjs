@@ -78,6 +78,7 @@ try{
  await p.setViewportSize({width:390,height:844});await p.reload();assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await click('#corpus');assert(await p.evaluate(()=>document.querySelector('#modal').scrollWidth<=document.querySelector('#modal').clientWidth+2));await p.screenshot({path:resolve(root,'dist/browser/'+engine+'-mobile.png')});await close();results.push('390px layout');
  // 6D5: test whether text extends outside the viewBox (not a subjective visual inspection).
  const checkSvgText=async(svg,id)=>{const clipped=await svg.evaluate(el=>{const vb=el.viewBox.baseVal;return [...el.querySelectorAll('text')].filter(n=>{const b=n.getBBox();return b.x<vb.x-2||b.y<vb.y-2||b.x+b.width>vb.x+vb.width+2||b.y+b.height>vb.y+vb.height+2}).map(n=>n.textContent)});assert.deepEqual(clipped,[],id+' SVG text bounds');};
+ const checkReadableSvg=async(svg,id)=>{const metrics=await svg.evaluate(el=>{const box=el.parentElement;box.scrollLeft=box.scrollWidth;const result={width:el.getBoundingClientRect().width,client:box.clientWidth,scroll:box.scrollWidth,end:box.scrollLeft,tab:box.tabIndex,role:box.getAttribute('role')};box.scrollLeft=0;return result});assert(metrics.width>=639,id+' original SVG scale');assert.equal(metrics.tab,0,id+' keyboard focus');assert.equal(metrics.role,'region',id);if(metrics.scroll>metrics.client+2)assert(metrics.end>0,id+' horizontal scrolling');};
  // 5H: render every visual folder and survey at mobile size.
  const visualPackets=await p.evaluate(()=>textPackets.map(({id,alt})=>({id,alt})));
  assert.equal(visualPackets.length,7);
@@ -89,7 +90,7 @@ try{
   assert((await p.locator('.packetfigure figcaption').textContent()).includes(alt),id);
   await checkSvgText(svg,id);
   await p.locator('.packetfigure').screenshot({path:resolve(root,'dist/browser/'+engine+'-'+id+'-visual.png')});
-  assert(await svg.evaluate(el=>el.getBoundingClientRect().width>0&&el.getBoundingClientRect().width<=el.parentElement.clientWidth+1),id);
+  await checkReadableSvg(svg,id);
   await close();
  }
  const surveyPackets=await p.evaluate(()=>Object.values(bank094.cases).map(({id,survey})=>({id,survey})));
@@ -159,7 +160,7 @@ try{
   assert.equal(await svg.getAttribute('aria-label'),alt,id);
   assert((await fig.locator('figcaption').textContent()).includes('Τεκμήριο '+kind),id);
   assert((await fig.locator('figcaption').textContent()).includes('Πρωτότυπη εκπαιδευτική προσομοίωση'),id);
-  assert(await svg.evaluate(el=>el.getBoundingClientRect().width>0&&el.getBoundingClientRect().width<=el.parentElement.clientWidth+1),id);
+  await checkReadableSvg(svg,id);
   if(kind==='Δ')assert.equal(await p.locator('.survey094').count(),1,id);
   await checkSvgText(svg,id);
   await fig.screenshot({path:resolve(root,'dist/browser/'+engine+'-'+id+'-visual.png')});
@@ -182,6 +183,7 @@ try{
   for(const fig of await figures.all()){
    assert(await fig.evaluate(e=>e.getBoundingClientRect().width>0&&e.scrollWidth<=e.clientWidth+2),id+' figure horizontal overflow');
    assert(await fig.locator('figcaption').count()===1,id);
+   if(await fig.locator('svg').count())await checkReadableSvg(fig.locator('svg'),id);
    exhibits++;
   }
   await close();
@@ -189,6 +191,18 @@ try{
  assert.equal(exhibits,36);
  await p.setViewportSize({width:390,height:844});
  results.push('6D5: 36 folder exhibits at 320px, semantic tables and SVG text bounds');
+ // 8D5: capture the complete graphics at desktop size and verify the keyboard-scroll region.
+ await p.setViewportSize({width:1024,height:900});
+ for(const {id} of [...visualPackets,...visualCases]){
+  await p.evaluate(id=>openPacket(id),id);
+  const fig=p.locator('.packetfigure'),svg=fig.locator('svg');
+  await checkSvgText(svg,id);await checkReadableSvg(svg,id);
+  assert(await svg.evaluate(el=>el.parentElement.scrollWidth<=el.parentElement.clientWidth+2),id+' full desktop graphic');
+  await fig.screenshot({path:resolve(root,'dist/browser/'+engine+'-'+id+'-8d5-desktop.png')});
+  await close();
+ }
+ await p.setViewportSize({width:390,height:844});
+ results.push('8D5: 16 SVG scroll regions and complete desktop screenshots');
 
 
 
