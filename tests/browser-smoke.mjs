@@ -240,17 +240,17 @@ try{
 
 
 
- const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0.1-rc.1.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);assert.deepEqual(await standalone.evaluate(readChanges,changes10c),stage10c.revisions.map(r=>r.after));results.push('standalone build');
+ const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0.1.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);assert.deepEqual(await standalone.evaluate(readChanges,changes10c),stage10c.revisions.map(r=>r.after));results.push('standalone build');
  // 10E: synthetic v1.0.0 local state must remain readable using the same origin and keys.
  const legacy=await browser.newContext();
  const legacyLearner={solved:{'lex-0':true,'coh-94':true},attempts:{'lex-0':2,'coh-94':1},texts:{lex:'Δοκιμαστικό κείμενο'},missions:{lex:true},routes:{},workshop:{}};
  const legacyTeacher={plans:[{id:'legacy-plan',title:'Δοκιμαστικό σχέδιο',ids:['lex-0','coh-94']}],sessions:[],assessments:[]};
  await legacy.addInitScript(({learner,teacher})=>{if(!localStorage.getItem('logopoli-v01'))localStorage.setItem('logopoli-v01',JSON.stringify(learner));if(!localStorage.getItem('logopoli-teacher-v08'))localStorage.setItem('logopoli-teacher-v08',JSON.stringify(teacher));},{learner:legacyLearner,teacher:legacyTeacher});
  const old=await legacy.newPage();old.on('pageerror',e=>errors.push(String(e)));
- for(const path of ['/index.html','/dist/Logopoli_v1.0.1-rc.1.html']){
+ for(const path of ['/index.html','/dist/Logopoli_v1.0.1.html']){
   await old.goto(base+path);assert.equal(await old.locator('#score').textContent(),'2/1500');assert.equal(await old.locator('#written').textContent(),'1/14');assert.equal(await old.locator('#missionScore').textContent(),'1/14');
   assert.deepEqual(await old.evaluate(()=>({learner:state,teacher:tData})),{learner:legacyLearner,teacher:legacyTeacher});
-  assert.match(await old.locator('footer').textContent(),/1\.0\.1-rc\.1/);
+  assert.match(await old.locator('footer').textContent(),/1\.0\.1/);
  }
  await legacy.close();results.push('stage 10E same-origin v1.0.0 storage compatibility');
  const blocked=await browser.newContext();await blocked.addInitScript(()=>{Object.defineProperty(window,'localStorage',{get(){throw Error('Blocked for test')}})});const p2=await blocked.newPage();p2.on('pageerror',e=>errors.push(String(e)));await p2.goto(base+'/index.html');assert(await p2.locator('#storageNotice096').isVisible());await blocked.close();results.push('unavailable local storage');
