@@ -1,0 +1,26 @@
+{
+  "title": "ΛΟΓΟΠΟΛΗ — Η πόλη των λέξεων",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Tzortzakakis, Ioannis K."
+    }
+  ],
+  "description": "<p>Ψηφιακό εκπαιδευτικό παιχνίδι για τη Νεοελληνική Γλώσσα Α΄ Γενικού Λυκείου. Υποψήφια αναθεωρημένη έκδοση λογισμικού (δεν έχει δημοσιευτεί), με 1.500 πρωτότυπες ασκήσεις, 14 σταθμούς, φακέλους κειμένων, αποστολές και δραστηριότητες παραγωγής λόγου. Εκκρεμούν η ανεξάρτητη φιλολογική και εμπειρική αξιολόγηση. Ο πρωτότυπος λειτουργικός κώδικας υπάγεται στην MIT, το πρωτότυπο εκπαιδευτικό περιεχόμενο, τα γραφικά και η τεκμηρίωση στην CC BY-NC-SA 4.0· βλ. τη συνοδευτική δήλωση LICENSE.md για οριοθέτηση και εξαιρέσεις.</p>",
+  "version": "1.0.1-rc.1",
+  "language": "ell",
+  "keywords": [
+    "Modern Greek language",
+    "secondary education",
+    "language education",
+    "educational games"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/itzortzak/logopoli",
+      "relation": "isVersionOf",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}
