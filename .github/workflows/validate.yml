@@ -17,6 +17,7 @@ jobs:
       - run: node tests/stage10a.mjs
       - run: node tests/stage10b.mjs
       - run: node tests/stage10c.mjs
+      - run: node tests/stage10d.mjs
       - run: node scripts/build-standalone.mjs
       - run: node scripts/audit-bank.mjs
       - run: node scripts/curriculum-register.mjs
@@ -42,6 +43,7 @@ jobs:
       - run: npx playwright install --with-deps ${{ matrix.engine }}
       - run: node scripts/build-standalone.mjs
       - run: node tests/browser-smoke.mjs ${{ matrix.engine }}
+      - run: node tests/browser-stage10d.mjs ${{ matrix.engine }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
