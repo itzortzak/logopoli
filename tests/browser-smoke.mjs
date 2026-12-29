@@ -17,6 +17,11 @@ try{
  const click=async s=>p.locator(s).click();const close=async()=>{if(await p.locator('#modal').evaluate(d=>d.open))await click('#close');};
  const check=async(s,v)=>assert.equal((await p.locator(s).textContent()).trim(),v);
  await p.goto(base+'/index.html');await check('#score','0/1500');assert.equal(await p.locator('#locations [data-id]').count(),14);results.push('initialisation');
+ const stage10a=JSON.parse(await readFile(resolve(root,'docs/review-stage10a.json'),'utf8'));
+ const actualStage10a=await p.evaluate(ids=>ids.map(id=>{const [m,i]=id.split('-');return modules.find(x=>x.id===m).items[Number(i)].options;}),stage10a.rows.map(r=>r.id));
+ assert.deepEqual(actualStage10a,stage10a.rows.map(r=>r.after));
+ results.push('stage 10A active distractors');
+
  await p.screenshot({path:resolve(root,'dist/browser/'+engine+'-desktop.png')});
  const bank=await p.evaluate(()=>modules.map(m=>({id:m.id,items:m.items.map(q=>({type:q.type,answer:q.answer}))})));
  async function solve(q){const a=Array.isArray(q.answer)?q.answer:[q.answer];for(const v of a){await p.locator('[data-opt]').filter({hasText:v}).evaluateAll((els,v)=>{const b=els.find(e=>e.textContent===v);if(!b)throw Error('Answer button not found');b.click()},v)}await click('#check');assert.match(await p.locator('#feedback').textContent(),/Σωστή απάντηση/);}

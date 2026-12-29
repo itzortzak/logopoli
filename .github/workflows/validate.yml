@@ -14,6 +14,7 @@ jobs:
         with:
           node-version: '22'
       - run: node tests/validate-bank.mjs
+      - run: node tests/stage10a.mjs
       - run: node scripts/build-standalone.mjs
       - run: node scripts/audit-bank.mjs
       - run: node scripts/curriculum-register.mjs
