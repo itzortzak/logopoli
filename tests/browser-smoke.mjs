@@ -21,6 +21,11 @@ try{
  const actualStage10a=await p.evaluate(ids=>ids.map(id=>{const [m,i]=id.split('-');return modules.find(x=>x.id===m).items[Number(i)].options;}),stage10a.rows.map(r=>r.id));
  assert.deepEqual(actualStage10a,stage10a.rows.map(r=>r.after));
  results.push('stage 10A active distractors');
+ const stage10b=JSON.parse(await readFile(resolve(root,'docs/review-stage10b.json'),'utf8'));
+ const actualStage10b=await p.evaluate(ids=>ids.map(id=>{const [m,i]=id.split('-');return modules.find(x=>x.id===m).items[Number(i)].options;}),stage10b.revisions.map(r=>r.id));
+ assert.deepEqual(actualStage10b,stage10b.revisions.map(r=>r.after));
+ results.push('stage 10B active distractors');
+
 
  await p.screenshot({path:resolve(root,'dist/browser/'+engine+'-desktop.png')});
  const bank=await p.evaluate(()=>modules.map(m=>({id:m.id,items:m.items.map(q=>({type:q.type,answer:q.answer}))})));
