@@ -17,19 +17,32 @@ try{
  const click=async s=>p.locator(s).click();const close=async()=>{if(await p.locator('#modal').evaluate(d=>d.open))await click('#close');};
  const check=async(s,v)=>assert.equal((await p.locator(s).textContent()).trim(),v);
  await p.goto(base+'/index.html');await check('#score','0/1500');assert.equal(await p.locator('#locations [data-id]').count(),14);results.push('initialisation');
+ // Later editorial reviews intentionally supersede earlier snapshots. Keep the historical
+ // ledgers immutable and compare active content with the latest documented values.
+ const stage11a=JSON.parse(await readFile(resolve(root,'docs/review-stage11a.json'),'utf8'));
+ const stage11b=JSON.parse(await readFile(resolve(root,'docs/review-stage11b.json'),'utf8'));
+ const stage11c=JSON.parse(await readFile(resolve(root,'docs/review-stage11c.json'),'utf8'));
+ const stage11cEntries=(await Promise.all(stage11c.entry_files.map(async f=>JSON.parse(await readFile(resolve(root,'docs',f),'utf8'))))).flatMap(r=>r.entries);
+ const current11=new Map([...stage11a.entries,...stage11b.entries,...stage11cEntries].map(r=>[r.id,r.after]));
+ assert.equal(stage11cEntries.length,530);
+ const latest=(id,key,fallback)=>current11.get(id)?.[key]??fallback;
+ const stage10Expected=stage=>stage.map(r=>Object.fromEntries(Object.entries(r.after).map(([k,v])=>[k,latest(r.id,k,v)])));
  const stage10a=JSON.parse(await readFile(resolve(root,'docs/review-stage10a.json'),'utf8'));
  const actualStage10a=await p.evaluate(ids=>ids.map(id=>{const [m,i]=id.split('-');return modules.find(x=>x.id===m).items[Number(i)].options;}),stage10a.rows.map(r=>r.id));
- assert.deepEqual(actualStage10a,stage10a.rows.map(r=>r.after));
+ assert.deepEqual(actualStage10a,stage10a.rows.map(r=>latest(r.id,'options',r.after)));
  results.push('stage 10A active distractors');
  const stage10b=JSON.parse(await readFile(resolve(root,'docs/review-stage10b.json'),'utf8'));
  const actualStage10b=await p.evaluate(ids=>ids.map(id=>{const [m,i]=id.split('-');return modules.find(x=>x.id===m).items[Number(i)].options;}),stage10b.revisions.map(r=>r.id));
- assert.deepEqual(actualStage10b,stage10b.revisions.map(r=>r.after));
+ assert.deepEqual(actualStage10b,stage10b.revisions.map(r=>latest(r.id,'options',r.after)));
  results.push('stage 10B active distractors');
  const stage10c=JSON.parse(await readFile(resolve(root,'docs/review-stage10c.json'),'utf8'));
  const changes10c=stage10c.revisions.map(r=>({id:r.id,keys:Object.keys(r.after)}));
  const readChanges=changes=>changes.map(({id,keys})=>{const [m,i]=id.split('-');const q=modules.find(x=>x.id===m).items[Number(i)];return Object.fromEntries(keys.map(k=>[k,q[k]]));});
- assert.deepEqual(await p.evaluate(readChanges,changes10c),stage10c.revisions.map(r=>r.after));
- results.push('stage 10C active terminology');
+ assert.deepEqual(await p.evaluate(readChanges,changes10c),stage10Expected(stage10c.revisions));
+ results.push('stage 10C active terminology (latest reviewed values)');
+ const changes11c=stage11cEntries.map(r=>({id:r.id,keys:Object.keys(r.after)}));
+ assert.deepEqual(await p.evaluate(readChanges,changes11c),stage11cEntries.map(r=>r.after));
+ results.push('stage 11C: all 530 reviewed exercises match the active bank');
 
 
  await p.screenshot({path:resolve(root,'dist/browser/'+engine+'-desktop.png')});
@@ -240,7 +253,7 @@ try{
 
 
 
- const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0.1.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);assert.deepEqual(await standalone.evaluate(readChanges,changes10c),stage10c.revisions.map(r=>r.after));results.push('standalone build');
+ const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0.1.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);assert.deepEqual(await standalone.evaluate(readChanges,changes10c),stage10Expected(stage10c.revisions));assert.deepEqual(await standalone.evaluate(readChanges,changes11c),stage11cEntries.map(r=>r.after));results.push('standalone build including all 530 reviewed exercises');
  // 10E: synthetic v1.0.0 local state must remain readable using the same origin and keys.
  const legacy=await browser.newContext();
  const legacyLearner={solved:{'lex-0':true,'coh-94':true},attempts:{'lex-0':2,'coh-94':1},texts:{lex:'Δοκιμαστικό κείμενο'},missions:{lex:true},routes:{},workshop:{}};
