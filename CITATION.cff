@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Tzortzakakis
     given-names: Ioannis K.
-version: "1.0.1"
+version: "1.0.2"
 repository-code: "https://github.com/itzortzak/logopoli"
 abstract: "Ψηφιακό εκπαιδευτικό παιχνίδι για τη Νεοελληνική Γλώσσα Α΄ Γενικού Λυκείου. Αναθεωρημένη έκδοση λογισμικού με 1500 πρωτότυπες ασκήσεις, φακέλους κειμένων και δραστηριότητες παραγωγής λόγου."
 keywords:

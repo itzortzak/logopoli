@@ -20,6 +20,10 @@ jobs:
       - run: node tests/stage10d.mjs
       - run: node tests/stage10e.mjs
       - run: node scripts/build-standalone.mjs
+      - run: node tests/stage11a.mjs
+      - run: node tests/stage11b.mjs
+      - run: node tests/stage11c.mjs
+      - run: node tests/stage11d.mjs
       - run: node scripts/audit-bank.mjs
       - run: node scripts/curriculum-register.mjs
       - run: node scripts/stage6-audit.mjs
@@ -27,7 +31,7 @@ jobs:
       - run: node scripts/package-release.mjs
       - uses: actions/upload-artifact@v4
         with:
-          name: Logopoli-v1.0.1-release
+          name: Logopoli-v1.0.2-release
           path: dist/release/
           if-no-files-found: error
   browser:
@@ -50,7 +54,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Logopoli-v1.0.1-browser-${{ matrix.engine }}
+          name: Logopoli-v1.0.2-browser-${{ matrix.engine }}
           path: dist/browser/
 
   release:
@@ -63,22 +67,22 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: Logopoli-v1.0.1-release
+          name: Logopoli-v1.0.2-release
           path: release-assets
-      - name: Verify and publish v1.0.1
+      - name: Verify and publish v1.0.2
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          tag=v1.0.1
+          tag=v1.0.2
           (cd release-assets && sha256sum -c SHA256SUMS.txt)
           test "$(jq -r '.source_commit' release-assets/MANIFEST.json)" = "$GITHUB_SHA"
-          test "$(jq -r '.version' release-assets/MANIFEST.json)" = "1.0.1"
+          test "$(jq -r '.version' release-assets/MANIFEST.json)" = "1.0.2"
           if gh release view "$tag" >/dev/null 2>&1; then
             echo "Release already exists; leaving its tag and assets unchanged."
             exit 0
           fi
-          gh release create "$tag" release-assets/* --target "$GITHUB_SHA" --title "Λογόπολη v1.0.1" --latest --notes-file docs/release-v1.0.1.md
+          gh release create "$tag" release-assets/* --target "$GITHUB_SHA" --title "Λογόπολη v1.0.2" --latest --notes-file docs/release-v1.0.2.md
   pages:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: [bank, browser, release]
@@ -112,7 +116,7 @@ jobs:
       - uses: actions/download-artifact@v4
         if: steps.config.outputs.workflow == 'true'
         with:
-          name: Logopoli-v1.0.1-release
+          name: Logopoli-v1.0.2-release
           path: release-assets
       - name: Prepare Pages files
         if: steps.config.outputs.workflow == 'true'
@@ -120,7 +124,7 @@ jobs:
           mkdir -p site
           cp index.html site/
           cp -r content site/
-          cp release-assets/Logopoli_v1.0.1.html site/
+          cp release-assets/Logopoli_v1.0.2.html site/
       - uses: actions/configure-pages@v5
         if: steps.config.outputs.workflow == 'true'
       - uses: actions/upload-pages-artifact@v3

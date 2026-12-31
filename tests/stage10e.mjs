@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const version='1.0.1';
+const version='1.0.2';
 const html=read('index.html'),inline=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
 const base=inline[0][1]+'\n'+['v094','v095-review'].map(p=>read('content/'+p+'.js')).join('\n');
 const patches=['stage10a-review','stage10b-review','stage10c-review'].map(p=>read('content/'+p+'.js')).join('\n');
@@ -25,7 +25,7 @@ for(let j=0;j<before.modules.length;j++){
 assert.deepEqual(new Set(actual),known);assert.deepEqual(answerChanges,['coh-94']);
 assert.equal(after.modules.flatMap(m=>m.items).length,1500);
 assert.equal(Object.keys(after.packetById).length,57);
-assert.equal((html.match(/1\.0\.1/g)||[]).length,4);
+assert.equal((html.match(/1\.0\.2/g)||[]).length,4);
 assert(!html.includes('v1.0.0'));
 assert(html.includes("const key='logopoli-v01'"));assert(html.includes("const tKey='logopoli-teacher-v08'"));
 assert(read('CITATION.cff').includes('version: "'+version+'"'));

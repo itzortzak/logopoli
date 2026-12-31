@@ -1,0 +1,48 @@
+{
+  "stage": "11Γ",
+  "date": "2026-12-31",
+  "baseline": "e3eafe0ff5d7ad81bf1ec3b31d40b10422af649e",
+  "reviewed": 530,
+  "cumulative_reviewed": 930,
+  "total": 1500,
+  "remaining": 570,
+  "by_station": {
+    "dia": {
+      "reviewed": 80,
+      "content_changes": 13,
+      "order": 1
+    },
+    "desc": {
+      "reviewed": 100,
+      "content_changes": 15,
+      "order": 1
+    },
+    "nar": {
+      "reviewed": 100,
+      "content_changes": 23,
+      "order": 17
+    },
+    "par": {
+      "reviewed": 150,
+      "content_changes": 27,
+      "order": 32
+    },
+    "coh": {
+      "reviewed": 100,
+      "content_changes": 13,
+      "order": 0
+    }
+  },
+  "statuses": {
+    "content_and_source": 91,
+    "source_only": 439
+  },
+  "entry_files": [
+    "review-stage11c-dia.json",
+    "review-stage11c-desc.json",
+    "review-stage11c-nar.json",
+    "review-stage11c-par.json",
+    "review-stage11c-coh.json"
+  ],
+  "source_scope": "Θεματική αντιστοίχιση, όχι αυτούσιες ασκήσεις σχολικού βιβλίου. Έλεγχος των ψηφιακών ενοτήτων και στοχευμένη λεξικογραφική διασταύρωση (εφικτός). Δεν επαληθεύτηκε χωριστά κάθε λήμμα ή έντυπη σελιδοποίηση."
+}
