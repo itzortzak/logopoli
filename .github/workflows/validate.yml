@@ -20,6 +20,10 @@ jobs:
       - run: node tests/stage10d.mjs
       - run: node tests/stage10e.mjs
       - run: node scripts/build-standalone.mjs
+      - run: node tests/stage11a.mjs
+      - run: node tests/stage11b.mjs
+      - run: node tests/stage11c.mjs
+      - run: node tests/stage11d.mjs
       - run: node scripts/audit-bank.mjs
       - run: node scripts/curriculum-register.mjs
       - run: node scripts/stage6-audit.mjs

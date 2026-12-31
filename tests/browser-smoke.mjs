@@ -267,7 +267,7 @@ try{
  for(const path of ['/index.html','/dist/Logopoli_v1.0.2.html']){
   await old.goto(base+path);assert.equal(await old.locator('#score').textContent(),'2/1500');assert.equal(await old.locator('#written').textContent(),'1/14');assert.equal(await old.locator('#missionScore').textContent(),'1/14');
   assert.deepEqual(await old.evaluate(()=>({learner:state,teacher:tData})),{learner:legacyLearner,teacher:legacyTeacher});
-  assert.match(await old.locator('footer').textContent(),/1\.0\.1/);
+  assert.match(await old.locator('footer').textContent(),/Έκδοση 1\.0\.2\b/);
  }
  await legacy.close();results.push('stage 10E same-origin v1.0.0 storage compatibility');
  const blocked=await browser.newContext();await blocked.addInitScript(()=>{Object.defineProperty(window,'localStorage',{get(){throw Error('Blocked for test')}})});const p2=await blocked.newPage();p2.on('pageerror',e=>errors.push(String(e)));await p2.goto(base+'/index.html');assert(await p2.locator('#storageNotice096').isVisible());await blocked.close();results.push('unavailable local storage');
