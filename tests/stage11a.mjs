@@ -34,7 +34,7 @@ for(let i=0;i<curr.length;i++){
  }
 assert.equal(confirmed.size,100);
 assert.deepEqual(contentChanges,['lex-16','lex-38','lex-59','lex-61','lex-63','lex-71','lex-89','lex-96','lex-98']);
-const standalone=read('dist/Logopoli_v1.0.1.html');assert(!standalone.includes('<script src="content/'));
+const standalone=read('dist/Logopoli_v1.0.2.html');assert(!standalone.includes('<script src="content/'));
 const inline=[...standalone.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]);
 const packed=runInNewContext([...inline.slice(0,-1),';({modules,packetById})'].join('\n'));
 assert.equal(JSON.stringify(packed),JSON.stringify(load(files)));

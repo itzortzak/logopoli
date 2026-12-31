@@ -41,9 +41,9 @@ for(let i=0;i<curr.length;i++){
    surveyChecks.push(b.id);
  }
 }
-assert.equal(files.at(-1),'content/stage11c-review.js');assert.equal(confirmed.size,530);assert.equal(contentChanges.length,registry.statuses.content_and_source);assert.equal(surveyChecks.length,0);
+assert.equal(confirmed.size,530);assert.equal(contentChanges.length,registry.statuses.content_and_source);assert.equal(surveyChecks.length,0);
 assert.equal(registry.cumulative_reviewed,930);assert.equal(registry.remaining,570);
-const standalone=read('dist/Logopoli_v1.0.1.html');assert(!standalone.includes('<script src="content/'));
+const standalone=read('dist/Logopoli_v1.0.2.html');assert(!standalone.includes('<script src="content/'));
 const inline=[...standalone.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]);
 const packed=runInNewContext([...inline.slice(0,-1),';({modules,packetById})'].join('\n'));
 assert.equal(JSON.stringify(packed),JSON.stringify(load(files)));

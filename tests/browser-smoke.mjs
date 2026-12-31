@@ -23,7 +23,11 @@ try{
  const stage11b=JSON.parse(await readFile(resolve(root,'docs/review-stage11b.json'),'utf8'));
  const stage11c=JSON.parse(await readFile(resolve(root,'docs/review-stage11c.json'),'utf8'));
  const stage11cEntries=(await Promise.all(stage11c.entry_files.map(async f=>JSON.parse(await readFile(resolve(root,'docs',f),'utf8'))))).flatMap(r=>r.entries);
- const current11=new Map([...stage11a.entries,...stage11b.entries,...stage11cEntries].map(r=>[r.id,r.after]));
+ const stage11d=JSON.parse(await readFile(resolve(root,'docs/review-stage11d.json'),'utf8'));
+ const stage11dEntries=(await Promise.all(stage11d.entry_files.map(async f=>JSON.parse(await readFile(resolve(root,'docs',f),'utf8'))))).flatMap(r=>r.entries);
+ const all11=[...stage11a.entries,...stage11b.entries,...stage11cEntries,...stage11dEntries];
+ assert.equal(all11.length,1500);assert.equal(new Set(all11.map(r=>r.id)).size,1500);
+ const current11=new Map(all11.map(r=>[r.id,r.after]));
  assert.equal(stage11cEntries.length,530);
  const latest=(id,key,fallback)=>current11.get(id)?.[key]??fallback;
  const stage10Expected=stage=>stage.map(r=>Object.fromEntries(Object.entries(r.after).map(([k,v])=>[k,latest(r.id,k,v)])));
@@ -40,9 +44,9 @@ try{
  const readChanges=changes=>changes.map(({id,keys})=>{const [m,i]=id.split('-');const q=modules.find(x=>x.id===m).items[Number(i)];return Object.fromEntries(keys.map(k=>[k,q[k]]));});
  assert.deepEqual(await p.evaluate(readChanges,changes10c),stage10Expected(stage10c.revisions));
  results.push('stage 10C active terminology (latest reviewed values)');
- const changes11c=stage11cEntries.map(r=>({id:r.id,keys:Object.keys(r.after)}));
- assert.deepEqual(await p.evaluate(readChanges,changes11c),stage11cEntries.map(r=>r.after));
- results.push('stage 11C: all 530 reviewed exercises match the active bank');
+ const changes11c=all11.map(r=>({id:r.id,keys:Object.keys(r.after)}));
+ assert.deepEqual(await p.evaluate(readChanges,changes11c),all11.map(r=>r.after));
+ results.push('stage 11C: all 1500 reviewed exercises match the active bank');
 
 
  await p.screenshot({path:resolve(root,'dist/browser/'+engine+'-desktop.png')});
@@ -253,14 +257,14 @@ try{
 
 
 
- const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0.1.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);assert.deepEqual(await standalone.evaluate(readChanges,changes10c),stage10Expected(stage10c.revisions));assert.deepEqual(await standalone.evaluate(readChanges,changes11c),stage11cEntries.map(r=>r.after));results.push('standalone build including all 530 reviewed exercises');
+ const standalone=await ctx.newPage();standalone.on('pageerror',e=>errors.push(String(e)));await standalone.goto(base+'/dist/Logopoli_v1.0.2.html');assert.match(await standalone.locator('#score').textContent(),/\/1500/);assert.deepEqual(await standalone.evaluate(readChanges,changes10c),stage10Expected(stage10c.revisions));assert.deepEqual(await standalone.evaluate(readChanges,changes11c),all11.map(r=>r.after));results.push('standalone build including all 1500 reviewed exercises');
  // 10E: synthetic v1.0.0 local state must remain readable using the same origin and keys.
  const legacy=await browser.newContext();
  const legacyLearner={solved:{'lex-0':true,'coh-94':true},attempts:{'lex-0':2,'coh-94':1},texts:{lex:'Δοκιμαστικό κείμενο'},missions:{lex:true},routes:{},workshop:{}};
  const legacyTeacher={plans:[{id:'legacy-plan',title:'Δοκιμαστικό σχέδιο',ids:['lex-0','coh-94']}],sessions:[],assessments:[]};
  await legacy.addInitScript(({learner,teacher})=>{if(!localStorage.getItem('logopoli-v01'))localStorage.setItem('logopoli-v01',JSON.stringify(learner));if(!localStorage.getItem('logopoli-teacher-v08'))localStorage.setItem('logopoli-teacher-v08',JSON.stringify(teacher));},{learner:legacyLearner,teacher:legacyTeacher});
  const old=await legacy.newPage();old.on('pageerror',e=>errors.push(String(e)));
- for(const path of ['/index.html','/dist/Logopoli_v1.0.1.html']){
+ for(const path of ['/index.html','/dist/Logopoli_v1.0.2.html']){
   await old.goto(base+path);assert.equal(await old.locator('#score').textContent(),'2/1500');assert.equal(await old.locator('#written').textContent(),'1/14');assert.equal(await old.locator('#missionScore').textContent(),'1/14');
   assert.deepEqual(await old.evaluate(()=>({learner:state,teacher:tData})),{learner:legacyLearner,teacher:legacyTeacher});
   assert.match(await old.locator('footer').textContent(),/1\.0\.1/);
