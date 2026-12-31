@@ -7,9 +7,11 @@ const root=new URL('../',import.meta.url),read=p=>readFileSync(new URL(p,root),'
 const version='1.0.1',prefix='Logopoli_v'+version,folder=new URL('dist/release/',root);
 const summary=JSON.parse(execFileSync(process.execPath,[new URL('../tests/stage10e.mjs',import.meta.url).pathname],{encoding:'utf8'}));
 assert.equal(summary.version,version);
+const stage11a=JSON.parse(execFileSync(process.execPath,[new URL('../tests/stage11a.mjs',import.meta.url).pathname],{encoding:'utf8'}));
+summary.stage11a=stage11a;
 const html=read('index.html');
 let standalone=html;
-const scripts=['v094','v095-review','stage10a-review','stage10b-review','stage10c-review'];
+const scripts=['v094','v095-review','stage10a-review','stage10b-review','stage10c-review','stage11a-review'];
 for(const name of scripts){
  const marker='<script src="content/'+name+'.js"></script>';
  assert(standalone.includes(marker));
@@ -25,7 +27,7 @@ assert.equal(curriculum.rows.length,1500);assert.equal(new Set(curriculum.rows.m
 for(const row of curriculum.rows)assert.equal(row.prompt,prompts.get(row.id),row.id);
 const files=['.html','_audit.csv','_curriculum.csv','_curriculum.json','_stage6-audit.json','_stage6d-evidence.json'].map(s=>['dist/'+prefix+s,prefix+s]);
 for(const name of ['LICENSE.md','LICENSE-CODE.txt','LICENSE-CONTENT.md','CITATION.cff'])files.push([name,name]);
-for(const name of ['release-v1.0.1.md','release-v1.0.1-rc.1.md','QA-stage10a.md','QA-stage10b.md','QA-stage10c.md','QA-stage10d.md','QA-stage10e.md','review-stage10a.json','review-stage10b.json','review-stage10c.json','review-stage10d.json','zenodo-v1.0.1-draft.json','pilot-evaluation.md'])files.push(['docs/'+name,name]);
+for(const name of ['release-v1.0.1.md','release-v1.0.1-rc.1.md','QA-stage10a.md','QA-stage10b.md','QA-stage10c.md','QA-stage10d.md','QA-stage10e.md','review-stage10a.json','review-stage10b.json','review-stage10c.json','review-stage10d.json','zenodo-v1.0.1-draft.json','pilot-evaluation.md','QA-stage11a.md','review-stage11a.json'])files.push(['docs/'+name,name]);
 rmSync(folder,{recursive:true,force:true});mkdirSync(folder,{recursive:true});
 for(const [src,dest] of files)copyFileSync(new URL(src,root),new URL(dest,folder));
 const digest=name=>createHash('sha256').update(readFileSync(new URL(name,folder))).digest('hex');
